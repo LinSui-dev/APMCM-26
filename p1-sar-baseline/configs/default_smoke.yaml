@@ -1,0 +1,36 @@
+# ============================================================
+# SMOKE configuration - pipeline verification on a handful of patches.
+#
+# WARNING: results of this run are NOT official. They land in
+# outputs/smoke/<timestamp>/ and every artifact is marked NOT_OFFICIAL.
+# Use this to verify the environment before the full 1000-patch run.
+# ============================================================
+
+data:
+  sar_source: "D:/Grok_working_space/apmcm-26/Problem A Dataset 1/Problem A Dataset 1/Dataset/post-disaster SAR images.zip"
+  label_source: "D:/Grok_working_space/apmcm-26/Problem A Dataset 1/Problem A Dataset 1/Dataset/label information.zip"
+  max_samples: 12        # first 12 ids (1001..1012) - enough to exercise every step
+  cache_dir: "D:/Grok_working_space/apmcm-26/p1-sar-cache"
+
+split:
+  method: kmeans
+  n_clusters: 4          # small: 12 patches
+  ratios: {train: 0.60, val: 0.20, test: 0.20}
+  seed: 42
+  also_random_split: true
+  use: spatial
+
+model:
+  name: threshold
+  threshold:
+    mode: val_tuned
+    select_on: iou
+
+evaluate:
+  splits: [test]
+  boundary_metrics: true
+
+outputs:
+  dir: outputs
+
+smoke: true

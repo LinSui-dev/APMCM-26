@@ -1,0 +1,17 @@
+# Local artifacts
+p1-sar-baseline/outputs/
+p1-sar-baseline/.venv/
+p1-sar-baseline/_backup_*/
+**/__pycache__/
+*.pyc
+.Python
+p1-sar-cache/
+
+# Official datasets and root archives — do not commit
+Problem A Dataset 1/
+Problem A Dataset 2/
+Problem A Dataset 1.zip
+Problem A Dataset 2.zip
+*.zip
+2026 APMCM Problems A/
+2026 APMCM Problems A.zip

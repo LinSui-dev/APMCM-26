@@ -1,0 +1,4 @@
+# Optional but recommended: native GeoTIFF georeferencing.
+# If this fails to install on your machine, just skip it - the code
+# automatically falls back to a pure-Pillow TIFF-tag parser.
+rasterio>=1.3.10
