@@ -1,0 +1,15 @@
+﻿geoblock,positive_band,population,selected
+NE,0-5%,35,4
+NE,5-25%,6,4
+NW,0-5%,299,4
+NW,25-100%,128,4
+NW,5-25%,42,4
+NW,zero,2,2
+SE,0-5%,176,4
+SE,25-100%,95,4
+SE,5-25%,183,4
+SE,zero,12,4
+SW,0-5%,18,4
+SW,25-100%,1,1
+SW,5-25%,2,2
+SW,zero,1,1
