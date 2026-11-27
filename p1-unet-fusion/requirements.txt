@@ -1,0 +1,18 @@
+# Core dependencies for the P1 U-Net fusion pipelines.
+#
+# PyTorch is installed SEPARATELY so you can pick CPU-only or CUDA wheels
+# (see requirements-torch-cpu.txt / requirements-torch-cu121.txt and README.md):
+#     pip install -r requirements-torch-cpu.txt    # no GPU
+#     pip install -r requirements-torch-cu121.txt  # NVIDIA CUDA 12.x
+# then:
+#     pip install -r requirements.txt
+#
+# If you install torch yourself first, this file's "torch>=2.1" line is
+# already satisfied.
+
+numpy>=1.24
+Pillow>=10
+PyYAML>=6
+scipy>=1.10
+matplotlib>=3.7
+torch>=2.1

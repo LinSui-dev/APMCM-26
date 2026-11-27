@@ -1,0 +1,5 @@
+========================================================================
+NOT OFFICIAL RESULTS
+This is a SMOKE run on a small subset of patches. The numbers below are
+for pipeline verification only and must NOT be used as formal results.
+========================================================================

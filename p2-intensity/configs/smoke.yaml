@@ -1,0 +1,51 @@
+# ============================================================
+# SMOKE config for the P2 four-level intensity pipeline.
+# Numbers produced with this config are NOT OFFICIAL.
+#
+# - 17 locally sampled patches, subset split CSV (NOT the official
+#   684/160/156 spatial split)
+# - NO exported model masks -> synthetic masks (label + fixed-seed flips)
+# - thresholds calibrated on the smoke train+val truth p (13 patches) with the
+#   quantile rule; if the calibration is degenerate the fallback placeholder
+#   constants are used (logged, NOT OFFICIAL)
+#
+# Run from this delivery directory:
+#   python run_intensity.py --config configs/smoke.yaml
+# ============================================================
+
+smoke: true
+
+data:
+  optical_source: "../support/samples;../support/samples-extra"
+  sar_source: "../support/samples;../support/samples-extra"
+  label_source: "../support/samples;../support/samples-extra"
+  cache_dir: "outputs/smoke/cache"
+  ram_cache: false
+  backend: auto
+
+split:
+  split_csv: "outputs/smoke/split/smoke_split.csv"
+  allow_subset: true
+
+pred_masks:
+  source: synthetic
+  synthetic: {seed: 20261127, flip_p: 0.03}
+
+intensity:
+  rule: quantile          # quantiles of smoke train+val truth p
+  quantile_rule: {q: [0.50, 0.75, 0.90], method: linear}
+  min_calibration_samples: 10
+  fallback_if_degenerate: true
+  fallback_thresholds_pct: [5.0, 15.0, 30.0]   # placeholder constants, NOT OFFICIAL
+  critical_window_pp: 5.0
+
+sensitivity:
+  p_shifts_pp: [-10.0, -5.0, 5.0, 10.0]
+  area_scales: [0.8, 1.2]
+
+analysis:
+  calibrate_splits: [train, val]   # truth p only; test NEVER calibrates
+  grade_splits: [test, val]        # test = official split for grading; val = reference
+
+outputs:
+  dir: outputs

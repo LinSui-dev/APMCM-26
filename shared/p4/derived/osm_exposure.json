@@ -1,0 +1,103 @@
+{
+  "source": "Geofabrik guangxi-latest-free.shp.zip",
+  "flood_mask": "D:\\Grok_working_space\\apmcm-26\\shared\\p3\\derived\\newflood_final_20260716.tif",
+  "rows": [
+    {
+      "layer": "roads",
+      "n_features": 1783,
+      "total": 2465.26,
+      "unit": "km",
+      "exposed": 22.65,
+      "exposed_pct": 0.919
+    },
+    {
+      "layer": "buildings",
+      "n_features": 290,
+      "total": 75.68,
+      "unit": "ha",
+      "exposed": 0.43,
+      "exposed_pct": 0.568
+    },
+    {
+      "layer": "poi_hospital",
+      "n_features": 0,
+      "total": 0,
+      "unit": "count",
+      "exposed": 0,
+      "exposed_pct": 0.0
+    },
+    {
+      "layer": "poi_clinic",
+      "n_features": 0,
+      "total": 0,
+      "unit": "count",
+      "exposed": 0,
+      "exposed_pct": 0.0
+    },
+    {
+      "layer": "poi_doctors",
+      "n_features": 0,
+      "total": 0,
+      "unit": "count",
+      "exposed": 0,
+      "exposed_pct": 0.0
+    },
+    {
+      "layer": "poi_pharmacy",
+      "n_features": 0,
+      "total": 0,
+      "unit": "count",
+      "exposed": 0,
+      "exposed_pct": 0.0
+    },
+    {
+      "layer": "poi_police",
+      "n_features": 0,
+      "total": 0,
+      "unit": "count",
+      "exposed": 0,
+      "exposed_pct": 0.0
+    },
+    {
+      "layer": "poi_fire_station",
+      "n_features": 0,
+      "total": 0,
+      "unit": "count",
+      "exposed": 0,
+      "exposed_pct": 0.0
+    },
+    {
+      "layer": "poi_shelter",
+      "n_features": 0,
+      "total": 0,
+      "unit": "count",
+      "exposed": 0,
+      "exposed_pct": 0.0
+    },
+    {
+      "layer": "poi_town_hall",
+      "n_features": 0,
+      "total": 0,
+      "unit": "count",
+      "exposed": 0,
+      "exposed_pct": 0.0
+    }
+  ],
+  "road_classes": {
+    "residential": 514,
+    "unclassified": 400,
+    "tertiary": 276,
+    "motorway": 194,
+    "secondary": 143,
+    "motorway_link": 116,
+    "trunk": 44,
+    "primary": 40,
+    "service": 29,
+    "track": 8,
+    "secondary_link": 4,
+    "tertiary_link": 4,
+    "trunk_link": 3,
+    "steps": 3,
+    "primary_link": 2
+  }
+}

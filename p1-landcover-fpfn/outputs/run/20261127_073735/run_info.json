@@ -1,0 +1,158 @@
+{
+  "timestamp": "20261127_073740",
+  "not_official": false,
+  "not_official_reasons": [],
+  "not_official_rule": "NOT OFFICIAL iff: smoke=true | split.allow_subset=true | pred_masks.source=synthetic | proxy fell back to optical KMeans clusters",
+  "command": [
+    "run_landcover.py",
+    "--config",
+    "configs\\full.yaml"
+  ],
+  "data": {
+    "optical_source": "D:/Grok_working_space/apmcm-26/Problem A Dataset 2/Problem A Dataset 2/Dataset/pre-disaster optical images.zip",
+    "sar_source": "D:/Grok_working_space/apmcm-26/Problem A Dataset 1/Problem A Dataset 1/Dataset/post-disaster SAR images.zip",
+    "label_source": "D:/Grok_working_space/apmcm-26/Problem A Dataset 1/Problem A Dataset 1/Dataset/label information.zip",
+    "backend": "auto"
+  },
+  "pred_masks": {
+    "source": "model",
+    "dir_template": "D:/Grok_working_space/apmcm-26/p1-unet-fusion/outputs/concat_pred_masks/from_20261126_235633/{split}",
+    "synthetic_params": null
+  },
+  "proxy": {
+    "used": "worldcover",
+    "worldcover_paths": [
+      "D:/Grok_working_space/apmcm-26/shared/p4/worldcover/ESA_WorldCover_10m_2021_v200_N27E111_Map.tif",
+      "D:/Grok_working_space/apmcm-26/shared/p4/worldcover/ESA_WorldCover_10m_2021_v200_N27E114_Map.tif"
+    ],
+    "worldcover_tiles_loaded": [
+      "D:\\Grok_working_space\\apmcm-26\\shared\\p4\\worldcover\\ESA_WorldCover_10m_2021_v200_N27E111_Map.tif (rasterio)",
+      "D:\\Grok_working_space\\apmcm-26\\shared\\p4\\worldcover\\ESA_WorldCover_10m_2021_v200_N27E114_Map.tif (rasterio)"
+    ],
+    "kmeans_params": null,
+    "class_scheme": [
+      {
+        "class": "forest_shrub_grass",
+        "label": "乔木/灌草 (WorldCover 10+20+30)",
+        "codes": [
+          10,
+          20,
+          30
+        ]
+      },
+      {
+        "class": "cropland",
+        "label": "农田 (WorldCover 40)",
+        "codes": [
+          40
+        ]
+      },
+      {
+        "class": "built_up",
+        "label": "建成区 (WorldCover 50)",
+        "codes": [
+          50
+        ]
+      },
+      {
+        "class": "bare",
+        "label": "裸地 (WorldCover 60)",
+        "codes": [
+          60
+        ]
+      },
+      {
+        "class": "water_wetland",
+        "label": "永久水体/湿地 (WorldCover 80+90+95)",
+        "codes": [
+          80,
+          90,
+          95
+        ]
+      },
+      {
+        "class": "other",
+        "label": "其他 (WorldCover 70/100/未定义值)",
+        "codes": [
+          70,
+          100
+        ]
+      }
+    ]
+  },
+  "split": {
+    "split_csv": "D:/Grok_working_space/apmcm-26/p1-sar-baseline/outputs/run_20261126_180431/split/spatial_split.csv",
+    "counts_in_csv": {
+      "test": 156,
+      "val": 160
+    },
+    "hard_check": "passed (684/160/156)"
+  },
+  "analysis": {
+    "splits": [
+      "test",
+      "val"
+    ],
+    "split_roles": {
+      "test": "official stratification",
+      "val": "reference only (NOT official)"
+    },
+    "grid": "sar",
+    "n_patches_analyzed": {
+      "test": 156,
+      "val": 160
+    },
+    "skipped": []
+  },
+  "known_anomalies": [
+    {
+      "id": 1001,
+      "split_in_csv": "test",
+      "note": "audit: river-channel pre-existing dark water partly labeled 1 (mixed)"
+    },
+    {
+      "id": 1225,
+      "split_in_csv": "train",
+      "note": "audit: recorded; NOT a high-confidence 'pre-existing water labeled 1' example"
+    },
+    {
+      "id": 1375,
+      "split_in_csv": "val",
+      "note": "audit: pre-existing lake almost fully labeled 1 (behaves like all post-flood water)"
+    },
+    {
+      "id": 1700,
+      "split_in_csv": "val",
+      "note": "to verify (待核): ~98% of pixels labeled 1, interpretation unclear"
+    }
+  ],
+  "area_conventions": {
+    "stratification_areas": "per-row pixel areas of the analysis grid's own georeferencing (~75 m2/px at ~29N, computed per file, never a hard-coded constant); one single grid per run - no mixing of two georefs in one area set",
+    "narrow_pixel_note": "the 9 E-W-narrow-pixel labels are in TRAIN only; test/val stratification is unaffected"
+  },
+  "locked_reference": {
+    "note": "locked official P1 numbers, quoted verbatim from the Res-verified official comparison (test set n=156, evaluated once). NOT recomputed by this pipeline; these remain authoritative.",
+    "concat": {
+      "merged_iou": 0.84943225,
+      "precision": 0.93482861,
+      "recall": 0.9029002,
+      "f1": 0.91858704,
+      "mean_abs_rel_err": 0.41515186,
+      "pred_total_area_km2": 169.047
+    },
+    "dual": {
+      "merged_iou": 0.84103351,
+      "precision": 0.90637838,
+      "recall": 0.9210467,
+      "f1": 0.91365367,
+      "mean_abs_rel_err": 0.786897,
+      "pred_total_area_km2": 177.872
+    },
+    "truth_total_area_km2": 175.072,
+    "sar_threshold_baseline": {
+      "merged_iou": 0.43351633,
+      "mean_abs_rel_err": 29.64031374,
+      "pred_total_area_km2": 349.397
+    }
+  }
+}

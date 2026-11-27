@@ -1,0 +1,4 @@
+﻿PID=119024
+LOG=D:\Grok_working_space\apmcm-26\p1-sar-baseline\outputs\official_rerun_20261126_180430.log
+ERR=D:\Grok_working_space\apmcm-26\p1-sar-baseline\outputs\official_rerun_20261126_180430.err.log
+STARTED=2026-11-26 18:04:30

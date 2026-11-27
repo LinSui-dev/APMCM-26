@@ -1,0 +1,5 @@
+truth_grade,pred_general,pred_relatively_strong,pred_strong,pred_extremely_strong,truth_total
+general,45,2,0,0,47
+relatively_strong,7,42,1,0,50
+strong,0,6,34,1,41
+extremely_strong,0,0,0,18,18

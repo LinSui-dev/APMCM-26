@@ -1,0 +1,157 @@
+id,split,is_known_anomaly,anomaly_note,a_true_km2,a_study_true_km2,p_true_pct,grade_true,grade_true_name,a_pred_km2,a_study_pred_km2,p_pred_pct,grade_pred,grade_pred_name,nearest_tau_pct,dist_to_nearest_tau_pp,is_critical,grade_changed
+1001,test,1,audit: river-channel pre-existing dark water partly labeled 1 (mixed),0.82638096,4.9338787,16.749114,1,relatively_strong (relatively strong / 较强),0.69235837,4.93164455,14.039097,1,relatively_strong (relatively strong / 较强),17.820838,3.781741,1,0
+1002,test,0,,0.96388408,4.9338787,19.536031,2,strong (strong / 强),0.88774911,4.93164455,18.001077,2,strong (strong / 强),17.820838,0.180238,1,0
+1003,test,0,,1.41756331,4.9338787,28.731215,2,strong (strong / 强),1.32473212,4.93164455,26.861873,2,strong (strong / 强),17.820838,9.041035,0,0
+1004,test,0,,0.25205513,4.9338787,5.108661,1,relatively_strong (relatively strong / 较强),0.24539314,4.93164455,4.975889,1,relatively_strong (relatively strong / 较强),3.214956,1.760932,1,0
+1005,test,0,,1.46979409,4.9338787,29.78983,2,strong (strong / 强),1.47462843,4.93164455,29.901353,2,strong (strong / 强),17.820838,12.080514,0,0
+1049,test,0,,0.62964059,4.93289634,12.764116,1,relatively_strong (relatively strong / 较强),0.41440303,4.93066242,8.404612,1,relatively_strong (relatively strong / 较强),3.214956,5.189655,0,0
+1050,test,0,,1.09103607,4.93289634,22.117555,2,strong (strong / 强),0.93074031,4.93066242,18.876578,2,strong (strong / 强),17.820838,1.055739,1,0
+1051,test,0,,0.26163365,4.93289634,5.303855,1,relatively_strong (relatively strong / 较强),0.21998796,4.93066242,4.461631,1,relatively_strong (relatively strong / 较强),3.214956,1.246674,1,0
+1052,test,0,,1.1216006,4.93289634,22.737161,2,strong (strong / 强),0.93007179,4.93066242,18.863019,2,strong (strong / 强),17.820838,1.042181,1,0
+1053,test,0,,0.66666055,4.93289634,13.514587,1,relatively_strong (relatively strong / 较强),0.50685892,4.93066242,10.279733,1,relatively_strong (relatively strong / 较强),3.214956,7.064776,0,0
+1054,test,0,,1.11020674,4.93289634,22.506184,2,strong (strong / 强),1.08789562,4.93066242,22.063884,2,strong (strong / 强),17.820838,4.243046,1,0
+1056,test,0,,0.67981246,4.93289634,13.781203,1,relatively_strong (relatively strong / 较强),0.52369787,4.93066242,10.621248,1,relatively_strong (relatively strong / 较强),17.820838,7.19959,0,0
+1057,test,0,,0.59281529,4.93289634,12.017591,1,relatively_strong (relatively strong / 较强),0.53860297,4.93066242,10.923542,1,relatively_strong (relatively strong / 较强),17.820838,6.897296,0,0
+1105,test,0,,0.45973915,4.93191286,9.321721,1,relatively_strong (relatively strong / 较强),0.35873563,4.9296796,7.277058,1,relatively_strong (relatively strong / 较强),3.214956,4.062101,1,0
+1106,test,0,,0.66312906,4.93191286,13.445677,1,relatively_strong (relatively strong / 较强),0.56617188,4.9296796,11.484963,1,relatively_strong (relatively strong / 较强),17.820838,6.335875,0,0
+1107,test,0,,0.80948692,4.93191286,16.413245,1,relatively_strong (relatively strong / 较强),0.56984961,4.9296796,11.559567,1,relatively_strong (relatively strong / 较强),17.820838,6.261271,0,0
+1108,test,0,,1.31107894,4.93191286,26.583579,2,strong (strong / 强),1.21923785,4.9296796,24.732598,2,strong (strong / 强),17.820838,6.91176,0,0
+1110,test,0,,0.85614482,4.93191286,17.359285,1,relatively_strong (relatively strong / 较强),0.81002062,4.9296796,16.431506,1,relatively_strong (relatively strong / 较强),17.820838,1.389332,1,0
+1111,test,0,,1.01108592,4.93191286,20.500888,2,strong (strong / 强),1.02544786,4.9296796,20.801511,2,strong (strong / 强),17.820838,2.980673,1,0
+1112,test,0,,0.90425491,4.93191286,18.334771,2,strong (strong / 强),0.76310294,4.9296796,15.479768,1,relatively_strong (relatively strong / 较强),17.820838,2.341071,1,1
+1113,test,0,,1.89864961,4.93191286,38.497225,2,strong (strong / 强),1.82053474,4.9296796,36.930082,2,strong (strong / 强),17.820838,19.109244,0,0
+1160,test,0,,0.52932416,4.93092915,10.734775,1,relatively_strong (relatively strong / 较强),0.38709445,4.92869611,7.853892,1,relatively_strong (relatively strong / 较强),3.214956,4.638935,1,0
+1161,test,0,,0.97753293,4.93092915,19.824518,2,strong (strong / 强),0.6939364,4.92869611,14.079513,1,relatively_strong (relatively strong / 较强),17.820838,3.741325,1,1
+1162,test,0,,1.27987381,4.93092915,25.956037,2,strong (strong / 强),1.07691636,4.92869611,21.849924,2,strong (strong / 强),17.820838,4.029086,1,0
+1163,test,0,,1.0088032,4.93092915,20.458684,2,strong (strong / 强),0.99826573,4.92869611,20.254155,2,strong (strong / 强),17.820838,2.433317,1,0
+1164,test,0,,1.26689849,4.93092915,25.692896,2,strong (strong / 强),1.27444771,4.92869611,25.857705,2,strong (strong / 强),17.820838,8.036867,0,0
+1165,test,0,,0.91424161,4.93092915,18.54096,2,strong (strong / 强),0.77454558,4.92869611,15.71502,1,relatively_strong (relatively strong / 较强),17.820838,2.105818,1,1
+1166,test,0,,0.61487042,4.93092915,12.469666,1,relatively_strong (relatively strong / 较强),0.51840084,4.92869611,10.518012,1,relatively_strong (relatively strong / 较强),17.820838,7.302826,0,0
+1211,test,0,,0.22598854,4.9299443,4.583998,1,relatively_strong (relatively strong / 较强),0.13745705,4.92771193,2.78947,0,general (general / 一般),3.214956,0.425486,1,1
+1212,test,0,,0.85913776,4.9299443,17.426926,1,relatively_strong (relatively strong / 较强),0.51265139,4.92771193,10.403437,1,relatively_strong (relatively strong / 较强),3.214956,7.18848,0,0
+1213,test,0,,1.79732111,4.9299443,36.457229,2,strong (strong / 强),1.5812409,4.92771193,32.088745,2,strong (strong / 强),17.820838,14.267907,0,0
+1214,test,0,,2.10930727,4.9299443,42.785621,2,strong (strong / 强),2.05835156,4.92771193,41.770939,2,strong (strong / 强),17.820838,23.950101,0,0
+1215,test,0,,1.29208032,4.9299443,26.208822,2,strong (strong / 强),1.05796041,4.92771193,21.469607,2,strong (strong / 强),17.820838,3.648769,1,0
+1216,test,0,,1.02901151,4.9299443,20.87268,2,strong (strong / 强),0.89042082,4.92771193,18.069661,2,strong (strong / 强),17.820838,0.248822,1,0
+1217,test,0,,1.76530224,4.9299443,35.807752,2,strong (strong / 强),1.71750892,4.92771193,34.854085,2,strong (strong / 强),17.820838,17.033247,0,0
+1261,test,0,,0.32842565,4.92895922,6.663185,1,relatively_strong (relatively strong / 较强),0.15222277,4.92672708,3.089734,0,general (general / 一般),3.214956,0.125222,1,1
+1262,test,0,,0.6566413,4.92895922,13.322109,1,relatively_strong (relatively strong / 较强),0.27776475,4.92672708,5.637916,1,relatively_strong (relatively strong / 较强),3.214956,2.42296,1,0
+1263,test,0,,0.97479586,4.92895922,19.776911,2,strong (strong / 强),0.603283,4.92672708,12.245107,1,relatively_strong (relatively strong / 较强),17.820838,5.575731,0,1
+1264,test,0,,1.09804864,4.92895922,22.277495,2,strong (strong / 强),0.74309704,4.92672708,15.082975,1,relatively_strong (relatively strong / 较强),17.820838,2.737863,1,1
+1265,test,0,,1.50180251,4.92895922,30.468958,2,strong (strong / 强),1.31430679,4.92672708,26.677077,2,strong (strong / 强),17.820838,8.856239,0,0
+1266,test,0,,0.82798782,4.92895922,16.798431,1,relatively_strong (relatively strong / 较强),0.69221977,4.92672708,14.050297,1,relatively_strong (relatively strong / 较强),17.820838,3.770541,1,0
+1313,test,0,,0.7836728,4.92797302,15.902538,1,relatively_strong (relatively strong / 较强),0.62344913,4.92574154,12.65696,1,relatively_strong (relatively strong / 较强),17.820838,5.163878,0,0
+1314,test,0,,0.64246074,4.92797302,13.037018,1,relatively_strong (relatively strong / 较强),0.40082469,4.92574154,8.137347,1,relatively_strong (relatively strong / 较强),3.214956,4.922391,1,0
+1315,test,0,,0.47492044,4.92797302,9.637237,1,relatively_strong (relatively strong / 较强),0.27342809,4.92574154,5.551003,1,relatively_strong (relatively strong / 较强),3.214956,2.336047,1,0
+1316,test,0,,0.33086298,4.92797302,6.713977,1,relatively_strong (relatively strong / 较强),0.2600622,4.92574154,5.279656,1,relatively_strong (relatively strong / 较强),3.214956,2.064699,1,0
+1317,test,0,,0.47931375,4.92797302,9.726387,1,relatively_strong (relatively strong / 较强),0.53058157,4.92574154,10.771608,1,relatively_strong (relatively strong / 较强),17.820838,7.04923,0,0
+1318,test,0,,0.46834291,4.92797302,9.503764,1,relatively_strong (relatively strong / 较强),0.45286885,4.92574154,9.193922,1,relatively_strong (relatively strong / 较强),3.214956,5.978966,0,0
+1364,test,0,,1.18661094,4.92698657,24.083909,2,strong (strong / 强),1.00076661,4.92475532,20.321144,2,strong (strong / 强),17.820838,2.500306,1,0
+1365,test,0,,1.65474228,4.92698657,33.585281,2,strong (strong / 强),1.52579139,4.92475532,30.982075,2,strong (strong / 强),17.820838,13.161237,0,0
+1366,test,0,,1.65090632,4.92698657,33.507425,2,strong (strong / 强),1.67278227,4.92475532,33.96681,2,strong (strong / 强),17.820838,16.145972,0,0
+1367,test,0,,0.6528424,4.92698657,13.250339,1,relatively_strong (relatively strong / 较强),0.72723632,4.92475532,14.766953,1,relatively_strong (relatively strong / 较强),17.820838,3.053885,1,0
+1369,test,0,,0.16674852,4.92698657,3.384392,1,relatively_strong (relatively strong / 较强),0.32995353,4.92475532,6.699897,1,relatively_strong (relatively strong / 较强),3.214956,3.484941,1,0
+1370,test,0,,0.30387351,4.92698657,6.167533,1,relatively_strong (relatively strong / 较强),0.29554604,4.92475532,6.001233,1,relatively_strong (relatively strong / 较强),3.214956,2.786277,1,0
+1416,test,0,,2.14698878,4.925999,43.58484,2,strong (strong / 强),2.06780688,4.92376842,41.996428,2,strong (strong / 强),17.820838,24.17559,0,0
+1417,test,0,,2.32179517,4.925999,47.133488,2,strong (strong / 强),2.34967923,4.92376842,47.721156,2,strong (strong / 强),17.820838,29.900318,0,0
+1418,test,0,,1.64946481,4.925999,33.484879,2,strong (strong / 强),1.62993756,4.92376842,33.103457,2,strong (strong / 强),17.820838,15.282619,0,0
+1419,test,0,,2.37160731,4.925999,48.144697,2,strong (strong / 强),2.36151767,4.92376842,47.961591,2,strong (strong / 强),17.820838,30.140753,0,0
+1420,test,0,,2.06670294,4.925999,41.955001,2,strong (strong / 强),1.99942582,4.92376842,40.607633,2,strong (strong / 强),17.820838,22.786795,0,0
+1491,test,0,,4.90982752,4.91027707,99.990845,3,extremely_strong (extremely strong / 极强),4.90173584,4.91027743,99.826047,3,extremely_strong (extremely strong / 极强),78.915276,20.91077,0,0
+1493,test,0,,4.74685674,4.91027707,96.671872,3,extremely_strong (extremely strong / 极强),4.63356437,4.91027743,94.364614,3,extremely_strong (extremely strong / 极强),78.915276,15.449338,0,0
+1494,test,0,,4.89177116,4.91027707,99.623119,3,extremely_strong (extremely strong / 极强),4.89281999,4.91027743,99.644471,3,extremely_strong (extremely strong / 极强),78.915276,20.729195,0,0
+1495,test,0,,3.85705677,4.91027707,78.550695,2,strong (strong / 强),3.98270952,4.91027743,81.109664,3,extremely_strong (extremely strong / 极强),78.915276,2.194387,1,1
+1496,test,0,,2.13407313,4.91027707,43.461359,2,strong (strong / 强),2.14703584,4.91027743,43.725347,2,strong (strong / 强),17.820838,25.904509,0,0
+1497,test,0,,0.62284484,4.91027707,12.684515,1,relatively_strong (relatively strong / 较强),0.7257009,4.91027743,14.779224,1,relatively_strong (relatively strong / 较强),17.820838,3.041614,1,0
+1498,test,0,,0.28463807,4.91027707,5.796782,1,relatively_strong (relatively strong / 较强),0.41200472,4.91027743,8.390661,1,relatively_strong (relatively strong / 较强),3.214956,5.175704,0,0
+1499,test,0,,0.16924923,4.91027707,3.446837,1,relatively_strong (relatively strong / 较强),0.24402772,4.91027743,4.969734,1,relatively_strong (relatively strong / 较强),3.214956,1.754777,1,0
+1500,test,0,,0.12774698,4.91027707,2.601625,0,general (general / 一般),0.15277271,4.91027743,3.111285,0,general (general / 一般),3.214956,0.103672,1,0
+1501,test,0,,0.11313943,4.91027707,2.304135,0,general (general / 一般),0.10677147,4.91027743,2.174449,0,general (general / 一般),3.214956,1.040508,1,0
+1549,test,0,,4.87385003,4.90928023,99.278301,3,extremely_strong (extremely strong / 极强),4.8805169,4.9092806,99.414095,3,extremely_strong (extremely strong / 极强),78.915276,20.498819,0,0
+1551,test,0,,4.90680806,4.90928023,99.949643,3,extremely_strong (extremely strong / 极强),4.90725786,4.9092806,99.958798,3,extremely_strong (extremely strong / 极强),78.915276,21.043521,0,0
+1552,test,0,,4.8806655,4.90928023,99.41713,3,extremely_strong (extremely strong / 极强),4.89070312,4.9092806,99.621585,3,extremely_strong (extremely strong / 极强),78.915276,20.706308,0,0
+1553,test,0,,4.83841329,4.90928023,98.55647,3,extremely_strong (extremely strong / 极强),4.87347198,4.9092806,99.270593,3,extremely_strong (extremely strong / 极强),78.915276,20.355317,0,0
+1554,test,0,,1.03666038,4.90928023,21.116342,2,strong (strong / 强),1.07059554,4.9092806,21.807585,2,strong (strong / 强),17.820838,3.986747,1,0
+1555,test,0,,1.35580783,4.90928023,27.617243,2,strong (strong / 强),1.6678946,4.9092806,33.974318,2,strong (strong / 强),17.820838,16.15348,0,0
+1556,test,0,,0.53156471,4.90928023,10.827752,1,relatively_strong (relatively strong / 较强),0.71337394,4.9092806,14.53113,1,relatively_strong (relatively strong / 较强),17.820838,3.289708,1,0
+1557,test,0,,0.12390044,4.90928023,2.5238,0,general (general / 一般),0.20510268,4.9092806,4.177856,1,relatively_strong (relatively strong / 较强),3.214956,0.9629,1,1
+1558,test,0,,0.04524611,4.90928023,0.921644,0,general (general / 一般),0.07146309,4.9092806,1.455673,0,general (general / 一般),3.214956,1.759283,1,0
+1559,test,0,,0.01715381,4.90928023,0.349416,0,general (general / 一般),0.09827721,4.9092806,2.001866,0,general (general / 一般),3.214956,1.213091,1,0
+1603,test,0,,4.86102426,4.90828272,99.037169,3,extremely_strong (extremely strong / 极强),4.89847281,4.90828309,99.800128,3,extremely_strong (extremely strong / 极强),78.915276,20.884852,0,0
+1604,test,0,,4.905362,4.90828272,99.940494,3,extremely_strong (extremely strong / 极强),4.90476314,4.90828309,99.928286,3,extremely_strong (extremely strong / 极强),78.915276,21.013009,0,0
+1605,test,0,,4.73648451,4.90828272,96.499831,3,extremely_strong (extremely strong / 极强),4.70083773,4.90828309,95.773566,3,extremely_strong (extremely strong / 极强),78.915276,16.858289,0,0
+1606,test,0,,1.60620374,4.90828272,32.724353,2,strong (strong / 强),1.64754565,4.90828309,33.566639,2,strong (strong / 强),17.820838,15.745801,0,0
+1607,test,0,,0.4491996,4.90828272,9.151869,1,relatively_strong (relatively strong / 较强),0.45945975,4.90828309,9.360906,1,relatively_strong (relatively strong / 较强),3.214956,6.145949,0,0
+1608,test,0,,2.15615081,4.90828272,43.928823,2,strong (strong / 强),2.21419675,4.90828309,45.111431,2,strong (strong / 强),17.820838,27.290593,0,0
+1609,test,0,,0.83730786,4.90828272,17.05908,1,relatively_strong (relatively strong / 较强),0.94605832,4.90828309,19.27473,2,strong (strong / 强),17.820838,1.453892,1,1
+1610,test,0,,0.03692372,4.90828272,0.752274,0,general (general / 一般),0.04426277,4.90828309,0.901797,0,general (general / 一般),3.214956,2.313159,1,0
+1611,test,0,,0.02254276,4.90828272,0.45928,0,general (general / 一般),0.02778668,4.90828309,0.566118,0,general (general / 一般),3.214956,2.648838,1,0
+1646,test,0,,0.2512663,4.90828272,5.11923,1,relatively_strong (relatively strong / 较强),0.24370315,4.90828309,4.96514,1,relatively_strong (relatively strong / 较强),3.214956,1.750184,1,0
+1655,test,0,,4.77399954,4.90728452,97.283936,3,extremely_strong (extremely strong / 极强),4.83921988,4.90728489,98.61298,3,extremely_strong (extremely strong / 极强),78.915276,19.697704,0,0
+1656,test,0,,4.82064726,4.90728452,98.234517,3,extremely_strong (extremely strong / 极强),4.8282106,4.90728489,98.388635,3,extremely_strong (extremely strong / 极强),78.915276,19.473358,0,0
+1657,test,0,,4.8264877,4.90728452,98.353533,3,extremely_strong (extremely strong / 极强),4.81869973,4.90728489,98.194823,3,extremely_strong (extremely strong / 极强),78.915276,19.279547,0,0
+1658,test,0,,4.21587219,4.90728452,85.91049,3,extremely_strong (extremely strong / 极强),4.15858831,4.90728489,84.743161,3,extremely_strong (extremely strong / 极强),78.915276,5.827884,0,0
+1659,test,0,,2.36568198,4.90728452,48.207557,2,strong (strong / 强),2.42348724,4.90728489,49.385501,2,strong (strong / 强),78.915276,29.529775,0,0
+1660,test,0,,0.72102773,4.90728452,14.693009,1,relatively_strong (relatively strong / 较强),0.78489964,4.90728489,15.994581,1,relatively_strong (relatively strong / 较强),17.820838,1.826258,1,0
+1661,test,0,,0.18704104,4.90728452,3.811498,1,relatively_strong (relatively strong / 较强),0.21549479,4.90728489,4.391324,1,relatively_strong (relatively strong / 较强),3.214956,1.176368,1,0
+1662,test,0,,0.58046059,4.90728452,11.82855,1,relatively_strong (relatively strong / 较强),0.57828893,4.90728489,11.784295,1,relatively_strong (relatively strong / 较强),17.820838,6.036543,0,0
+1663,test,0,,0.02747981,4.90728452,0.55998,0,general (general / 一般),0.019019,4.90728489,0.387567,0,general (general / 一般),3.214956,2.82739,1,0
+1696,test,0,,0.01617356,4.90728452,0.329583,0,general (general / 一般),0.02560859,4.90728489,0.521848,0,general (general / 一般),3.214956,2.693108,1,0
+1697,test,0,,0.03496839,4.90728452,0.712581,0,general (general / 一般),0.04687336,4.90728489,0.955179,0,general (general / 一般),3.214956,2.259777,1,0
+1698,test,0,,0.36563102,4.90728452,7.450781,1,relatively_strong (relatively strong / 较强),0.27825029,4.90728489,5.670148,1,relatively_strong (relatively strong / 较强),3.214956,2.455191,1,0
+1709,test,0,,4.86757853,4.90628565,99.211071,3,extremely_strong (extremely strong / 极强),4.8649584,4.90628602,99.15766,3,extremely_strong (extremely strong / 极强),78.915276,20.242383,0,0
+1710,test,0,,4.89460615,4.90628565,99.761948,3,extremely_strong (extremely strong / 极强),4.78402477,4.90628602,97.508069,3,extremely_strong (extremely strong / 极强),78.915276,18.592793,0,0
+1711,test,0,,4.40204644,4.90628565,89.722588,3,extremely_strong (extremely strong / 极强),4.41791939,4.90628602,90.046104,3,extremely_strong (extremely strong / 极强),78.915276,11.130827,0,0
+1712,test,0,,1.54029313,4.90628565,31.394282,2,strong (strong / 强),1.54792916,4.90628602,31.549917,2,strong (strong / 强),17.820838,13.729079,0,0
+1713,test,0,,0.7459927,4.90628565,15.204836,1,relatively_strong (relatively strong / 较强),0.81045072,4.90628602,16.518619,1,relatively_strong (relatively strong / 较强),17.820838,1.302219,1,0
+1745,test,0,,0.0152722,4.90628565,0.311278,0,general (general / 一般),0.04065016,4.90628602,0.828532,0,general (general / 一般),3.214956,2.386424,1,0
+1746,test,0,,0.04843752,4.90628565,0.987254,0,general (general / 一般),0.07179566,4.90628602,1.46334,0,general (general / 一般),3.214956,1.751616,1,0
+1747,test,0,,0.0217108,4.90628565,0.44251,0,general (general / 一般),0.03892892,4.90628602,0.79345,0,general (general / 一般),3.214956,2.421507,1,0
+1748,test,0,,0.05913899,4.90628565,1.205372,0,general (general / 一般),0.06490427,4.90628602,1.32288,0,general (general / 一般),3.214956,1.892077,1,0
+1749,test,0,,0.02126232,4.90628565,0.433369,0,general (general / 一般),0.02695213,4.90628602,0.549339,0,general (general / 一般),3.214956,2.665618,1,0
+1750,test,0,,0.62181749,4.90628565,12.673895,1,relatively_strong (relatively strong / 较强),0.26674237,4.90628602,5.436747,1,relatively_strong (relatively strong / 较强),3.214956,2.221791,1,0
+1763,test,0,,4.51257902,4.9052861,91.994207,3,extremely_strong (extremely strong / 极强),4.52582691,4.90528647,92.264273,3,extremely_strong (extremely strong / 极强),78.915276,13.348997,0,0
+1764,test,0,,2.00209441,4.9052861,40.815039,2,strong (strong / 强),2.00890676,4.90528647,40.953913,2,strong (strong / 强),17.820838,23.133075,0,0
+1796,test,0,,0.00733554,4.9052861,0.149544,0,general (general / 一般),0.02739501,4.90528647,0.558479,0,general (general / 一般),3.214956,2.656477,1,0
+1797,test,0,,0.02477615,4.9052861,0.505091,0,general (general / 一般),0.03989568,4.90528647,0.81332,0,general (general / 一般),3.214956,2.401636,1,0
+1798,test,0,,0.03779785,4.9052861,0.770553,0,general (general / 一般),0.03420604,4.90528647,0.69733,0,general (general / 一般),3.214956,2.517626,1,0
+1799,test,0,,0.02200578,4.9052861,0.448614,0,general (general / 一般),0.02634634,4.90528647,0.537101,0,general (general / 一般),3.214956,2.677855,1,0
+1800,test,0,,0.04925348,4.9052861,1.00409,0,general (general / 一般),0.07290347,4.90528647,1.486223,0,general (general / 一般),3.214956,1.728734,1,0
+1801,test,0,,0.00935552,4.9052861,0.190723,0,general (general / 一般),0.01234967,4.90528647,0.251762,0,general (general / 一般),3.214956,2.963194,1,0
+1802,test,0,,1.08935411,4.9052861,22.207759,2,strong (strong / 强),0.31623858,4.90528647,6.446893,1,relatively_strong (relatively strong / 较强),3.214956,3.231937,1,1
+1848,test,0,,0.00995302,4.90428587,0.202945,0,general (general / 一般),0.02072881,4.90428624,0.422667,0,general (general / 一般),3.214956,2.792289,1,0
+1849,test,0,,0.26491162,4.90428587,5.401635,1,relatively_strong (relatively strong / 较强),0.29618955,4.90428624,6.039402,1,relatively_strong (relatively strong / 较强),3.214956,2.824445,1,0
+1850,test,0,,0.02701554,4.90428587,0.550856,0,general (general / 一般),0.02439622,4.90428624,0.497447,0,general (general / 一般),3.214956,2.71751,1,0
+1851,test,0,,0.03083126,4.90428587,0.628659,0,general (general / 一般),0.02424583,4.90428624,0.49438,0,general (general / 一般),3.214956,2.720576,1,0
+1852,test,0,,0.03554423,4.90428587,0.724759,0,general (general / 一般),0.04392518,4.90428624,0.895649,0,general (general / 一般),3.214956,2.319308,1,0
+1853,test,0,,0.08156513,4.90428587,1.66314,0,general (general / 一般),0.0603136,4.90428624,1.229814,0,general (general / 一般),3.214956,1.985142,1,0
+1854,test,0,,0.01339546,4.90428587,0.273138,0,general (general / 一般),0.14203809,4.90428624,2.896203,0,general (general / 一般),3.214956,0.318753,1,0
+1855,test,0,,0.06779485,4.90428587,1.382359,0,general (general / 一般),0.11074728,4.90428624,2.258173,0,general (general / 一般),3.214956,0.956783,1,0
+1893,test,0,,0.0,4.92514799,0.0,0,general (general / 一般),0.0,4.92514835,0.0,0,general (general / 一般),3.214956,3.214956,1,0
+1901,test,0,,0.01376604,4.90328496,0.280751,0,general (general / 一般),0.03074916,4.90328533,0.627113,0,general (general / 一般),3.214956,2.587843,1,0
+1902,test,0,,0.06951035,4.90328496,1.417628,0,general (general / 一般),0.09083472,4.90328533,1.852528,0,general (general / 一般),3.214956,1.362429,1,0
+1903,test,0,,0.00613508,4.90328496,0.125122,0,general (general / 一般),0.07459449,4.90328533,1.521317,0,general (general / 一般),3.214956,1.69364,1,0
+1904,test,0,,0.21198432,4.92514799,4.304121,1,relatively_strong (relatively strong / 较强),0.17313428,4.92514835,3.515311,1,relatively_strong (relatively strong / 较强),3.214956,0.300355,1,0
+1905,test,0,,0.05050055,4.90328496,1.029933,0,general (general / 一般),0.03875477,4.90328533,0.790384,0,general (general / 一般),3.214956,2.424573,1,0
+1906,test,0,,0.02319396,4.90328496,0.473029,0,general (general / 一般),0.03823332,4.90328533,0.779749,0,general (general / 一般),3.214956,2.435207,1,0
+1907,test,0,,0.07534261,4.90328496,1.536574,0,general (general / 一般),0.10631807,4.90328533,2.168303,0,general (general / 一般),3.214956,1.046654,1,0
+1908,test,0,,0.09075433,4.90328496,1.850888,0,general (general / 一般),0.20836784,4.90328533,4.249556,1,relatively_strong (relatively strong / 较强),3.214956,1.034599,1,1
+1909,test,0,,0.197067,4.90328496,4.019081,1,relatively_strong (relatively strong / 较强),0.22407858,4.90328533,4.569968,1,relatively_strong (relatively strong / 较强),3.214956,1.355012,1,0
+1910,test,0,,0.12865104,4.92514799,2.612125,0,general (general / 一般),0.02126659,4.92514835,0.431796,0,general (general / 一般),3.214956,2.783161,1,0
+1918,test,0,,0.16179515,4.92514799,3.285082,1,relatively_strong (relatively strong / 较强),0.06485346,4.92514835,1.316782,0,general (general / 一般),3.214956,1.898175,1,1
+1929,test,0,,0.10182715,4.92514799,2.067494,0,general (general / 一般),0.13834911,4.92514835,2.809034,0,general (general / 一般),3.214956,0.405922,1,0
+1940,test,0,,0.17608278,4.92514799,3.575177,1,relatively_strong (relatively strong / 较强),0.15180767,4.92514835,3.082296,0,general (general / 一般),3.214956,0.13266,1,1
+1951,test,0,,0.1538401,4.92514799,3.123563,0,general (general / 一般),0.1258065,4.92514835,2.55437,0,general (general / 一般),3.214956,0.660587,1,0
+1959,test,0,,0.01129524,4.90228337,0.230408,0,general (general / 一般),0.0225902,4.90228374,0.46081,0,general (general / 一般),3.214956,2.754147,1,0
+1960,test,0,,0.01129499,4.90228337,0.230403,0,general (general / 一般),0.02116942,4.90228374,0.431828,0,general (general / 一般),3.214956,2.783129,1,0
+1961,test,0,,0.0219916,4.90228337,0.448599,0,general (general / 一般),0.02550743,4.90228374,0.520317,0,general (general / 一般),3.214956,2.694639,1,0
+1962,test,0,,0.18269665,4.92514799,3.709465,1,relatively_strong (relatively strong / 较强),0.13933455,4.92514835,2.829043,0,general (general / 一般),3.214956,0.385914,1,1
+1963,test,0,,0.02528397,4.90228337,0.515759,0,general (general / 一般),0.01772871,4.90228374,0.361642,0,general (general / 一般),3.214956,2.853315,1,0
+1964,test,0,,0.00905086,4.90228337,0.184625,0,general (general / 一般),0.01585808,4.90228374,0.323483,0,general (general / 一般),3.214956,2.891473,1,0
+1965,test,0,,0.09485456,4.90228337,1.934906,0,general (general / 一般),0.08826871,4.90228374,1.800563,0,general (general / 一般),3.214956,1.414393,1,0
+1966,test,0,,0.07106258,4.90228337,1.449581,0,general (general / 一般),0.14227475,4.90228374,2.902214,0,general (general / 一般),3.214956,0.312743,1,0
+1967,test,0,,0.36480968,4.90228337,7.441628,1,relatively_strong (relatively strong / 较强),0.31424663,4.90228374,6.410209,1,relatively_strong (relatively strong / 较强),3.214956,3.195253,1,0
+1968,test,0,,0.07733139,4.92514799,1.570133,0,general (general / 一般),0.07530276,4.92514835,1.528944,0,general (general / 一般),3.214956,1.686012,1,0
+1976,test,0,,0.20178227,4.92514799,4.096979,1,relatively_strong (relatively strong / 较强),0.16082555,4.92514835,3.265395,1,relatively_strong (relatively strong / 较强),3.214956,0.050439,1,0
+1987,test,0,,0.18472508,4.92514799,3.75065,1,relatively_strong (relatively strong / 较强),0.14248883,4.92514835,2.893087,0,general (general / 一般),3.214956,0.321869,1,1
+1998,test,0,,0.16059892,4.92514799,3.260794,1,relatively_strong (relatively strong / 较强),0.1170857,4.92514835,2.377303,0,general (general / 一般),3.214956,0.837653,1,1

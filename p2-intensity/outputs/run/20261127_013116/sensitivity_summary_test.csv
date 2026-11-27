@@ -1,0 +1,7 @@
+split,scenario,n_units,n_changed_vs_pred,pct_changed_vs_pred,n_changed_vs_truth,pct_changed_vs_truth
+test,p_shift_-10pp,156,56,35.8974,63,40.3846
+test,p_shift_-5pp,156,36,23.0769,44,28.2051
+test,p_shift_+5pp,156,64,41.0256,59,37.8205
+test,p_shift_+10pp,156,81,51.9231,74,47.4359
+test,area_scale_0.8,156,24,15.3846,37,23.7179
+test,area_scale_1.2,156,15,9.6154,16,10.2564

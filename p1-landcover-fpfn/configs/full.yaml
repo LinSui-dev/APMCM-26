@@ -1,0 +1,54 @@
+# ============================================================
+# FULL config for the land-cover FP/FN stratification.
+# Runs on the Windows work computer after:
+#   1. the ESA WorldCover 10 m regional crop is prepared (README, section
+#      "WorldCover 裁剪准备") and listed under worldcover.paths;
+#   2. the concat-model pred_masks are exported (RAY re-running the evaluation
+#      with save_pred_masks: true) under pred_masks.dir_template.
+#
+# Hard rules of this run:
+#   - the official spatial_split.csv (684 train / 160 val / 156 test) is
+#     hard-checked; never re-created;
+#   - WorldCover missing  -> exit with instructions (no silent fallback);
+#   - pred masks missing  -> exit (never invented, never re-trained);
+#   - test set: masks only, no inference, no threshold re-selection.
+# ============================================================
+
+smoke: false
+
+data:
+  optical_source: "D:/Grok_working_space/apmcm-26/Problem A Dataset 2/Problem A Dataset 2/Dataset/pre-disaster optical images.zip"
+  sar_source: "D:/Grok_working_space/apmcm-26/Problem A Dataset 1/Problem A Dataset 1/Dataset/post-disaster SAR images.zip"
+  label_source: "D:/Grok_working_space/apmcm-26/Problem A Dataset 1/Problem A Dataset 1/Dataset/label information.zip"
+  cache_dir: "D:/Grok_working_space/apmcm-26/p1-landcover-cache"
+  ram_cache: false
+  backend: auto
+
+split:
+  split_csv: "D:/Grok_working_space/apmcm-26/p1-sar-baseline/outputs/run_20261126_180431/split/spatial_split.csv"
+  allow_subset: false
+
+pred_masks:
+  source: model
+  # Concat-model exported masks: eval/<split>/pred_masks/pred_{id}.npy (256x256 uint8 0/1).
+  # Masks live in the new export dir (val/test subfolders), not the locked concat run.
+  dir_template: "D:/Grok_working_space/apmcm-26/p1-unet-fusion/outputs/concat_pred_masks/from_20261126_235633/{split}"
+
+worldcover:
+  # Directory with the WorldCover 10 m regional crop(s) (EPSG:4326 GeoTIFF).
+  # A list of explicit .tif paths works too. The crop must cover every
+  # Attachment-1 patch extent (see README for how to prepare it).
+  paths:
+    - "D:/Grok_working_space/apmcm-26/shared/p4/worldcover/ESA_WorldCover_10m_2021_v200_N27E111_Map.tif"
+    - "D:/Grok_working_space/apmcm-26/shared/p4/worldcover/ESA_WorldCover_10m_2021_v200_N27E114_Map.tif"
+  nodata: 0
+
+proxy:
+  mode: auto            # WorldCover is present -> used; missing -> hard error in this mode
+
+analysis:
+  splits: [test, val]   # test = the official stratification; val = reference only
+  grid: sar
+
+outputs:
+  dir: outputs

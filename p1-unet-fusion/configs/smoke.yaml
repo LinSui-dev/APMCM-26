@@ -1,0 +1,57 @@
+# ============================================================
+# SMOKE run config - the numbers produced with this config are
+# NOT OFFICIAL and must never be reported as formal results.
+#
+# Runs the whole pipeline (train + val threshold + eval) on a small SUBSET
+# of patches to verify that the code works end-to-end, on CPU if needed.
+#
+# On the Windows work computer the default data sources below are the real
+# inner zips (only the 17 listed files are read). On the analysis Linux box
+# the same config is used with --optical-source/--sar-source/--label-source
+# pointing at the local sample folders.
+#
+# The smoke split CSV is a SUBSET split (outputs/smoke/split/smoke_split.csv),
+# NOT the official 684/160/156 spatial split; split.allow_subset bypasses the
+# hard count check for this run only.
+# ============================================================
+
+smoke: true
+
+data:
+  sample_ids: [1001, 1050, 1100, 1125, 1200, 1250, 1300, 1375, 1400,
+               1500, 1600, 1625, 1700, 1800, 1875, 1900, 2000]
+  # RELATIVE cache path - must not be an absolute D:\ path on the analysis box.
+  cache_dir: "outputs/smoke/cache"
+  ram_cache: true
+
+split:
+  split_csv: "outputs/smoke/split/smoke_split.csv"
+  allow_subset: true    # smoke-only: counts are logged, not hard-checked
+
+model:
+  name: concat          # smoke default is model A; use --model-name dual for B
+  base_channels: 16
+  levels: 4
+  input_norm: 255.0
+
+train:
+  epochs: 3
+  batch_size: 4
+  lr: 0.001
+  weight_decay: 0.0001
+  loss: bce_dice
+  augment: true
+  seed: 42
+  early_stop_patience: 3
+  select_on: iou
+  threshold_grid: {start: 0.05, end: 0.95, step: 0.05}
+  device: auto          # CPU on the analysis box (no GPU), CUDA if available
+  num_workers: 0
+
+evaluate:
+  splits: [val, test]
+  save_pred_masks: true
+  boundary_metrics: true
+
+outputs:
+  dir: outputs

@@ -1,0 +1,5 @@
+split CSV (loaded, NEVER re-created): outputs\smoke\split\smoke_split.csv
+counts in CSV: {'test': 4, 'train': 9, 'val': 4}
+expected counts: {'train': 684, 'val': 160, 'test': 156}
+subset/smoke mode: True
+anomaly ids in CSV: {1001: 'test', 1375: 'val', 1700: 'val'}

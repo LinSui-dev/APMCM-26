@@ -1,0 +1,14 @@
+========================================================================
+NOT OFFICIAL RESULTS
+This is a SMOKE run on a small subset of patches. The numbers below are
+for pipeline verification only and must NOT be used as formal results.
+========================================================================
+
+Marking rule:
+NOT OFFICIAL iff: smoke=true | split.allow_subset=true | pred_masks.source=synthetic | proxy fell back to optical KMeans clusters
+
+This run is NOT OFFICIAL because:
+  - smoke: true
+  - split.allow_subset: true (684/160/156 check bypassed)
+  - pred_masks.source: synthetic (NOT model output)
+  - land-cover proxy fell back to optical-RGB KMeans clusters

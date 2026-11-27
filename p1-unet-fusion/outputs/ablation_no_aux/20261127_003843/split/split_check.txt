@@ -1,0 +1,5 @@
+split CSV (loaded, NEVER re-created): D:\Grok_working_space\apmcm-26\p1-sar-baseline\outputs\run_20261126_180431\split\spatial_split.csv
+counts in CSV: {'test': 156, 'train': 684, 'val': 160}
+expected counts: {'train': 684, 'val': 160, 'test': 156}
+subset/smoke mode: False
+anomaly ids in CSV: {1001: 'test', 1375: 'val', 1700: 'val'}

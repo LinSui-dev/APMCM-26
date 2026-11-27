@@ -1,0 +1,184 @@
+{
+  "timestamp": "20261127_005018",
+  "not_official": true,
+  "not_official_reasons": [
+    "smoke: true",
+    "split.allow_subset: true (684/160/156 check bypassed)",
+    "pred_masks.source: synthetic (NOT model output)"
+  ],
+  "not_official_rule": "NOT OFFICIAL iff: smoke=true | split.allow_subset=true | pred_masks.source=synthetic | threshold calibration degenerate (fallback placeholder constants used)",
+  "command": [
+    "run_intensity.py",
+    "--config",
+    "configs/smoke.yaml"
+  ],
+  "data": {
+    "optical_source": "../support/samples;../support/samples-extra",
+    "sar_source": "../support/samples;../support/samples-extra",
+    "label_source": "../support/samples;../support/samples-extra",
+    "backend": "auto"
+  },
+  "pred_masks": {
+    "source": "synthetic",
+    "dir_template": "D:/Grok_working_space/apmcm-26/p1-unet-fusion/outputs/concat/20261126_235633/eval/{split}/pred_masks"
+  },
+  "spatial_unit": {
+    "unit": "one Attachment-1 patch (256x256 image, one study patch)",
+    "a_study_note": "A_study = full patch area under the SAME georef as A_new (label georef for truth, SAR georef for prediction); computed per patch, never a hard-coded constant (~4.9 km2 per patch at ~29N)",
+    "threshold_scope": "these thresholds apply to THIS spatial unit only; P3 counties / 1 km grids need re-calibration",
+    "no_official_thresholds": "the problem statement gives no official thresholds; the calibrated tau are OUR operational definition, not a national standard"
+  },
+  "calibration": {
+    "calibrate_splits": [
+      "train",
+      "val"
+    ],
+    "n_calibration_patches": 13,
+    "rule": "quantile",
+    "tau_pct": [
+      2.2614088367415044,
+      22.1175551520714,
+      62.38516785161264
+    ],
+    "a_lower_km2": null,
+    "source": "quantiles q=[0.5, 0.75, 0.9] (np.quantile method='linear') of train+val TRUTH p (label georef); the test set NEVER participates in threshold selection",
+    "degenerate": false,
+    "fallback_used": false,
+    "skipped_calib": []
+  },
+  "sensitivity": {
+    "p_shifts_pp": [
+      -10.0,
+      -5.0,
+      5.0,
+      10.0
+    ],
+    "area_scales": [
+      0.8,
+      1.2
+    ],
+    "critical_window_pp": 5.0
+  },
+  "split": {
+    "split_csv": "outputs/smoke/split/smoke_split.csv",
+    "hard_check": "bypassed (subset/smoke, NOT OFFICIAL)"
+  },
+  "grade_splits": {
+    "test": {
+      "n_patches": 4,
+      "n_critical": 4,
+      "transition_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "val": {
+      "n_patches": 4,
+      "n_critical": 2,
+      "transition_matrix": [
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "split_roles": {
+    "test": "official grading",
+    "val": "reference only (NOT official)"
+  },
+  "known_anomalies": [
+    {
+      "id": 1001,
+      "split_in_csv": "test",
+      "note": "audit: river-channel pre-existing dark water partly labeled 1 (mixed)"
+    },
+    {
+      "id": 1225,
+      "split_in_csv": null,
+      "note": "audit: recorded; NOT a high-confidence 'pre-existing water labeled 1' example"
+    },
+    {
+      "id": 1375,
+      "split_in_csv": "val",
+      "note": "audit: pre-existing lake almost fully labeled 1 (behaves like all post-flood water)"
+    },
+    {
+      "id": 1700,
+      "split_in_csv": "val",
+      "note": "to verify (待核): ~98% of pixels labeled 1, interpretation unclear"
+    }
+  ],
+  "area_conventions": {
+    "truth": "A_new_true and A_study_true use the LABEL georef",
+    "prediction": "A_new_pred and A_study_pred use the SAR georef",
+    "narrow_pixel_note": "the 9 E-W-narrow-pixel labels are in TRAIN only; test/val grading is unaffected"
+  },
+  "locked_reference": {
+    "note": "locked official P1 numbers, quoted verbatim from the Res-verified official comparison (test set n=156, evaluated once). NOT recomputed by this pipeline; the intensity grading is patch-level post-processing on top of them and does NOT replace them.",
+    "concat": {
+      "merged_iou": 0.84943225,
+      "precision": 0.93482861,
+      "recall": 0.9029002,
+      "f1": 0.91858704,
+      "mean_abs_rel_err": 0.41515186,
+      "pred_total_area_km2": 169.047
+    },
+    "dual": {
+      "merged_iou": 0.84103351,
+      "precision": 0.90637838,
+      "recall": 0.9210467,
+      "f1": 0.91365367,
+      "mean_abs_rel_err": 0.786897,
+      "pred_total_area_km2": 177.872
+    },
+    "truth_total_area_km2": 175.072,
+    "sar_threshold_baseline": {
+      "merged_iou": 0.43351633,
+      "mean_abs_rel_err": 29.64031374,
+      "pred_total_area_km2": 349.397
+    }
+  }
+}

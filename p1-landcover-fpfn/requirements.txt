@@ -1,0 +1,15 @@
+# CPU-only post-processing dependencies for the land-cover FP/FN stratification.
+# No PyTorch, no GPU, no training. All of these are already dependencies of the
+# existing pipelines (numpy/Pillow/PyYAML are core there; matplotlib only for
+# the optional bar chart).
+#
+#   pip install -r requirements.txt
+#
+# Optional: rasterio (only improves the WorldCover read path; the pure-Pillow
+# fallback reads EPSG:4326 tiles without it):
+#   pip install rasterio
+
+numpy>=1.24
+Pillow>=10
+PyYAML>=6
+matplotlib>=3.7

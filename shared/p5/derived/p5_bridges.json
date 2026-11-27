@@ -1,0 +1,18 @@
+[
+  {
+    "metric": "road_segments_crossing_waterway",
+    "value": 215
+  },
+  {
+    "metric": "flooded_waterway_crossings",
+    "value": 1
+  },
+  {
+    "metric": "flooded_road_segments_radius150m",
+    "value": 4811
+  },
+  {
+    "metric": "flooded_road_segments_radius25m",
+    "value": 588
+  }
+]

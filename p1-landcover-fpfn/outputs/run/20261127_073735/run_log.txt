@@ -1,0 +1,10 @@
+2026-11-27 07:37:35,103 INFO === land-cover FP/FN stratification run ===
+2026-11-27 07:37:35,103 INFO config: configs\full.yaml
+2026-11-27 07:37:35,103 INFO run dir: outputs\run\20261127_073735
+2026-11-27 07:37:36,789 INFO WorldCover tile loaded (rasterio): D:\Grok_working_space\apmcm-26\shared\p4\worldcover\ESA_WorldCover_10m_2021_v200_N27E111_Map.tif
+2026-11-27 07:37:36,790 INFO WorldCover tile loaded (rasterio): D:\Grok_working_space\apmcm-26\shared\p4\worldcover\ESA_WorldCover_10m_2021_v200_N27E114_Map.tif
+2026-11-27 07:37:36,923 INFO anomaly id 1001 (test): audit: river-channel pre-existing dark water partly labeled 1 (mixed)
+2026-11-27 07:37:39,104 INFO anomaly id 1375 (val): audit: pre-existing lake almost fully labeled 1 (behaves like all post-flood water)
+2026-11-27 07:37:39,497 INFO anomaly id 1700 (val): to verify (待核): ~98% of pixels labeled 1, interpretation unclear
+2026-11-27 07:37:40,120 INFO run finished. artifacts in outputs\run\20261127_073735 (not_official=False)
+2026-11-27 07:37:40,120 INFO smoke/fallback numbers are NOT official - see NOT_OFFICIAL.txt / run_info.json

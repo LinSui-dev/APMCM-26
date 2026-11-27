@@ -1,0 +1,59 @@
+# ============================================================
+# FULL config for the P2 four-level intensity pipeline.
+# Runs on the Windows work computer after the concat-model pred_masks are
+# exported (RAY re-running the evaluation with save_pred_masks: true).
+#
+# Hard rules of this run:
+#   - the official spatial_split.csv (684 train / 160 val / 156 test) is
+#     hard-checked; never re-created;
+#   - thresholds are calibrated on train+val TRUTH p ONLY; the test set is
+#     never used for calibration (config refuses calibrate_splits with test);
+#   - pred masks missing -> exit (never invented, never re-trained);
+#   - test set: masks only, no inference, no threshold re-selection;
+#   - the calibrated tau are OUR operational definition for the patch-level
+#     spatial unit; NOT an official/national standard; NOT valid for P3
+#     counties or 1 km grids without re-calibration.
+# ============================================================
+
+smoke: false
+
+data:
+  optical_source: "D:/Grok_working_space/apmcm-26/Problem A Dataset 2/Problem A Dataset 2/Dataset/pre-disaster optical images.zip"
+  sar_source: "D:/Grok_working_space/apmcm-26/Problem A Dataset 1/Problem A Dataset 1/Dataset/post-disaster SAR images.zip"
+  label_source: "D:/Grok_working_space/apmcm-26/Problem A Dataset 1/Problem A Dataset 1/Dataset/label information.zip"
+  cache_dir: "D:/Grok_working_space/apmcm-26/p2-intensity-cache"
+  ram_cache: false
+  backend: auto
+
+split:
+  split_csv: "D:/Grok_working_space/apmcm-26/p1-sar-baseline/outputs/run_20261126_180431/split/spatial_split.csv"
+  allow_subset: false
+
+pred_masks:
+  source: model
+  # Concat-model exported masks; adjust the timestamp once the export lands.
+  dir_template: "D:/Grok_working_space/apmcm-26/p1-unet-fusion/outputs/concat_pred_masks/from_20261126_235633/{split}"
+
+intensity:
+  rule: quantile
+  quantile_rule: {q: [0.50, 0.75, 0.90], method: linear}
+  # Optional alternatives (documented in 方案.md):
+  #   rule: custom               -> custom_thresholds_pct below
+  #   rule: two_dimensional      -> p primary + two_dim_a_lower_km2 lower bounds
+  custom_thresholds_pct: [5.0, 15.0, 30.0]      # placeholder, only used by rule=custom
+  two_dim_a_lower_km2: [0.1, 0.5, 1.0]         # placeholder constants, configurable
+  min_calibration_samples: 10
+  fallback_if_degenerate: true
+  fallback_thresholds_pct: [5.0, 15.0, 30.0]   # placeholder constants
+  critical_window_pp: 5.0
+
+sensitivity:
+  p_shifts_pp: [-10.0, -5.0, 5.0, 10.0]
+  area_scales: [0.8, 1.2]
+
+analysis:
+  calibrate_splits: [train, val]
+  grade_splits: [test, val]     # test = official grading; val = reference only
+
+outputs:
+  dir: outputs

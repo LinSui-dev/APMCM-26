@@ -1,0 +1,33 @@
+section,metric,value,unit
+pixel,n_patches,160.0,
+pixel_pooled,precision,0.79015114,
+pixel_pooled,recall,0.88830558,
+pixel_pooled,f1,0.83635838,
+pixel_pooled,iou,0.71874223,
+pixel_pooled,dice,0.83635838,
+pixel_pooled,accuracy,0.83960094,
+pixel_macro,precision,0.6467457,
+pixel_macro,recall,0.82158135,
+pixel_macro,f1,0.65294999,
+pixel_macro,iou,0.57044061,
+pixel_macro,dice,0.65294999,
+pixel,n_empty_agreement_patches,0.0,
+pixel_macro_active,f1,0.65294999,
+pixel_macro_active,iou,0.57044061,
+pixel_macro_active,dice,0.65294999,
+pixel,n_active_patches,160.0,
+boundary,mean_boundary_f1,0.36967534,
+area,n_patches,160.0,
+area,mean_signed_err_m2,281255.46921737,m^2
+area,mae_m2,668882.91144918,m^2
+area,rmse_m2,1101330.06607677,m^2
+area,median_abs_err_m2,413302.0555711,m^2
+area,mae_km2,0.66888291,km^2
+area,rmse_km2,1.10133007,km^2
+area,mean_rel_err,2.93078349,"denom=max(A_true,a0)"
+area,mean_abs_rel_err,3.0920999,"denom=max(A_true,a0) [FORMAL]"
+area,total_true_km2,362.75792093,km^2
+area,total_pred_km2,407.758796,km^2
+area,total_rel_err,0.12405208,denom=sum(A_true)
+area,total_signed_err_km2,45.00087507,km^2
+area,one_pixel_area_reference_m2,74.99124498,m^2 (mean a0)

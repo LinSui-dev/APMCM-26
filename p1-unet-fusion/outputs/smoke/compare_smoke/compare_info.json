@@ -1,0 +1,10 @@
+{
+  "model_a": "smoke (20261126_231744)",
+  "dir_a": "outputs/smoke/20261126_231744",
+  "model_b": "smoke (20261126_231753)",
+  "dir_b": "outputs/smoke/20261126_231753",
+  "baseline": "SAR threshold baseline (run_20261126_180431) (NOT READ)",
+  "baseline_csv": "D:/Grok_working_space/apmcm-26/p1-sar-baseline/outputs/run_20261126_180431/eval/test/summary_metrics.csv",
+  "baseline_read_ok": false,
+  "note": "baseline summary CSV could not be read at D:/Grok_working_space/apmcm-26/p1-sar-baseline/outputs/run_20261126_180431/eval/test/summary_metrics.csv; the baseline column is left blank (numbers are never filled from memory)."
+}

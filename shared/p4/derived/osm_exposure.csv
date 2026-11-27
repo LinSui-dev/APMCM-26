@@ -1,0 +1,11 @@
+layer,n_features,total,unit,exposed,exposed_pct
+roads,1783,2465.26,km,22.65,0.919
+buildings,290,75.68,ha,0.43,0.568
+poi_hospital,0,0,count,0,0.0
+poi_clinic,0,0,count,0,0.0
+poi_doctors,0,0,count,0,0.0
+poi_pharmacy,0,0,count,0,0.0
+poi_police,0,0,count,0,0.0
+poi_fire_station,0,0,count,0,0.0
+poi_shelter,0,0,count,0,0.0
+poi_town_hall,0,0,count,0,0.0

@@ -1,0 +1,38 @@
+{
+  "pipeline": {
+    "multi_look": 3,
+    "morphology": "binary closing then opening, disk radius 2 (5x5)",
+    "min_mapping_unit_ha": 0.25,
+    "post_morphology_preflood_removal": true,
+    "latitude_cut": false,
+    "township_polygon_clip": false,
+    "aoi": "full existing 10 m raster",
+    "note": "new_inundation_km2 is the official definition (pre-flood water removed before and after morphology). change_including_preflood_km2 uses the same morphology but keeps pre-flood water; do not combine the two into one interval. No smoothness-window interval is reported here."
+  },
+  "rows": [
+    {
+      "date": "20260716",
+      "dthr_db": -2.5,
+      "new_inundation_km2": 87.825,
+      "change_including_preflood_km2": 113.836,
+      "new_fraction_of_aoi": 0.03046,
+      "aoi_km2": 2882.961
+    },
+    {
+      "date": "20260716",
+      "dthr_db": -3.0,
+      "new_inundation_km2": 38.881,
+      "change_including_preflood_km2": 54.585,
+      "new_fraction_of_aoi": 0.01349,
+      "aoi_km2": 2882.961
+    },
+    {
+      "date": "20260716",
+      "dthr_db": -3.5,
+      "new_inundation_km2": 21.522,
+      "change_including_preflood_km2": 31.18,
+      "new_fraction_of_aoi": 0.00747,
+      "aoi_km2": 2882.961
+    }
+  ]
+}

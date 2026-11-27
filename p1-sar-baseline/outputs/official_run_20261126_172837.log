@@ -1,0 +1,32 @@
+17:28:38 INFO run dir: outputs\run_20261126_172838
+17:28:38 INFO sar source: CachedSource(ZipSource(D:\Grok_working_space\apmcm-26\Problem A Dataset 1\Problem A Dataset 1\Dataset\post-disaster SAR images.zip), cache=D:\Grok_working_space\apmcm-26\p1-sar-cache)
+17:28:38 INFO label source: CachedSource(ZipSource(D:\Grok_working_space\apmcm-26\Problem A Dataset 1\Problem A Dataset 1\Dataset\label information.zip), cache=D:\Grok_working_space\apmcm-26\p1-sar-cache)
+17:28:38 INFO model: threshold   split: spatial/kmeans   backend: auto
+17:28:38 INFO working with 1000 ids: [1001, 1002, 1003, 1004, 1005] ... [1996, 1997, 1998, 1999, 2000]
+17:28:41 INFO Note: NumExpr detected 32 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+17:28:41 INFO NumExpr defaulting to 16 threads.
+17:28:44 INFO wrote outputs\run_20261126_172838\split\spatial_split.csv (1000 rows)
+17:28:44 INFO wrote outputs\run_20261126_172838\split\patch_meta.csv (1000 rows)
+17:28:44 INFO wrote outputs\run_20261126_172838\split\split_notes.txt
+17:28:44 INFO wrote outputs\run_20261126_172838\split\random_split.csv (1000 rows)
+17:28:44 INFO wrote outputs\run_20261126_172838\split\random_split_notes.txt
+17:28:44 INFO wrote outputs\split\spatial_split.csv (1000 rows)
+17:28:44 INFO wrote outputs\split\patch_meta.csv (1000 rows)
+17:28:44 INFO wrote outputs\split\split_notes.txt
+17:28:44 INFO wrote outputs\split\random_split.csv (1000 rows)
+17:28:44 INFO wrote outputs\split\random_split_notes.txt
+17:28:44 INFO split written to outputs\run_20261126_172838\split (shared copy: outputs\split)
+17:28:44 INFO step 'split' finished (6.4 s total)
+17:28:44 INFO tune: 684 train, 160 val ids
+17:28:53 INFO threshold tuning: 32 candidates x 3 morphology options on 160 val patches
+17:29:14 INFO wrote outputs\run_20261126_172838\tuning\threshold_tuning_val.csv (96 rows)
+17:29:14 INFO wrote outputs\run_20261126_172838\tuning\selected_model.json
+17:29:14 INFO selected global_q0.42 + morph=open_close (val iou = 0.670507)
+17:29:14 INFO step 'tune' finished (36.0 s total)
+17:29:14 INFO evaluating TEST once with the selected model (156 patches)
+17:29:19 INFO wrote outputs\run_20261126_172838\eval\test\per_patch_metrics.csv (156 rows)
+17:29:19 INFO wrote outputs\run_20261126_172838\eval\test\summary_metrics.csv (31 rows)
+17:29:19 INFO wrote outputs\run_20261126_172838\eval\test\strata_metrics.csv (5 rows)
+17:29:19 INFO step 'eval' finished (40.5 s total)
+17:29:19 INFO wrote outputs\run_20261126_172838\run_info.json
+17:29:19 INFO done. outputs in outputs\run_20261126_172838

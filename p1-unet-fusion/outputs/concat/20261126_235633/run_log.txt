@@ -1,0 +1,66 @@
+2026-11-26 23:56:33,699 INFO run_unet.py 0.1.0 | command=all | run dir: outputs\concat\20261126_235633
+2026-11-26 23:56:33,702 INFO split CSV: D:\Grok_working_space\apmcm-26\p1-sar-baseline\outputs\run_20261126_180431\split\spatial_split.csv
+2026-11-26 23:56:33,703 INFO split counts in CSV: {'test': 156, 'train': 684, 'val': 160}
+2026-11-26 23:56:33,703 INFO split check OK: counts match {'train': 684, 'val': 160, 'test': 156}
+2026-11-26 23:56:33,704 INFO anomaly id 1001: split in CSV = test (expected: test)
+2026-11-26 23:56:33,704 INFO anomaly id 1375: split in CSV = val (expected: val)
+2026-11-26 23:56:33,704 INFO anomaly id 1700: split in CSV = val (expected: val)
+2026-11-26 23:56:33,705 INFO split loaded from D:\Grok_working_space\apmcm-26\p1-sar-baseline\outputs\run_20261126_180431\split\spatial_split.csv | counts: {'test': 156, 'train': 684, 'val': 160}
+2026-11-26 23:56:33,720 INFO working with 1000 ids: [1001, 1002, 1003, 1004, 1005] ... [1996, 1997, 1998, 1999, 2000]
+2026-11-26 23:56:33,748 INFO CUDA available: using GPU NVIDIA GeForce RTX 4090 Laptop GPU
+2026-11-26 23:56:33,877 INFO model: concat | 488289 parameters | input: 4 optical ch (4th = unknown aux) + 1 SAR ch
+2026-11-26 23:56:39,285 INFO train: 684 patches, val: 160 patches (availability check 5.4 s)
+2026-11-26 23:56:40,930 INFO training for up to 60 epochs (batch 8, lr 0.001, loss bce_dice, augment True, early stop patience 10 on VAL pooled IoU @ 0.5)
+2026-11-26 23:56:45,463 INFO epoch   1/60 | train_loss 1.2712 | val_loss 0.7442 | val IoU@0.5 0.7748 * | 4.5 s
+2026-11-26 23:56:49,489 INFO epoch   2/60 | train_loss 1.0795 | val_loss 1.0463 | val IoU@0.5 0.3721  | 4.0 s
+2026-11-26 23:56:53,446 INFO epoch   3/60 | train_loss 0.9763 | val_loss 0.7118 | val IoU@0.5 0.7125  | 4.0 s
+2026-11-26 23:56:57,597 INFO epoch   4/60 | train_loss 0.9013 | val_loss 0.5870 | val IoU@0.5 0.7757 * | 4.1 s
+2026-11-26 23:57:01,857 INFO epoch   5/60 | train_loss 0.8461 | val_loss 0.5859 | val IoU@0.5 0.8013 * | 4.3 s
+2026-11-26 23:57:06,219 INFO epoch   6/60 | train_loss 0.8217 | val_loss 0.5801 | val IoU@0.5 0.7919  | 4.4 s
+2026-11-26 23:57:10,505 INFO epoch   7/60 | train_loss 0.7795 | val_loss 0.4878 | val IoU@0.5 0.8347 * | 4.3 s
+2026-11-26 23:57:14,839 INFO epoch   8/60 | train_loss 0.7575 | val_loss 0.5146 | val IoU@0.5 0.8263  | 4.3 s
+2026-11-26 23:57:19,119 INFO epoch   9/60 | train_loss 0.7412 | val_loss 0.5397 | val IoU@0.5 0.7969  | 4.3 s
+2026-11-26 23:57:23,490 INFO epoch  10/60 | train_loss 0.7023 | val_loss 0.4727 | val IoU@0.5 0.8389 * | 4.4 s
+2026-11-26 23:57:27,800 INFO epoch  11/60 | train_loss 0.6876 | val_loss 0.5720 | val IoU@0.5 0.8135  | 4.3 s
+2026-11-26 23:57:32,153 INFO epoch  12/60 | train_loss 0.7033 | val_loss 0.5721 | val IoU@0.5 0.8143  | 4.4 s
+2026-11-26 23:57:36,434 INFO epoch  13/60 | train_loss 0.6967 | val_loss 0.5347 | val IoU@0.5 0.8194  | 4.3 s
+2026-11-26 23:57:40,727 INFO epoch  14/60 | train_loss 0.6672 | val_loss 0.5159 | val IoU@0.5 0.8346  | 4.3 s
+2026-11-26 23:57:45,062 INFO epoch  15/60 | train_loss 0.6383 | val_loss 0.5006 | val IoU@0.5 0.8498 * | 4.3 s
+2026-11-26 23:57:49,356 INFO epoch  16/60 | train_loss 0.6707 | val_loss 0.9125 | val IoU@0.5 0.6475  | 4.3 s
+2026-11-26 23:57:53,624 INFO epoch  17/60 | train_loss 0.6556 | val_loss 0.5028 | val IoU@0.5 0.8249  | 4.3 s
+2026-11-26 23:57:57,948 INFO epoch  18/60 | train_loss 0.6108 | val_loss 0.4637 | val IoU@0.5 0.8410  | 4.3 s
+2026-11-26 23:58:02,251 INFO epoch  19/60 | train_loss 0.6339 | val_loss 0.8405 | val IoU@0.5 0.7284  | 4.3 s
+2026-11-26 23:58:06,557 INFO epoch  20/60 | train_loss 0.6097 | val_loss 0.4413 | val IoU@0.5 0.8476  | 4.3 s
+2026-11-26 23:58:10,846 INFO epoch  21/60 | train_loss 0.5742 | val_loss 0.4522 | val IoU@0.5 0.8448  | 4.3 s
+2026-11-26 23:58:15,126 INFO epoch  22/60 | train_loss 0.5650 | val_loss 0.3987 | val IoU@0.5 0.8612 * | 4.3 s
+2026-11-26 23:58:19,451 INFO epoch  23/60 | train_loss 0.5699 | val_loss 0.4177 | val IoU@0.5 0.8612 * | 4.3 s
+2026-11-26 23:58:23,733 INFO epoch  24/60 | train_loss 0.5677 | val_loss 0.4190 | val IoU@0.5 0.8501  | 4.3 s
+2026-11-26 23:58:28,011 INFO epoch  25/60 | train_loss 0.5592 | val_loss 0.3950 | val IoU@0.5 0.8660 * | 4.3 s
+2026-11-26 23:58:32,220 INFO epoch  26/60 | train_loss 0.5638 | val_loss 0.3774 | val IoU@0.5 0.8700 * | 4.2 s
+2026-11-26 23:58:36,390 INFO epoch  27/60 | train_loss 0.5507 | val_loss 0.4216 | val IoU@0.5 0.8587  | 4.2 s
+2026-11-26 23:58:40,583 INFO epoch  28/60 | train_loss 0.5762 | val_loss 0.4528 | val IoU@0.5 0.8502  | 4.2 s
+2026-11-26 23:58:44,832 INFO epoch  29/60 | train_loss 0.5500 | val_loss 0.3894 | val IoU@0.5 0.8715 * | 4.2 s
+2026-11-26 23:58:49,027 INFO epoch  30/60 | train_loss 0.5639 | val_loss 0.4217 | val IoU@0.5 0.8483  | 4.2 s
+2026-11-26 23:58:53,253 INFO epoch  31/60 | train_loss 0.5605 | val_loss 0.4934 | val IoU@0.5 0.8448  | 4.2 s
+2026-11-26 23:58:57,467 INFO epoch  32/60 | train_loss 0.5796 | val_loss 0.4620 | val IoU@0.5 0.8244  | 4.2 s
+2026-11-26 23:59:01,621 INFO epoch  33/60 | train_loss 0.5546 | val_loss 0.4232 | val IoU@0.5 0.8557  | 4.2 s
+2026-11-26 23:59:05,700 INFO epoch  34/60 | train_loss 0.5538 | val_loss 0.4184 | val IoU@0.5 0.8529  | 4.1 s
+2026-11-26 23:59:09,752 INFO epoch  35/60 | train_loss 0.5635 | val_loss 0.3989 | val IoU@0.5 0.8553  | 4.1 s
+2026-11-26 23:59:13,897 INFO epoch  36/60 | train_loss 0.5495 | val_loss 0.4121 | val IoU@0.5 0.8621  | 4.1 s
+2026-11-26 23:59:18,076 INFO epoch  37/60 | train_loss 0.5506 | val_loss 0.3762 | val IoU@0.5 0.8706  | 4.2 s
+2026-11-26 23:59:22,271 INFO epoch  38/60 | train_loss 0.5589 | val_loss 0.3944 | val IoU@0.5 0.8620  | 4.2 s
+2026-11-26 23:59:26,496 INFO epoch  39/60 | train_loss 0.5352 | val_loss 0.4632 | val IoU@0.5 0.8347  | 4.2 s
+2026-11-26 23:59:26,497 INFO early stop: no val-IoU improvement for 10 epochs (best epoch 29, IoU 0.8715)
+2026-11-26 23:59:27,044 INFO reloading best checkpoint (epoch 29, val IoU@0.5 0.8715)
+2026-11-26 23:59:27,408 INFO tuning binarization threshold on 160 VAL patches over 19 candidates
+2026-11-26 23:59:32,131 INFO selected threshold 0.55 on VAL by iou: pooled IoU=0.871720, macro F1=0.810593, MAE=236682.497 m^2, mean_abs_rel_err=2.993977 (tuning took 5.0 s)
+2026-11-26 23:59:32,135 INFO training + threshold tuning finished (178.4 s)
+2026-11-26 23:59:32,135 INFO CUDA available: using GPU NVIDIA GeForce RTX 4090 Laptop GPU
+2026-11-26 23:59:32,158 INFO evaluating concat (488289 params) with threshold 0.55 selected on VAL by iou
+2026-11-26 23:59:32,159 WARNING evaluating non-test split 'val' - reference only; the official number is TEST
+2026-11-26 23:59:33,044 INFO split val: 160 patches evaluated (0.9 s); 2 flagged known anomaly
+2026-11-26 23:59:33,045 INFO [val] pooled P/R/F1/IoU: 0.90839202 / 0.9557391 / 0.93146427 / 0.87172029 | MAE 236682.49697382 m^2 | RMSE 706074.48342982 m^2 | mean_abs_rel_err 2.99397677 | total_rel_err 0.05186244
+2026-11-26 23:59:33,045 INFO evaluating TEST once with the selected model (156 patches)
+2026-11-26 23:59:38,853 INFO split test: 156 patches evaluated (5.8 s); 1 flagged known anomaly
+2026-11-26 23:59:38,853 INFO [test] pooled P/R/F1/IoU: 0.93482861 / 0.9029002 / 0.91858704 / 0.84943225 | MAE 77423.21789822 m^2 | RMSE 127418.1468216 m^2 | mean_abs_rel_err 0.41515186 | total_rel_err -0.0344134
+2026-11-26 23:59:38,854 INFO done. outputs in outputs\concat\20261126_235633

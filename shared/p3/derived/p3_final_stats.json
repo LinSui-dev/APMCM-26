@@ -1,0 +1,55 @@
+{
+  "definition": {
+    "change_db": -3.0,
+    "multi_look": 3,
+    "morphology": "binary closing then opening, disk radius 2 (5x5)",
+    "min_mapping_unit_ha": 0.25,
+    "post_morphology_preflood_removal": true,
+    "pre_date": "20260627",
+    "pre_water_source": "Sentinel-2 L2A",
+    "aoi": {
+      "method": "full_raster",
+      "rule": "official totals use every valid 10 m pixel of the existing raster",
+      "latitude_cut": false,
+      "township_polygon_clip": false,
+      "note": "Wuli Zhen seat is outside the raster. Yunbiao seat is on the northern edge, but the southern township area lies inside the raster and is included in area totals."
+    }
+  },
+  "rows": [
+    {
+      "date": "20260704",
+      "new_inundation_km2": 8.55,
+      "new_fraction_of_aoi": 0.00297,
+      "receded_km2": 9.607,
+      "net_increase_km2": -1.058,
+      "pre_water_km2": 131.019,
+      "post_water_km2": 129.961,
+      "aoi_km2": 2882.961
+    },
+    {
+      "date": "20260716",
+      "new_inundation_km2": 38.881,
+      "new_fraction_of_aoi": 0.01349,
+      "receded_km2": 1.691,
+      "net_increase_km2": 37.189,
+      "pre_water_km2": 131.019,
+      "post_water_km2": 168.208,
+      "aoi_km2": 2882.961
+    }
+  ],
+  "aoi_extent_epsg4326": {
+    "crs": "EPSG:32649",
+    "width": 5710,
+    "height": 5049,
+    "pixel_m": 10.0,
+    "utm_left": 294180.0,
+    "utm_bottom": 2483360.0,
+    "utm_right": 351280.0,
+    "utm_top": 2533850.0,
+    "lon_min": 108.993402,
+    "lon_max": 109.55471,
+    "lat_min": 22.444138,
+    "lat_max": 22.90603
+  },
+  "pixel_area_m2": 100.0
+}

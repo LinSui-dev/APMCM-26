@@ -1,0 +1,5 @@
+﻿PID=120072
+LOG=D:\Grok_working_space\apmcm-26\p1-unet-fusion\outputs\env_setup.log
+ERR=D:\Grok_working_space\apmcm-26\p1-unet-fusion\outputs\env_setup.err.log
+STARTED=2026-11-26 23:40:47
+INDEX=cu126

@@ -1,0 +1,8 @@
+﻿ABLATION_START 2026-11-27 00:32:02
+===== ablation_sar_only =====
+ABLATION_RESUME 2026-11-27 00:36:44 (optical_only, no_aux; sar_only already finished)
+===== ablation_optical_only =====
+OK_ablation_optical_only
+===== ablation_no_aux =====
+OK_ablation_no_aux
+ABLATION_DONE 2026-11-27 00:41:12

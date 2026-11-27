@@ -1,0 +1,28 @@
+2026-11-27 00:23:03,937 INFO run_unet.py 0.1.0 | command=all | run dir: D:\Grok_working_space\apmcm-26\p1-unet-ablations\outputs\concat_sar_only\20261127_002303
+2026-11-27 00:23:03,939 INFO split CSV: D:\Grok_working_space\apmcm-26\p1-sar-baseline\outputs\run_20261126_180431\split\spatial_split.csv
+2026-11-27 00:23:03,939 INFO split counts in CSV: {'test': 156, 'train': 684, 'val': 160}
+2026-11-27 00:23:03,939 INFO split check OK: counts match {'train': 684, 'val': 160, 'test': 156}
+2026-11-27 00:23:03,939 INFO anomaly id 1001: split in CSV = test (expected: test)
+2026-11-27 00:23:03,939 INFO anomaly id 1375: split in CSV = val (expected: val)
+2026-11-27 00:23:03,939 INFO anomaly id 1700: split in CSV = val (expected: val)
+2026-11-27 00:23:03,941 INFO split loaded from D:\Grok_working_space\apmcm-26\p1-sar-baseline\outputs\run_20261126_180431\split\spatial_split.csv | counts: {'test': 156, 'train': 684, 'val': 160}
+2026-11-27 00:23:03,958 INFO working with 1000 ids: [1001, 1002, 1003, 1004, 1005] ... [1996, 1997, 1998, 1999, 2000]
+2026-11-27 00:23:04,076 INFO CUDA available: using GPU NVIDIA GeForce RTX 4090 Laptop GPU
+2026-11-27 00:23:04,167 INFO model: concat | 488289 parameters | input: 4 optical ch (4th = unknown aux) + 1 SAR ch
+2026-11-27 00:23:36,491 INFO train: 684 patches, val: 160 patches (availability check 32.3 s)
+2026-11-27 00:23:38,490 INFO training for up to 2 epochs (batch 8, lr 0.001, loss bce_dice, augment True, early stop patience 10 on VAL pooled IoU @ 0.5)
+2026-11-27 00:23:43,253 INFO epoch   1/2 | train_loss 1.3384 | val_loss 0.9852 | val IoU@0.5 0.6786 * | 4.8 s
+2026-11-27 00:23:47,522 INFO epoch   2/2 | train_loss 1.1694 | val_loss 0.9891 | val IoU@0.5 0.6718  | 4.3 s
+2026-11-27 00:23:48,629 INFO reloading best checkpoint (epoch 1, val IoU@0.5 0.6786)
+2026-11-27 00:23:49,003 INFO tuning binarization threshold on 160 VAL patches over 19 candidates
+2026-11-27 00:23:51,180 INFO selected threshold 0.35 on VAL by iou: pooled IoU=0.718742, macro F1=0.652950, MAE=668882.911 m^2, mean_abs_rel_err=3.092100 (tuning took 2.5 s)
+2026-11-27 00:23:51,182 INFO training + threshold tuning finished (47.2 s)
+2026-11-27 00:23:51,182 INFO CUDA available: using GPU NVIDIA GeForce RTX 4090 Laptop GPU
+2026-11-27 00:23:51,205 INFO evaluating concat (488289 params) with threshold 0.35 selected on VAL by iou
+2026-11-27 00:23:51,206 WARNING evaluating non-test split 'val' - reference only; the official number is TEST
+2026-11-27 00:23:51,892 INFO split val: 160 patches evaluated (0.7 s); 2 flagged known anomaly
+2026-11-27 00:23:51,892 INFO [val] pooled P/R/F1/IoU: 0.79015114 / 0.88830558 / 0.83635838 / 0.71874223 | MAE 668882.91144918 m^2 | RMSE 1101330.06607677 m^2 | mean_abs_rel_err 3.0920999 | total_rel_err 0.12405208
+2026-11-27 00:23:51,892 INFO evaluating TEST once with the selected model (156 patches)
+2026-11-27 00:23:58,807 INFO split test: 156 patches evaluated (6.9 s); 1 flagged known anomaly
+2026-11-27 00:23:58,807 INFO [test] pooled P/R/F1/IoU: 0.57011596 / 0.92073481 / 0.70419605 / 0.54344335 | MAE 706978.81474245 m^2 | RMSE 1070893.88044363 m^2 | mean_abs_rel_err 12.93816597 | total_rel_err 0.6143404
+2026-11-27 00:23:58,809 INFO done. outputs in D:\Grok_working_space\apmcm-26\p1-unet-ablations\outputs\concat_sar_only\20261127_002303

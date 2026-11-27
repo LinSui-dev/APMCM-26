@@ -1,0 +1,25 @@
+{
+  "model": "concat",
+  "threshold": 0.4,
+  "select_on": "iou",
+  "n_parameters": 487713,
+  "base_channels": 16,
+  "levels": 4,
+  "best_epoch": 20,
+  "best_val_pooled_iou_0.5": 0.7599429000407183,
+  "seed": 42,
+  "val_metrics": {
+    "candidate": "prob_0.40",
+    "threshold": "0.4000",
+    "val_n_patches": 160,
+    "val_pooled_iou": "0.761684",
+    "val_pooled_f1": "0.864723",
+    "val_macro_f1": "0.700608",
+    "val_mean_signed_err_m2": "421811.591",
+    "val_mae_m2": "534451.769",
+    "val_rmse_m2": "926867.713",
+    "val_mean_rel_err": "1.680770",
+    "val_mean_abs_rel_err": "1.734130"
+  },
+  "note": "weights fitted on TRAIN; threshold selected on VAL by iou; TEST is evaluated exactly once afterwards (evaluate step)"
+}

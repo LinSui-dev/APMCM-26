@@ -1,0 +1,11 @@
+2026-11-27 01:31:16,968 INFO === P2 intensity run ===
+2026-11-27 01:31:16,968 INFO config: configs\full.yaml | run dir: outputs\run\20261127_013116
+2026-11-27 01:31:35,307 INFO calibration patches (train+val truth): 844 (skipped: 0)
+2026-11-27 01:31:35,308 INFO calibrated tau (pct): [3.21495642719835, 17.82083815418784, 78.91527648208687] | a_lower (km2): None | rule: quantile
+2026-11-27 01:31:35,324 INFO anomaly id 1001 (test): audit: river-channel pre-existing dark water partly labeled 1 (mixed)
+2026-11-27 01:31:39,838 INFO split test: graded 156 patches, skipped 0, grade changes {'n_units': 156, 'n_grade_changed': 17, 'share_grade_changed': 0.108974}
+2026-11-27 01:31:40,049 INFO anomaly id 1375 (val): audit: pre-existing lake almost fully labeled 1 (behaves like all post-flood water)
+2026-11-27 01:31:40,255 INFO anomaly id 1700 (val): to verify (待核): ~98% of pixels labeled 1, interpretation unclear
+2026-11-27 01:31:40,811 INFO split val: graded 160 patches, skipped 0, grade changes {'n_units': 160, 'n_grade_changed': 21, 'share_grade_changed': 0.13125}
+2026-11-27 01:31:40,812 INFO run finished. artifacts in outputs\run\20261127_013116 (not_official=False)
+2026-11-27 01:31:40,813 INFO smoke/fallback numbers are NOT official - see NOT_OFFICIAL.txt / run_info.json

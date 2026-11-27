@@ -1,0 +1,11 @@
+{
+  "params": {
+    "model": "pixel_rf",
+    "scales": [
+      3,
+      5
+    ],
+    "morph": "none"
+  },
+  "note": "pixel classifier fitted on TRAIN pixels only (subsampled, stratified); no hyperparameter search in this baseline version"
+}

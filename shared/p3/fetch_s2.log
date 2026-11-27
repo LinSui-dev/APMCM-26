@@ -1,0 +1,92 @@
+nohup: ignoring input
+[00:37:18] target grid 5710x5049 res 10.0 m, bounds [294186, 2483358, 351281, 2533843]
+[00:37:18] 2026-05-31: 9 granule(s) -> 49QCF(35%), 49QCE(21%), 48QZJ(4%), 49QBD(8%), 49QBE(10%), 49QCD(11%), 49QDD(20%), 49QCG(20%), 49QDE(35%)
+[00:38:33]     no overlap with T48QZJ_20260531T030521_B02_10m.tif
+[00:38:34]     no overlap with T49QBD_20260531T030521_B02_10m.tif
+[00:38:37]     no overlap with T49QCD_20260531T030521_B02_10m.tif
+[00:38:38]     no overlap with T49QDD_20260531T030521_B02_10m.tif
+[00:38:40]     no overlap with T49QCG_20260531T030521_B02_10m.tif
+[00:38:42]     no overlap with T49QDE_20260531T030521_B02_10m.tif
+[00:38:42]   B02: coverage 0.604
+[00:39:41]     no overlap with T48QZJ_20260531T030521_B03_10m.tif
+[00:39:42]     no overlap with T49QBD_20260531T030521_B03_10m.tif
+[00:39:45]     no overlap with T49QCD_20260531T030521_B03_10m.tif
+[00:39:46]     no overlap with T49QDD_20260531T030521_B03_10m.tif
+[00:39:47]     no overlap with T49QCG_20260531T030521_B03_10m.tif
+[00:39:49]     no overlap with T49QDE_20260531T030521_B03_10m.tif
+[00:39:49]   B03: coverage 0.604
+[00:40:25]   token attempt 1 failed: HTTPError
+[00:40:29]   token attempt 2 failed: HTTPError
+[00:40:36]     no overlap with T48QZJ_20260531T030521_B04_10m.tif
+[00:40:37]   token attempt 1 failed: HTTPError
+[00:40:40]   token attempt 2 failed: HTTPError
+[00:40:48]     no overlap with T49QBD_20260531T030521_B04_10m.tif
+[00:40:52]     no overlap with T49QCD_20260531T030521_B04_10m.tif
+[00:40:53]     no overlap with T49QDD_20260531T030521_B04_10m.tif
+[00:40:54]     no overlap with T49QCG_20260531T030521_B04_10m.tif
+[00:40:56]     no overlap with T49QDE_20260531T030521_B04_10m.tif
+[00:40:56]   B04: coverage 0.604
+[00:41:24]     no overlap with T48QZJ_20260531T030521_B08_10m.tif
+[00:41:25]   token attempt 1 failed: HTTPError
+[00:41:29]   token attempt 2 failed: HTTPError
+[00:41:36]     no overlap with T49QBD_20260531T030521_B08_10m.tif
+[00:41:37]   token attempt 1 failed: HTTPError
+[00:41:41]   token attempt 2 failed: HTTPError
+[00:41:50]     no overlap with T49QCD_20260531T030521_B08_10m.tif
+[00:41:51]   token attempt 1 failed: HTTPError
+[00:41:55]     no overlap with T49QDD_20260531T030521_B08_10m.tif
+[00:41:57]     no overlap with T49QCG_20260531T030521_B08_10m.tif
+[00:41:58]     no overlap with T49QDE_20260531T030521_B08_10m.tif
+[00:41:58]   B08: coverage 0.604
+[00:42:04]   token attempt 1 failed: HTTPError
+[00:42:07]   token attempt 2 failed: HTTPError
+[00:42:14]   token attempt 3 failed: HTTPError
+[00:42:24]     no overlap with T48QZJ_20260531T030521_SCL_20m.tif
+[00:42:25]     no overlap with T49QBD_20260531T030521_SCL_20m.tif
+[00:42:26]   token attempt 1 failed: HTTPError
+[00:42:30]   token attempt 2 failed: HTTPError
+[00:42:38]   token attempt 1 failed: HTTPError
+[00:42:42]   token attempt 2 failed: HTTPError
+[00:42:49]     no overlap with T49QCD_20260531T030521_SCL_20m.tif
+[00:42:51]     no overlap with T49QDD_20260531T030521_SCL_20m.tif
+[00:42:51]   token attempt 1 failed: HTTPError
+[00:42:54]   token attempt 2 failed: HTTPError
+[00:43:02]     no overlap with T49QCG_20260531T030521_SCL_20m.tif
+[00:43:03]     no overlap with T49QDE_20260531T030521_SCL_20m.tif
+[00:43:03]   SCL: coverage 0.604
+[00:43:17]   wrote S2L2A_20260531_EPSG32649_10m.tif (118 MB), valid 0.604
+[00:43:17] 2026-04-09: 8 granule(s) -> 49QCF(16%), 49QCE(11%), 49QBF(37%), 49QBE(6%), 49QCD(1%), 49QBD(2%), 48QZJ(2%), 48QZK(5%)
+[00:44:13]     no overlap with T49QCD_20260409T031539_B02_10m.tif
+[00:44:14]     no overlap with T49QBD_20260409T031539_B02_10m.tif
+[00:44:16]     no overlap with T48QZJ_20260409T031539_B02_10m.tif
+[00:44:18]     no overlap with T48QZK_20260409T031539_B02_10m.tif
+[00:44:18]   B02: coverage 1.000
+[00:45:25]     no overlap with T49QCD_20260409T031539_B03_10m.tif
+[00:45:27]     no overlap with T49QBD_20260409T031539_B03_10m.tif
+[00:45:28]     no overlap with T48QZJ_20260409T031539_B03_10m.tif
+[00:45:30]     no overlap with T48QZK_20260409T031539_B03_10m.tif
+[00:45:30]   B03: coverage 1.000
+[00:47:07]     no overlap with T49QCD_20260409T031539_B04_10m.tif
+[00:47:08]     no overlap with T49QBD_20260409T031539_B04_10m.tif
+[00:47:09]     no overlap with T48QZJ_20260409T031539_B04_10m.tif
+[00:47:11]     no overlap with T48QZK_20260409T031539_B04_10m.tif
+[00:47:11]   B04: coverage 1.000
+[00:48:20]     no overlap with T49QCD_20260409T031539_B08_10m.tif
+[00:48:21]     no overlap with T49QBD_20260409T031539_B08_10m.tif
+[00:48:23]     no overlap with T48QZJ_20260409T031539_B08_10m.tif
+[00:48:24]     no overlap with T48QZK_20260409T031539_B08_10m.tif
+[00:48:24]   B08: coverage 1.000
+[00:48:33]   token attempt 1 failed: HTTPError
+[00:48:39]   token attempt 1 failed: HTTPError
+[00:48:43]   token attempt 2 failed: HTTPError
+[00:48:49]   token attempt 3 failed: HTTPError
+[00:49:00]     no overlap with T49QCD_20260409T031539_SCL_20m.tif
+[00:49:00]   token attempt 1 failed: HTTPError
+[00:49:04]   token attempt 2 failed: HTTPError
+[00:49:11]   token attempt 3 failed: HTTPError
+[00:49:22]     no overlap with T49QBD_20260409T031539_SCL_20m.tif
+[00:49:23]     no overlap with T48QZJ_20260409T031539_SCL_20m.tif
+[00:49:24]     no overlap with T48QZK_20260409T031539_SCL_20m.tif
+[00:49:24]   SCL: coverage 1.000
+[00:49:46]   wrote S2L2A_20260409_EPSG32649_10m.tif (182 MB), valid 1.000
+[00:49:46] done

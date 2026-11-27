@@ -1,0 +1,5 @@
+metric,value
+road_segments_crossing_waterway,215
+flooded_waterway_crossings,1
+flooded_road_segments_radius150m,4811
+flooded_road_segments_radius25m,588

@@ -1,0 +1,9 @@
+Prediction masks exported 2026-11-27 00:28 (Asia/Shanghai) from the locked concat weights
+outputs/concat/20261126_235633/weights/best_val_iou.pt, threshold 0.55 (VAL-selected, unchanged).
+Masks were first written under the official run dir, then moved here so the locked
+outputs/concat/20261126_235633 folder is unchanged (metric CSVs, run_info, run_log restored
+from outputs/official_locks/concat_20261126_235633_eval_backup; hashes match).
+Test n=156 numbers matched the locked official results (pooled IoU 0.84943225,
+P/R/F1 0.93482861 / 0.90290020 / 0.91858704, mean_abs_rel_err 0.41515186).
+Files: val/ (160) and test/ (156), pred_<id>.npy, uint8 0/1, 256x256.
+Train masks were not exported.

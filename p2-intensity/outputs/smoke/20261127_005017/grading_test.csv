@@ -1,0 +1,5 @@
+id,split,is_known_anomaly,anomaly_note,a_true_km2,a_study_true_km2,p_true_pct,grade_true,grade_true_name,a_pred_km2,a_study_pred_km2,p_pred_pct,grade_pred,grade_pred_name,nearest_tau_pct,dist_to_nearest_tau_pp,is_critical,grade_changed
+1001,test,1,audit: river-channel pre-existing dark water partly labeled 1 (mixed),0.82638096,4.9338787,16.749114,1,relatively_strong (relatively strong / 较强),0.92752178,4.93164455,18.807555,1,relatively_strong (relatively strong / 较强),22.117555,3.31,1,0
+1200,test,0,,0.13505726,4.68069622,2.88541,1,relatively_strong (relatively strong / 较强),0.2827726,4.92869611,5.73727,1,relatively_strong (relatively strong / 较强),2.261409,3.475861,1,0
+1300,test,0,,0.133866,4.92895922,2.715908,1,relatively_strong (relatively strong / 较强),0.27085142,4.92672708,5.497593,1,relatively_strong (relatively strong / 较强),2.261409,3.236184,1,0
+1400,test,0,,0.19012676,4.92698657,3.858885,1,relatively_strong (relatively strong / 较强),0.33086416,4.92475532,6.718388,1,relatively_strong (relatively strong / 较强),2.261409,4.456979,1,0

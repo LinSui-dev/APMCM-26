@@ -1,0 +1,5 @@
+id,split,is_known_anomaly,anomaly_note,dominant_cluster
+1001,test,1,audit: river-channel pre-existing dark water partly labeled 1 (mixed),3
+1200,test,0,,3
+1300,test,0,,3
+1400,test,0,,3

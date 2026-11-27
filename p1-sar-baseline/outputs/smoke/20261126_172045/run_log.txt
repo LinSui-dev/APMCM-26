@@ -1,0 +1,28 @@
+2026-11-26 17:20:45,992 WARNING sar_baseline 
+========================================================================
+NOT OFFICIAL RESULTS
+This is a SMOKE run on a small subset of patches. The numbers below are
+for pipeline verification only and must NOT be used as formal results.
+========================================================================
+2026-11-26 17:20:45,993 INFO sar_baseline wrote outputs/smoke/20261126_172045/NOT_OFFICIAL.txt
+2026-11-26 17:20:45,993 INFO sar_baseline wrote outputs/smoke/NOT_OFFICIAL.txt
+2026-11-26 17:20:45,994 INFO sar_baseline run dir: outputs/smoke/20261126_172045
+2026-11-26 17:20:45,994 INFO sar_baseline sar source: CachedSource(ZipSource(/tmp/p1-smoke-zips/post-disaster SAR images.zip), cache=D:/Grok_working_space/apmcm-26/p1-sar-cache)
+2026-11-26 17:20:45,994 INFO sar_baseline label source: CachedSource(ZipSource(/tmp/p1-smoke-zips/label information.zip), cache=D:/Grok_working_space/apmcm-26/p1-sar-cache)
+2026-11-26 17:20:45,994 INFO sar_baseline model: threshold   split: spatial/kmeans   backend: auto
+2026-11-26 17:20:45,994 INFO sar_baseline working with 17 ids: [1001, 1050, 1100, 1125, 1200] ... [1700, 1800, 1875, 1900, 2000]
+2026-11-26 17:20:45,994 WARNING sar_baseline SMOKE RUN: results in outputs/smoke/20261126_172045 are NOT official
+2026-11-26 17:20:46,634 INFO sar_baseline wrote outputs/smoke/20261126_172045/split/spatial_split.csv (17 rows)
+2026-11-26 17:20:46,634 INFO sar_baseline wrote outputs/smoke/20261126_172045/split/patch_meta.csv (17 rows)
+2026-11-26 17:20:46,636 INFO sar_baseline wrote outputs/smoke/20261126_172045/split/split_notes.txt
+2026-11-26 17:20:46,636 INFO sar_baseline wrote outputs/smoke/20261126_172045/split/random_split.csv (17 rows)
+2026-11-26 17:20:46,636 INFO sar_baseline wrote outputs/smoke/20261126_172045/split/random_split_notes.txt
+2026-11-26 17:20:46,637 INFO sar_baseline wrote outputs/smoke/split/spatial_split.csv (17 rows)
+2026-11-26 17:20:46,637 INFO sar_baseline wrote outputs/smoke/split/patch_meta.csv (17 rows)
+2026-11-26 17:20:46,637 INFO sar_baseline wrote outputs/smoke/split/split_notes.txt
+2026-11-26 17:20:46,637 INFO sar_baseline wrote outputs/smoke/split/random_split.csv (17 rows)
+2026-11-26 17:20:46,638 INFO sar_baseline wrote outputs/smoke/split/random_split_notes.txt
+2026-11-26 17:20:46,638 INFO sar_baseline split written to outputs/smoke/20261126_172045/split (shared copy: outputs/smoke/split)
+2026-11-26 17:20:46,638 INFO sar_baseline step 'split' finished (0.6 s total)
+2026-11-26 17:20:46,638 INFO sar_baseline wrote outputs/smoke/20261126_172045/run_info.json
+2026-11-26 17:20:46,638 INFO sar_baseline done. outputs in outputs/smoke/20261126_172045

@@ -1,0 +1,5 @@
+scenario,extent_km2,demand_multiplier,population_exposed,total_demand_units,unmet_units,unmet_share,unmet_by_commodity,warehouses_open,open_cost,transport_cost,truck_loads,objective,mean_service,min_service,isolated,n_isolated
+S1,38.881,1.0,13708.3,641137.2,0.0,0.0,"{""water"": 0.0, ""food"": 0.0, ""tent"": 0.0, ""medkit"": 0.0}",Hengzhou|Nayang|Pingnan,120000.0,3820.0,88.4,123820.0,1.0,1.0,,0
+S2,38.881,1.0,13708.3,641137.2,0.0,0.0,"{""water"": 0.0, ""food"": 0.0, ""tent"": 0.0, ""medkit"": 0.0}",Hengzhou|Nayang|Pingnan,120000.0,5667.0,88.4,125667.0,1.0,1.0,,0
+S3,38.881,1.0,13708.3,641137.2,65959.7,0.1029,"{""water"": 62532.6, ""food"": 0.0, ""tent"": 3427.1, ""medkit"": 0.0}",Hengzhou|Nayang,80000.0,4414.0,72.0,3099779.0,0.8527,0.0325,,0
+S4,38.881,1.0,13708.3,641137.2,256454.9,0.4,"{""water"": 246749.4, ""food"": 8225.0, ""tent"": 1370.8, ""medkit"": 109.7}",Hengzhou|Nayang,80000.0,2500.0,53.0,10706432.0,0.3529,0.0,,0

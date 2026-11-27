@@ -1,0 +1,23 @@
+{
+  "params": {
+    "model": "threshold",
+    "name": "global_q0.42",
+    "thr_type": "global_value",
+    "value": 80.7581534870624,
+    "morph": "open_close"
+  },
+  "select_on": "iou",
+  "val_metrics": {
+    "candidate": "global_q0.42",
+    "morph": "open_close",
+    "val_n_patches": 160,
+    "val_pooled_iou": "0.670507",
+    "val_pooled_f1": "0.802759",
+    "val_mean_signed_err_m2": "309428.281",
+    "val_mae_m2": "817710.728",
+    "val_rmse_m2": "1265968.737",
+    "val_mean_rel_err": "5.562018",
+    "val_mean_abs_rel_err": "5.757759"
+  },
+  "note": "selected on the VAL set; TEST is evaluated once afterwards"
+}

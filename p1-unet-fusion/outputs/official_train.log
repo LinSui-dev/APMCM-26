@@ -1,0 +1,36 @@
+OFFICIAL_START 2026-11-26 23:56:30
+===== CONCAT =====
+===== DUAL =====
+===== COMPARE =====
+
+Comparison of TEST metrics (full split, official numbers)
+
+| metric | concat (20261126_235633) | dual (20261126_235942) | SAR threshold baseline (run_20261126_180431) |
+|---|---|---|---|
+| pixel.n_patches | 156 | 156 | 156 |
+| pixel_pooled.precision | 0.9348 | 0.9064 | 0.4538 |
+| pixel_pooled.recall | 0.9029 | 0.921 | 0.9064 |
+| pixel_pooled.f1 | 0.9186 | 0.9137 | 0.6048 |
+| pixel_pooled.iou | 0.8494 | 0.841 | 0.4335 |
+| pixel_pooled.dice | 0.9186 | 0.9137 | 0.6048 |
+| pixel_pooled.accuracy | 0.9635 | 0.9603 | 0.7296 |
+| pixel_macro.f1 | 0.6942 | 0.6694 | 0.4639 |
+| pixel_macro.iou | 0.5821 | 0.5618 | 0.3733 |
+| pixel_macro_active.f1 | 0.6923 | 0.6694 | 0.4604 |
+| pixel_macro_active.iou | 0.5794 | 0.5618 | 0.3692 |
+| boundary.mean_boundary_f1 | 0.4805 | 0.4511 | 0.2755 |
+| area.mean_signed_err_m2 | -3.862e+04 | 1.795e+04 | 1.117e+06 |
+| area.mae_m2 | 7.742e+04 | 8.888e+04 | 1.172e+06 |
+| area.rmse_m2 | 1.274e+05 | 1.417e+05 | 1.62e+06 |
+| area.mae_km2 | 0.07742 | 0.08888 | 1.172 |
+| area.rmse_km2 | 0.1274 | 0.1417 | 1.62 |
+| area.mean_abs_rel_err | 0.4152 | 0.7869 | 29.64 |
+| area.mean_rel_err | 0.2223 | 0.6683 | 29.59 |
+| area.total_true_km2 | 175.1 | 175.1 | 175.1 |
+| area.total_pred_km2 | 169 | 177.9 | 349.4 |
+| area.total_rel_err | -0.03441 | 0.01599 | 0.9957 |
+| area.total_signed_err_km2 | -6.025 | 2.8 | 174.3 |
+| area.one_pixel_area_reference_m2 | 75.01 | 75.01 | 75.01 |
+
+CSV written to outputs\compare_20261127_000313\comparison.csv
+OFFICIAL_DONE 2026-11-27 00:03:13

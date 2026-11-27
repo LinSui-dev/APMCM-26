@@ -1,0 +1,14 @@
+{
+  "crs": "EPSG:32649",
+  "width": 5710,
+  "height": 5049,
+  "pixel_m": 10.0,
+  "utm_left": 294180.0,
+  "utm_bottom": 2483360.0,
+  "utm_right": 351280.0,
+  "utm_top": 2533850.0,
+  "lon_min": 108.993402,
+  "lon_max": 109.55471,
+  "lat_min": 22.444138,
+  "lat_max": 22.90603
+}

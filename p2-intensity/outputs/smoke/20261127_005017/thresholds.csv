@@ -1,0 +1,5 @@
+level_index,level_key,level_en,level_zh,p_min_pct,p_max_pct,a_lower_km2
+0,general,general,一般,0.0,2.261409,
+1,relatively_strong,relatively strong,较强,2.261409,22.117555,
+2,strong,strong,强,22.117555,62.385168,
+3,extremely_strong,extremely strong,极强,62.385168,100.0,

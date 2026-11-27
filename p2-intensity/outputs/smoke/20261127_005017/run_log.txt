@@ -1,0 +1,13 @@
+2026-11-27 00:50:17,381 INFO === P2 intensity run ===
+2026-11-27 00:50:17,381 INFO config: configs/smoke.yaml | run dir: outputs/smoke/20261127_005017
+2026-11-27 00:50:17,437 WARNING pred masks are SYNTHETIC (label + fixed-seed 0.03 flips, seed 20261127) - NOT model output, every artifact is NOT OFFICIAL
+2026-11-27 00:50:17,442 WARNING pred masks are SYNTHETIC (label + fixed-seed 0.03 flips, seed 20261127) - NOT model output, every artifact is NOT OFFICIAL
+2026-11-27 00:50:17,521 INFO calibration patches (train+val truth): 13 (skipped: 0)
+2026-11-27 00:50:17,521 INFO calibrated tau (pct): [2.2614088367415044, 22.1175551520714, 62.38516785161264] | a_lower (km2): None | rule: quantile
+2026-11-27 00:50:17,524 INFO anomaly id 1001 (test): audit: river-channel pre-existing dark water partly labeled 1 (mixed)
+2026-11-27 00:50:18,026 INFO split test: graded 4 patches, skipped 0, grade changes {'n_units': 4, 'n_grade_changed': 0, 'share_grade_changed': 0.0}
+2026-11-27 00:50:18,028 INFO anomaly id 1375 (val): audit: pre-existing lake almost fully labeled 1 (behaves like all post-flood water)
+2026-11-27 00:50:18,030 INFO anomaly id 1700 (val): to verify (待核): ~98% of pixels labeled 1, interpretation unclear
+2026-11-27 00:50:18,255 INFO split val: graded 4 patches, skipped 0, grade changes {'n_units': 4, 'n_grade_changed': 2, 'share_grade_changed': 0.5}
+2026-11-27 00:50:18,256 INFO run finished. artifacts in outputs/smoke/20261127_005017 (not_official=True)
+2026-11-27 00:50:18,256 INFO smoke/fallback numbers are NOT official - see NOT_OFFICIAL.txt / run_info.json

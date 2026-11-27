@@ -1,0 +1,10 @@
+split,scenario,id,from_grade,from_grade_name,to_grade,to_grade_name,p_orig_pct,p_pert_pct,a_orig_km2,a_pert_km2
+test,p_shift_-10pp,1200,1,relatively_strong,0,general,5.73727,0.0,0.2827726,0.2827726
+test,p_shift_-10pp,1300,1,relatively_strong,0,general,5.497593,0.0,0.27085142,0.27085142
+test,p_shift_-10pp,1400,1,relatively_strong,0,general,6.718388,0.0,0.33086416,0.33086416
+test,p_shift_-5pp,1200,1,relatively_strong,0,general,5.73727,0.73727,0.2827726,0.2827726
+test,p_shift_-5pp,1300,1,relatively_strong,0,general,5.497593,0.497593,0.27085142,0.27085142
+test,p_shift_-5pp,1400,1,relatively_strong,0,general,6.718388,1.718388,0.33086416,0.33086416
+test,p_shift_+5pp,1001,1,relatively_strong,2,strong,18.807555,23.807555,0.92752178,0.92752178
+test,p_shift_+10pp,1001,1,relatively_strong,2,strong,18.807555,28.807555,0.92752178,0.92752178
+test,area_scale_1.2,1001,1,relatively_strong,2,strong,18.807555,22.569066,0.92752178,1.11302614

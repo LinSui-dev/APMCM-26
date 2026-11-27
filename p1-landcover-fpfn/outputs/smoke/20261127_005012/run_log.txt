@@ -1,0 +1,11 @@
+2026-11-27 00:50:12,946 INFO === land-cover FP/FN stratification run ===
+2026-11-27 00:50:12,946 INFO config: configs/smoke.yaml
+2026-11-27 00:50:12,946 INFO run dir: outputs/smoke/20261127_005012
+2026-11-27 00:50:13,019 WARNING pred masks are SYNTHETIC (label + fixed-seed 0.03 flips, seed 20261127) - NOT model output, every artifact is NOT OFFICIAL
+2026-11-27 00:50:13,024 WARNING pred masks are SYNTHETIC (label + fixed-seed 0.03 flips, seed 20261127) - NOT model output, every artifact is NOT OFFICIAL
+2026-11-27 00:50:13,024 WARNING WorldCover unavailable (worldcover.paths is empty); SMOKE run: falling back to the fixed-seed optical-RGB KMeans clustering proxy (NOT a land-cover stratification)
+2026-11-27 00:50:13,732 INFO anomaly id 1001 (test): audit: river-channel pre-existing dark water partly labeled 1 (mixed)
+2026-11-27 00:50:15,750 INFO anomaly id 1375 (val): audit: pre-existing lake almost fully labeled 1 (behaves like all post-flood water)
+2026-11-27 00:50:16,159 INFO anomaly id 1700 (val): to verify (待核): ~98% of pixels labeled 1, interpretation unclear
+2026-11-27 00:50:17,207 INFO run finished. artifacts in outputs/smoke/20261127_005012 (not_official=True)
+2026-11-27 00:50:17,208 INFO smoke/fallback numbers are NOT official - see NOT_OFFICIAL.txt / run_info.json

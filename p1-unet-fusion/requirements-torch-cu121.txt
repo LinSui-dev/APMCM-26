@@ -1,0 +1,6 @@
+# PyTorch wheels for NVIDIA CUDA 12.1 (Windows + Linux).
+# If your driver/CUDA toolkit differs, pick the matching index from
+# https://pytorch.org/get-started/locally/ (e.g. cu118, cu124) - the code
+# itself only needs torch with CUDA support and auto-detects the GPU.
+--index-url https://download.pytorch.org/whl/cu121
+torch>=2.1

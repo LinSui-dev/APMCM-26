@@ -1,0 +1,5 @@
+id,split,is_known_anomaly,anomaly_note,a_true_km2,a_study_true_km2,p_true_pct,grade_true,grade_true_name,a_pred_km2,a_study_pred_km2,p_pred_pct,grade_pred,grade_pred_name,nearest_tau_pct,dist_to_nearest_tau_pp,is_critical,grade_changed
+1375,val,1,audit: pre-existing lake almost fully labeled 1 (behaves like all post-flood water),3.4188181,4.92698657,69.389637,3,extremely_strong (extremely strong / 极强),3.36444605,4.92475532,68.31702,3,extremely_strong (extremely strong / 极强),62.385168,5.931852,0,0
+1700,val,1,"to verify (待核): ~98% of pixels labeled 1, interpretation unclear",4.81337224,4.90628565,98.106237,3,extremely_strong (extremely strong / 极强),4.67300266,4.90628602,95.245215,3,extremely_strong (extremely strong / 极强),62.385168,32.860047,0,0
+1800,val,0,,0.04925348,4.9052861,1.00409,0,general (general / 一般),0.19880107,4.90528647,4.052792,1,relatively_strong (relatively strong / 较强),2.261409,1.791383,1,1
+1900,val,0,,0.02536292,4.90328496,0.517264,0,general (general / 一般),0.16991178,4.90328533,3.465264,1,relatively_strong (relatively strong / 较强),2.261409,1.203855,1,1

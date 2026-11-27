@@ -1,0 +1,5 @@
+id,split,is_known_anomaly,anomaly_note,dominant_cluster
+1375,val,1,audit: pre-existing lake almost fully labeled 1 (behaves like all post-flood water),2
+1700,val,1,"to verify (待核): ~98% of pixels labeled 1, interpretation unclear",2
+1800,val,0,,1
+1900,val,0,,1

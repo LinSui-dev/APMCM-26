@@ -1,0 +1,6 @@
+# OPTIONAL: rasterio backend for georeferencing.
+# Everything works without it (the pure-Pillow TIFF-tag parser in
+# unet_fusion/georef.py is the fallback and is used automatically when
+# rasterio is not importable). Install only if you want the rasterio path:
+#     pip install -r requirements-geo.txt
+rasterio>=1.3

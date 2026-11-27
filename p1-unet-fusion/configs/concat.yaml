@@ -1,0 +1,41 @@
+# ============================================================
+# 2026 APMCM Problem A - Problem 1 - U-Net model A: channel concat
+# Full run on the Windows work computer.
+#
+# Input: pre-disaster optical (4 ch RGBA; the 4th channel is an UNKNOWN
+#        auxiliary band) + post-disaster SAR (1 ch) stacked into ONE
+#        5-channel image -> single small U-Net.
+# Split: loaded from the EXISTING spatial_split.csv of the SAR baseline
+#        (684 train / 160 val / 156 test); hard-checked, never re-created.
+# Discipline: weights on TRAIN, threshold on VAL (pooled IoU), TEST once.
+# ============================================================
+
+model:
+  name: concat          # Model A
+  base_channels: 16     # 16 -> 32 -> 64 -> 128, ~0.49 M parameters
+  levels: 4
+  in_optical_channels: 4
+  in_sar_channels: 1
+  input_norm: 255.0     # uint8 / 255
+
+train:
+  epochs: 60
+  batch_size: 8
+  lr: 0.001
+  weight_decay: 0.0001
+  loss: bce_dice        # BCE + (1 - soft Dice)
+  augment: true         # h/v flip + rot90, same transform for inputs and label
+  seed: 42
+  early_stop_patience: 10   # patience on VAL pooled IoU @ 0.5
+  select_on: iou        # threshold chosen on VAL by pooled IoU (never accuracy)
+  threshold_grid: {start: 0.05, end: 0.95, step: 0.05}
+  device: auto          # CUDA if available, else CPU
+  num_workers: 0
+
+evaluate:
+  splits: [val, test]   # val = reference, test = the OFFICIAL number (once)
+  save_pred_masks: false
+  boundary_metrics: true
+
+outputs:
+  dir: outputs

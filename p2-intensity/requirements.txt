@@ -1,0 +1,11 @@
+# CPU-only post-processing dependencies for the P2 intensity pipeline.
+# No PyTorch, no GPU, no training. All of these are already dependencies of the
+# existing pipelines (numpy/Pillow/PyYAML are core there; matplotlib only for
+# the optional plots).
+#
+#   pip install -r requirements.txt
+
+numpy>=1.24
+Pillow>=10
+PyYAML>=6
+matplotlib>=3.7

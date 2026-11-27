@@ -1,0 +1,3 @@
+PID=121844
+START=2026-11-27 00:36:43
+NOTE=resumed optical_only and no_aux; sar_only kept

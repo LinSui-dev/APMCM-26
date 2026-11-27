@@ -1,0 +1,7 @@
+key,value
+rule,quantile
+n_calibration_patches,844
+degenerate,False
+fallback_used,False
+source,"quantiles q=[0.5, 0.75, 0.9] (np.quantile method='linear') of train+val TRUTH p (label georef); the test set NEVER participates in threshold selection"
+tau_quantile_raw_pct,"[3.21495642719835, 17.82083815418784, 78.91527648208687]"

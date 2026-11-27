@@ -1,0 +1,4 @@
+﻿PID=112948
+LOG=D:\Grok_working_space\apmcm-26\p1-unet-fusion\outputs\official_train.log
+ERR=D:\Grok_working_space\apmcm-26\p1-unet-fusion\outputs\official_train.err.log
+STARTED=2026-11-26 23:56:30

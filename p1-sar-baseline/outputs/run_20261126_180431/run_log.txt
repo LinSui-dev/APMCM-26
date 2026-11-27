@@ -1,0 +1,33 @@
+2026-11-26 18:04:31,555 INFO sar_baseline run dir: outputs\run_20261126_180431
+2026-11-26 18:04:31,557 INFO sar_baseline sar source: CachedSource(ZipSource(D:\Grok_working_space\apmcm-26\Problem A Dataset 1\Problem A Dataset 1\Dataset\post-disaster SAR images.zip), cache=D:\Grok_working_space\apmcm-26\p1-sar-cache)
+2026-11-26 18:04:31,557 INFO sar_baseline label source: CachedSource(ZipSource(D:\Grok_working_space\apmcm-26\Problem A Dataset 1\Problem A Dataset 1\Dataset\label information.zip), cache=D:\Grok_working_space\apmcm-26\p1-sar-cache)
+2026-11-26 18:04:31,557 INFO sar_baseline model: threshold   split: spatial/kmeans   backend: auto
+2026-11-26 18:04:31,559 INFO sar_baseline working with 1000 ids: [1001, 1002, 1003, 1004, 1005] ... [1996, 1997, 1998, 1999, 2000]
+2026-11-26 18:04:33,718 INFO numexpr.utils Note: NumExpr detected 32 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+2026-11-26 18:04:33,719 INFO numexpr.utils NumExpr defaulting to 16 threads.
+2026-11-26 18:04:36,075 INFO sar_baseline wrote outputs\run_20261126_180431\split\spatial_split.csv (1000 rows)
+2026-11-26 18:04:36,081 INFO sar_baseline wrote outputs\run_20261126_180431\split\patch_meta.csv (1000 rows)
+2026-11-26 18:04:36,083 INFO sar_baseline wrote outputs\run_20261126_180431\split\split_notes.txt
+2026-11-26 18:04:36,091 INFO sar_baseline wrote outputs\run_20261126_180431\split\random_split.csv (1000 rows)
+2026-11-26 18:04:36,093 INFO sar_baseline wrote outputs\run_20261126_180431\split\random_split_notes.txt
+2026-11-26 18:04:36,098 INFO sar_baseline wrote outputs\split\spatial_split.csv (1000 rows)
+2026-11-26 18:04:36,102 INFO sar_baseline wrote outputs\split\patch_meta.csv (1000 rows)
+2026-11-26 18:04:36,105 INFO sar_baseline wrote outputs\split\split_notes.txt
+2026-11-26 18:04:36,110 INFO sar_baseline wrote outputs\split\random_split.csv (1000 rows)
+2026-11-26 18:04:36,113 INFO sar_baseline wrote outputs\split\random_split_notes.txt
+2026-11-26 18:04:36,113 INFO sar_baseline split written to outputs\run_20261126_180431\split (shared copy: outputs\split)
+2026-11-26 18:04:36,113 INFO sar_baseline step 'split' finished (4.6 s total)
+2026-11-26 18:04:36,114 INFO sar_baseline tune: 684 train, 160 val ids
+2026-11-26 18:04:36,699 INFO sar_baseline threshold tuning: 32 candidates x 3 morphology options on 160 val patches
+2026-11-26 18:04:55,474 INFO sar_baseline wrote outputs\run_20261126_180431\tuning\threshold_tuning_val.csv (96 rows)
+2026-11-26 18:04:55,475 INFO sar_baseline wrote outputs\run_20261126_180431\tuning\selected_model.json
+2026-11-26 18:04:55,475 INFO sar_baseline selected global_q0.42 + morph=open_close (val iou = 0.670507)
+2026-11-26 18:04:55,476 INFO sar_baseline step 'tune' finished (23.9 s total)
+2026-11-26 18:04:55,489 INFO sar_baseline evaluating TEST once with the selected model (156 patches)
+2026-11-26 18:04:56,449 INFO sar_baseline wrote outputs\run_20261126_180431\eval\test\per_patch_metrics.csv (156 rows)
+2026-11-26 18:04:56,450 INFO sar_baseline wrote outputs\run_20261126_180431\eval\test\summary_metrics.csv (32 rows)
+2026-11-26 18:04:56,451 INFO sar_baseline wrote outputs\run_20261126_180431\eval\test\strata_metrics.csv (5 rows)
+2026-11-26 18:04:56,451 INFO sar_baseline split test: 1/156 patches are flagged known anomalies ([1001, 1375])
+2026-11-26 18:04:56,452 INFO sar_baseline step 'eval' finished (24.9 s total)
+2026-11-26 18:04:56,453 INFO sar_baseline wrote outputs\run_20261126_180431\run_info.json
+2026-11-26 18:04:56,453 INFO sar_baseline done. outputs in outputs\run_20261126_180431

@@ -1,0 +1,501 @@
+===== p4_summary_20260716.json =====
+{
+  "aoi_km2": 2882.961,
+  "new_inundation_km2": 38.881,
+  "population_aoi": 974233.0,
+  "population_exposed": 13710.0,
+  "population_in_new_ratio": 0.0141,
+  "road_km_total": 2465.3,
+  "road_km_flooded": 22.6,
+  "cells": 2958,
+  "cells_with_flood": 2238,
+  "grid_area_km2": 2882.961,
+  "grid_population_exposed": 13708.3,
+  "population_source": "WorldPop 2020 UN-adjusted, 1 km aggregated (chn_ppp_2020_1km_Aggregated_UNadj.tif)",
+  "population_method": "Source cell counts were warped (average) onto the 10 m flood grid and converted to persons per 10 m pixel using the source cell area at 22.7 N. Official population and exposure are sums over every valid 10 m pixel of the study-area raster (flood != 255), with no latitude cut and no township-polygon clip. The 1 km grid includes remainder edge blocks so its pop_exposed and area sums match the 10 m totals (within rounding).",
+  "lc_tree_km2": 1843.17,
+  "lc_tree_flooded_km2": 12.008,
+  "lc_tree_flooded_share": 0.0065,
+  "lc_shrub_km2": 0.01,
+  "lc_shrub_flooded_km2": 0.0,
+  "lc_shrub_flooded_share": 0.0192,
+  "lc_grass_km2": 123.39,
+  "lc_grass_flooded_km2": 2.631,
+  "lc_grass_flooded_share": 0.0213,
+  "lc_cropland_km2": 663.13,
+  "lc_cropland_flooded_km2": 21.684,
+  "lc_cropland_flooded_share": 0.0327,
+  "lc_builtup_km2": 126.19,
+  "lc_builtup_flooded_km2": 0.531,
+  "lc_builtup_flooded_share": 0.0042,
+  "lc_bare_km2": 18.7,
+  "lc_bare_flooded_km2": 0.364,
+  "lc_bare_flooded_share": 0.0194,
+  "lc_snow_km2": 0.0,
+  "lc_snow_flooded_km2": 0.0,
+  "lc_snow_flooded_share": 0.0,
+  "lc_water_km2": 108.38,
+  "lc_water_flooded_km2": 1.663,
+  "lc_water_flooded_share": 0.0153,
+  "lc_wetland_km2": 0.0,
+  "lc_wetland_flooded_km2": 0.0,
+  "lc_wetland_flooded_share": 0.0,
+  "lc_mangrove_km2": 0.0,
+  "lc_mangrove_flooded_km2": 0.0,
+  "lc_mangrove_flooded_share": 0.0,
+  "lc_moss_km2": 0.0,
+  "lc_moss_flooded_km2": 0.0,
+  "lc_moss_flooded_share": 0.0,
+  "population_exposed_by_landcover": {
+    "tree": 3432.0,
+    "shrub": 0.0,
+    "grass": 966.0,
+    "cropland": 8134.0,
+    "builtup": 474.0,
+    "bare": 168.0,
+    "snow": 0.0,
+    "water": 535.0,
+    "wetland": 0.0,
+    "mangrove": 0.0,
+    "moss": 0.0
+  }
+}
+
+===== p4_hypsometry.csv =====
+z_low_m,z_high_m,area_km2,inundated_km2,inundated_share
+PEAK: {"z_low_m": "50.0", "z_high_m": "60.0", "area_km2": "236.463", "inundated_km2": "6.504", "inundated_share": "0.0275"}
+{"z_low_m": "0.0", "z_high_m": "10.0", "area_km2": "0.0", "inundated_km2": "0.0", "inundated_share": "0"}
+{"z_low_m": "10.0", "z_high_m": "20.0", "area_km2": "0.0", "inundated_km2": "0.0", "inundated_share": "0"}
+{"z_low_m": "20.0", "z_high_m": "30.0", "area_km2": "0.0", "inundated_km2": "0.0", "inundated_share": "0"}
+{"z_low_m": "30.0", "z_high_m": "40.0", "area_km2": "0.0", "inundated_km2": "0.0", "inundated_share": "0"}
+{"z_low_m": "40.0", "z_high_m": "50.0", "area_km2": "40.333", "inundated_km2": "0.456", "inundated_share": "0.0113"}
+{"z_low_m": "50.0", "z_high_m": "60.0", "area_km2": "236.463", "inundated_km2": "6.504", "inundated_share": "0.0275"}
+{"z_low_m": "60.0", "z_high_m": "70.0", "area_km2": "360.961", "inundated_km2": "8.468", "inundated_share": "0.02346"}
+{"z_low_m": "70.0", "z_high_m": "80.0", "area_km2": "302.385", "inundated_km2": "3.773", "inundated_share": "0.01248"}
+{"z_low_m": "80.0", "z_high_m": "90.0", "area_km2": "335.391", "inundated_km2": "6.043", "inundated_share": "0.01802"}
+{"z_low_m": "90.0", "z_high_m": "100.0", "area_km2": "292.686", "inundated_km2": "5.316", "inundated_share": "0.01816"}
+{"z_low_m": "100.0", "z_high_m": "110.0", "area_km2": "219.462", "inundated_km2": "2.279", "inundated_share": "0.01038"}
+{"z_low_m": "110.0", "z_high_m": "120.0", "area_km2": "162.124", "inundated_km2": "1.13", "inundated_share": "0.00697"}
+{"z_low_m": "120.0", "z_high_m": "130.0", "area_km2": "127.404", "inundated_km2": "0.817", "inundated_share": "0.00642"}
+{"z_low_m": "130.0", "z_high_m": "140.0", "area_km2": "106.985", "inundated_km2": "0.563", "inundated_share": "0.00526"}
+{"z_low_m": "140.0", "z_high_m": "150.0", "area_km2": "91.547", "inundated_km2": "0.428", "inundated_share": "0.00468"}
+{"z_low_m": "150.0", "z_high_m": "160.0", "area_km2": "77.222", "inundated_km2": "0.351", "inundated_share": "0.00454"}
+{"z_low_m": "160.0", "z_high_m": "170.0", "area_km2": "65.073", "inundated_km2": "0.296", "inundated_share": "0.00454"}
+{"z_low_m": "170.0", "z_high_m": "180.0", "area_km2": "55.921", "inundated_km2": "0.272", "inundated_share": "0.00486"}
+{"z_low_m": "180.0", "z_high_m": "190.0", "area_km2": "47.468", "inundated_km2": "0.233", "inundated_share": "0.00491"}
+{"z_low_m": "190.0", "z_high_m": "200.0", "area_km2": "40.495", "inundated_km2": "0.208", "inundated_share": "0.00513"}
+{"z_low_m": "200.0", "z_high_m": "210.0", "area_km2": "34.572", "inundated_km2": "0.173", "inundated_share": "0.00501"}
+{"z_low_m": "210.0", "z_high_m": "220.0", "area_km2": "30.072", "inundated_km2": "0.148", "inundated_share": "0.00492"}
+{"z_low_m": "220.0", "z_high_m": "230.0", "area_km2": "25.817", "inundated_km2": "0.113", "inundated_share": "0.00439"}
+{"z_low_m": "230.0", "z_high_m": "240.0", "area_km2": "22.747", "inundated_km2": "0.128", "inundated_share": "0.00561"}
+{"z_low_m": "240.0", "z_high_m": "250.0", "area_km2": "20.225", "inundated_km2": "0.094", "inundated_share": "0.00467"}
+{"z_low_m": "250.0", "z_high_m": "260.0", "area_km2": "17.299", "inundated_km2": "0.091", "inundated_share": "0.00523"}
+{"z_low_m": "260.0", "z_high_m": "270.0", "area_km2": "14.621", "inundated_km2": "0.073", "inundated_share": "0.00499"}
+{"z_low_m": "270.0", "z_high_m": "280.0", "area_km2": "12.67", "inundated_km2": "0.058", "inundated_share": "0.00459"}
+{"z_low_m": "280.0", "z_high_m": "290.0", "area_km2": "11.52", "inundated_km2": "0.057", "inundated_share": "0.00498"}
+{"z_low_m": "290.0", "z_high_m": "300.0", "area_km2": "10.284", "inundated_km2": "0.048", "inundated_share": "0.00472"}
+{"z_low_m": "300.0", "z_high_m": "310.0", "area_km2": "9.49", "inundated_km2": "0.057", "inundated_share": "0.006"}
+{"z_low_m": "310.0", "z_high_m": "320.0", "area_km2": "8.692", "inundated_km2": "0.066", "inundated_share": "0.00765"}
+
+===== p5_scenarios.csv =====
+scenario,extent_km2,demand_multiplier,population_exposed,total_demand_units,unmet_units,unmet_share,unmet_by_commodity,warehouses_open,open_cost,transport_cost,truck_loads,objective,mean_service,min_service,isolated,n_isolated
+S1,38.881,1.0,13708.3,641137.2,0.0,0.0,"{""water"": 0.0, ""food"": 0.0, ""tent"": 0.0, ""medkit"": 0.0}",Hengzhou|Nayang|Pingnan,120000.0,3820.0,88.4,123820.0,1.0,1.0,,0
+S2,38.881,1.0,13708.3,641137.2,0.0,0.0,"{""water"": 0.0, ""food"": 0.0, ""tent"": 0.0, ""medkit"": 0.0}",Hengzhou|Nayang|Pingnan,120000.0,5667.0,88.4,125667.0,1.0,1.0,,0
+S3,38.881,1.0,13708.3,641137.2,65959.7,0.1029,"{""water"": 62532.6, ""food"": 0.0, ""tent"": 3427.1, ""medkit"": 0.0}",Hengzhou|Nayang,80000.0,4414.0,72.0,3099779.0,0.8527,0.0325,,0
+S4,38.881,1.0,13708.3,641137.2,256454.9,0.4,"{""water"": 246749.4, ""food"": 8225.0, ""tent"": 1370.8, ""medkit"": 109.7}",Hengzhou|Nayang,80000.0,2500.0,53.0,10706432.0,0.3529,0.0,,0
+
+===== p5_sensitivity.csv =====
+fleet_per_warehouse_day,unmet_share,objective,warehouses_open,truck_loads
+4,0.4023,10857140.0,Hengzhou|Luancheng|Nayang|Pingnan,48.0
+6,0.1029,3178537.0,Hengzhou|Luancheng|Nayang|Pingnan,72.0
+9,0.0,163964.0,Hengzhou|Luancheng|Nayang|Pingnan,88.4
+12,0.0,123820.0,Hengzhou|Nayang|Pingnan,88.4
+18,0.0,84074.0,Hengzhou|Nayang,88.4
+24,0.0,84072.0,Hengzhou|Nayang,88.4
+
+===== p5_bridges.csv =====
+metric,value
+road_segments_crossing_waterway,215
+flooded_waterway_crossings,1
+flooded_road_segments_radius150m,4811
+flooded_road_segments_radius25m,588
+
+===== p5_bridges.json =====
+[
+  {
+    "metric": "road_segments_crossing_waterway",
+    "value": 215
+  },
+  {
+    "metric": "flooded_waterway_crossings",
+    "value": 1
+  },
+  {
+    "metric": "flooded_road_segments_radius150m",
+    "value": 4811
+  },
+  {
+    "metric": "flooded_road_segments_radius25m",
+    "value": 588
+  }
+]
+
+===== p5_summary.json =====
+{
+  "days": 3,
+  "trucks_per_warehouse_day": 12,
+  "open_cost": 40000.0,
+  "travel_cost_per_truck_km": 3.2,
+  "penalty": {
+    "water": 40.0,
+    "food": 60.0,
+    "tent": 150.0,
+    "medkit": 500.0
+  },
+  "service_floor": 0.0,
+  "commodities": [
+    {
+      "name": "water",
+      "truck_units": 0.000125,
+      "per_day": 15.0,
+      "once": 0.0,
+      "unit": "L"
+    },
+    {
+      "name": "food",
+      "truck_units": 0.000125,
+      "per_day": 0.5,
+      "once": 0.0,
+      "unit": "kg"
+    },
+    {
+      "name": "tent",
+      "truck_units": 0.0025,
+      "per_day": 0.0,
+      "once": 0.25,
+      "unit": "set"
+    },
+    {
+      "name": "medkit",
+      "truck_units": 0.0005,
+      "per_day": 0.0,
+      "once": 0.02,
+      "unit": "kit"
+    }
+  ],
+  "warehouses": [
+    {
+      "name": "Hengzhou",
+      "lon": 109.2576,
+      "lat": 22.6833
+    },
+    {
+      "name": "Luancheng",
+      "lon": 108.9153,
+      "lat": 22.8004
+    },
+    {
+      "name": "Nayang",
+      "lon": 109.325,
+      "lat": 22.7067
+    },
+    {
+      "name": "Pingnan",
+      "lon": 109.2091,
+      "lat": 22.5146
+    }
+  ],
+  "stock_share": 0.55,
+  "excluded_townships": [
+    "云表",
+    "云表镇",
+    "五里",
+    "五里镇"
+  ],
+  "bridges": [
+    {
+      "metric": "road_segments_crossing_waterway",
+      "value": 215
+    },
+    {
+      "metric": "flooded_waterway_crossings",
+      "value": 1
+    },
+    {
+      "metric": "flooded_road_segments_radius150m",
+      "value": 4811
+    },
+    {
+      "metric": "flooded_road_segments_radius25m",
+      "value": 588
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario": "S1",
+      "extent_km2": 38.881,
+      "demand_multiplier": 1.0,
+      "population_exposed": 13708.3,
+      "total_demand_units": 641137.2,
+      "unmet_units": 0.0,
+      "unmet_share": 0.0,
+      "unmet_by_commodity": "{\"water\": 0.0, \"food\": 0.0, \"tent\": 0.0, \"medkit\": 0.0}",
+      "warehouses_open": "Hengzhou|Nayang|Pingnan",
+      "open_cost": 120000.0,
+      "transport_cost": 3820.0,
+      "truck_loads": 88.4,
+      "objective": 123820.0,
+      "mean_service": 1.0,
+      "min_service": 1.0,
+      "isolated": "",
+      "n_isolated": 0
+    },
+    {
+      "scenario": "S2",
+      "extent_km2": 38.881,
+      "demand_multiplier": 1.0,
+      "population_exposed": 13708.3,
+      "total_demand_units": 641137.2,
+      "unmet_units": 0.0,
+      "unmet_share": 0.0,
+      "unmet_by_commodity": "{\"water\": 0.0, \"food\": 0.0, \"tent\": 0.0, \"medkit\": 0.0}",
+      "warehouses_open": "Hengzhou|Nayang|Pingnan",
+      "open_cost": 120000.0,
+      "transport_cost": 5667.0,
+      "truck_loads": 88.4,
+      "objective": 125667.0,
+      "mean_service": 1.0,
+      "min_service": 1.0,
+      "isolated": "",
+      "n_isolated": 0
+    },
+    {
+      "scenario": "S3",
+      "extent_km2": 38.881,
+      "demand_multiplier": 1.0,
+      "population_exposed": 13708.3,
+      "total_demand_units": 641137.2,
+      "unmet_units": 65959.7,
+      "unmet_share": 0.1029,
+      "unmet_by_commodity": "{\"water\": 62532.6, \"food\": 0.0, \"tent\": 3427.1, \"medkit\": 0.0}",
+      "warehouses_open": "Hengzhou|Nayang",
+      "open_cost": 80000.0,
+      "transport_cost": 4414.0,
+      "truck_loads": 72.0,
+      "objective": 3099779.0,
+      "mean_service": 0.8527,
+      "min_service": 0.0325,
+      "isolated": "",
+      "n_isolated": 0
+    },
+    {
+      "scenario": "S4",
+      "extent_km2": 38.881,
+      "demand_multiplier": 1.0,
+      "population_exposed": 13708.3,
+      "total_demand_units": 641137.2,
+      "unmet_units": 256454.9,
+      "unmet_share": 0.4,
+      "unmet_by_commodity": "{\"water\": 246749.4, \"food\": 8225.0, \"tent\": 1370.8, \"medkit\": 109.7}",
+      "warehouses_open": "Hengzhou|Nayang",
+      "open_cost": 80000.0,
+      "transport_cost": 2500.0,
+      "truck_loads": 53.0,
+      "objective": 10706432.0,
+      "mean_service": 0.3529,
+      "min_service": 0.0,
+      "isolated": "",
+      "n_isolated": 0
+    }
+  ],
+  "fleet_sensitivity": [
+    {
+      "fleet_per_warehouse_day": 4,
+      "unmet_share": 0.4023,
+      "objective": 10857140.0,
+      "warehouses_open": "Hengzhou|Luancheng|Nayang|Pingnan",
+      "truck_loads": 48.0
+    },
+    {
+      "fleet_per_warehouse_day": 6,
+      "unmet_share": 0.1029,
+      "objective": 3178537.0,
+      "warehouses_open": "Hengzhou|Luancheng|Nayang|Pingnan",
+      "truck_loads": 72.0
+    },
+    {
+      "fleet_per_warehouse_day": 9,
+      "unmet_share": 0.0,
+      "objective": 163964.0,
+      "warehouses_open": "Hengzhou|Luancheng|Nayang|Pingnan",
+      "truck_loads": 88.4
+    },
+    {
+      "fleet_per_warehouse_day": 12,
+      "unmet_share": 0.0,
+      "objective": 123820.0,
+      "warehouses_open": "Hengzhou|Nayang|Pingnan",
+      "truck_loads": 88.4
+    },
+    {
+      "fleet_per_warehouse_day": 18,
+      "unmet_share": 0.0,
+      "objective": 84074.0,
+      "warehouses_open": "Hengzhou|Nayang",
+      "truck_loads": 88.4
+    },
+    {
+      "fleet_per_warehouse_day": 24,
+      "unmet_share": 0.0,
+      "objective": 84072.0,
+      "warehouses_open": "Hengzhou|Nayang",
+      "truck_loads": 88.4
+    }
+  ]
+}
+
+===== p5_plan.csv all unique towns / scenarios =====
+columns: scenario,town,lon,lat,pop_exposed,demand_units,unmet_units,service_rate
+n_rows: 92
+scenarios: S1,S2,S3,S4
+towns (23): 丰塘镇 | 乐民镇 | 佛子镇 | 南乡镇 | 大岭乡 | 平南镇 | 平山镇 | 平马镇 | 新福镇 | 校椅镇 | 横州市 | 横州镇 | 沙坪镇 | 灵城街道 | 灵山县 | 烟墩镇 | 百合镇 | 石塘镇 | 莲塘镇 | 那阳镇 | 陶圩镇 | 马山镇 | 马岭镇
+cloud/wuli rows: 0
+
+===== p5_plan.csv S3 rows (town, pop_exposed, service_rate) =====
+S3 n_towns: 23
+service_rate>=0.99: 19
+lowest 5:
+  佛子镇	pop_exposed=100.4	service_rate=0.0325	unmet_units=4543.1
+  大岭乡	pop_exposed=639.3	service_rate=0.0325	unmet_units=28928.3
+  烟墩镇	pop_exposed=315.9	service_rate=0.0325	unmet_units=14294.5
+  平山镇	pop_exposed=845.2	service_rate=0.6144	unmet_units=15241.9
+  丰塘镇	pop_exposed=270.7	service_rate=0.9947	unmet_units=67.7
+ALL S3:
+丰塘镇,270.7,0.9947
+乐民镇,265.3,0.9947
+佛子镇,100.4,0.0325
+南乡镇,245.8,0.9947
+大岭乡,639.3,0.0325
+平南镇,158.1,0.9947
+平山镇,845.2,0.6144
+平马镇,309.8,0.9947
+新福镇,12.3,0.9947
+校椅镇,1316.7,0.9947
+横州市,374.2,0.9947
+横州镇,597.5,0.9947
+沙坪镇,38.3,0.9947
+灵城街道,195.9,0.9947
+灵山县,4.8,0.9947
+烟墩镇,315.9,0.0325
+百合镇,642.9,0.9947
+石塘镇,301.4,0.9947
+莲塘镇,694.3,0.9947
+那阳镇,675.1,0.9947
+陶圩镇,1994.0,0.9947
+马山镇,291.5,0.9947
+马岭镇,3418.9,0.9947
+
+===== osm_exposure.json =====
+{
+  "source": "Geofabrik guangxi-latest-free.shp.zip",
+  "flood_mask": "D:\\Grok_working_space\\apmcm-26\\shared\\p3\\derived\\newflood_final_20260716.tif",
+  "rows": [
+    {
+      "layer": "roads",
+      "n_features": 1783,
+      "total": 2465.26,
+      "unit": "km",
+      "exposed": 22.65,
+      "exposed_pct": 0.919
+    },
+    {
+      "layer": "buildings",
+      "n_features": 290,
+      "total": 75.68,
+      "unit": "ha",
+      "exposed": 0.43,
+      "exposed_pct": 0.568
+    },
+    {
+      "layer": "poi_hospital",
+      "n_features": 0,
+      "total": 0,
+      "unit": "count",
+      "exposed": 0,
+      "exposed_pct": 0.0
+    },
+    {
+      "layer": "poi_clinic",
+      "n_features": 0,
+      "total": 0,
+      "unit": "count",
+      "exposed": 0,
+      "exposed_pct": 0.0
+    },
+    {
+      "layer": "poi_doctors",
+      "n_features": 0,
+      "total": 0,
+      "unit": "count",
+      "exposed": 0,
+      "exposed_pct": 0.0
+    },
+    {
+      "layer": "poi_pharmacy",
+      "n_features": 0,
+      "total": 0,
+      "unit": "count",
+      "exposed": 0,
+      "exposed_pct": 0.0
+    },
+    {
+      "layer": "poi_police",
+      "n_features": 0,
+      "total": 0,
+      "unit": "count",
+      "exposed": 0,
+      "exposed_pct": 0.0
+    },
+    {
+      "layer": "poi_fire_station",
+      "n_features": 0,
+      "total": 0,
+      "unit": "count",
+      "exposed": 0,
+      "exposed_pct": 0.0
+    },
+    {
+      "layer": "poi_shelter",
+      "n_features": 0,
+      "total": 0,
+      "unit": "count",
+      "exposed": 0,
+      "exposed_pct": 0.0
+    },
+    {
+      "layer": "poi_town_hall",
+      "n_features": 0,
+      "total": 0,
+      "unit": "count",
+      "exposed": 0,
+      "exposed_pct": 0.0
+    }
+  ],
+  "road_classes": {
+    "residential": 514,
+    "unclassified": 400,
+    "tertiary": 276,
+    "motorway": 194,
+    "secondary": 143,
+    "motorway_link": 116,
+    "trunk": 44,
+    "primary": 40,
+    "service": 29,
+    "track": 8,
+    "secondary_link": 4,
+    "tertiary_link": 4,
+    "trunk_link": 3,
+    "steps": 3,
+    "primary_link": 2
+  }
+}

@@ -1,0 +1,17 @@
+SMOKE-ONLY SUBSET SPLIT - NOT THE OFFICIAL SPLIT
+================================================
+
+This CSV covers only the 17 locally sampled patches (support/samples/ +
+support/samples-extra/) so the land-cover FP/FN pipeline can be verified
+end-to-end without the full dataset.
+
+It is NOT the official spatial split (684 train / 160 val / 156 test) from
+D:/Grok_working_space/apmcm-26/p1-sar-baseline/outputs/run_20261126_180431/split/spatial_split.csv.
+Any number produced with this CSV is a SMOKE number and must NOT be reported
+as a formal result (every artifact of such a run is marked NOT OFFICIAL).
+
+Assignments: train 9 / val 4 / test 4 - same placement as the p1-unet-fusion
+smoke subset, with the known-anomaly patches mirroring the official split:
+    1001 -> test, 1375 -> val, 1700 -> val.
+Center coordinates are the patch-center lat/lon read from each file's own
+georeferencing. Block ids are arbitrary smoke-block ids.

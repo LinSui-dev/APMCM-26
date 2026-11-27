@@ -1,0 +1,176 @@
+{
+  "version": "0.1.0",
+  "smoke_run": false,
+  "not_official": false,
+  "timestamp": "20261127_002358",
+  "command": "all",
+  "config": {
+    "data": {
+      "optical_source": "D:/Grok_working_space/apmcm-26/Problem A Dataset 2/Problem A Dataset 2/Dataset/pre-disaster optical images.zip",
+      "sar_source": "D:/Grok_working_space/apmcm-26/Problem A Dataset 1/Problem A Dataset 1/Dataset/post-disaster SAR images.zip",
+      "label_source": "D:/Grok_working_space/apmcm-26/Problem A Dataset 1/Problem A Dataset 1/Dataset/label information.zip",
+      "optical_template": "before_s2_{id}",
+      "sar_template": "after_gf3_hh_{id}",
+      "label_template": "label_{id}",
+      "id_min": 1001,
+      "id_max": 2000,
+      "sample_ids": null,
+      "max_samples": null,
+      "cache_dir": "D:/Grok_working_space/apmcm-26/p1-unet-cache",
+      "backend": "auto",
+      "ram_cache": true,
+      "known_anomaly_ids": [
+        1001,
+        1375,
+        1700
+      ],
+      "anomaly_notes": {
+        "1001": "audit: river-channel pre-existing dark water partly labeled 1 (mixed)",
+        "1375": "audit: pre-existing lake almost fully labeled 1 (behaves like all post-flood water)",
+        "1700": "to verify (待核): ~98% of pixels labeled 1, interpretation unclear"
+      },
+      "anomaly_expected_split": {
+        "1001": "test",
+        "1375": "val",
+        "1700": "val"
+      }
+    },
+    "georef": {
+      "fallback_pixel_deg": 8.333e-05,
+      "fallback_lat_deg": 28.8,
+      "label_georef_fallback": "use_sar"
+    },
+    "split": {
+      "split_csv": "D:/Grok_working_space/apmcm-26/p1-sar-baseline/outputs/run_20261126_180431/split/spatial_split.csv",
+      "expected_counts": {
+        "train": 684,
+        "val": 160,
+        "test": 156
+      },
+      "allow_subset": false
+    },
+    "model": {
+      "name": "concat",
+      "base_channels": 16,
+      "levels": 4,
+      "in_optical_channels": 4,
+      "in_sar_channels": 1,
+      "input_norm": 255.0
+    },
+    "train": {
+      "epochs": 2,
+      "batch_size": 8,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "loss": "bce_dice",
+      "dice_eps": 1.0,
+      "augment": true,
+      "seed": 42,
+      "early_stop_patience": 10,
+      "select_on": "iou",
+      "threshold_grid": {
+        "start": 0.05,
+        "end": 0.95,
+        "step": 0.05
+      },
+      "device": "auto",
+      "num_workers": 0
+    },
+    "evaluate": {
+      "splits": [
+        "val",
+        "test"
+      ],
+      "save_pred_masks": false,
+      "boundary_metrics": true,
+      "strata_pct": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          20
+        ],
+        [
+          20,
+          101
+        ]
+      ]
+    },
+    "compare": {
+      "baseline_summary_csv": "D:/Grok_working_space/apmcm-26/p1-sar-baseline/outputs/run_20261126_180431/eval/test/summary_metrics.csv",
+      "baseline_label": "SAR threshold baseline (run_20261126_180431)"
+    },
+    "outputs": {
+      "dir": "D:\\Grok_working_space\\apmcm-26\\p1-unet-ablations\\outputs"
+    },
+    "smoke": false
+  },
+  "ids": {
+    "requested": 1000,
+    "first": [
+      1001,
+      1002,
+      1003,
+      1004,
+      1005
+    ],
+    "last": [
+      1996,
+      1997,
+      1998,
+      1999,
+      2000
+    ]
+  },
+  "split_csv": "D:\\Grok_working_space\\apmcm-26\\p1-sar-baseline\\outputs\\run_20261126_180431\\split\\spatial_split.csv",
+  "split_counts": {
+    "test": 156,
+    "train": 684,
+    "val": 160
+  },
+  "anomaly_placement_from_csv": {
+    "1001": "test",
+    "1375": "val",
+    "1700": "val"
+  },
+  "selected_params": {
+    "model": "concat",
+    "threshold": 0.35,
+    "select_on": "iou",
+    "n_parameters": 488289,
+    "base_channels": 16,
+    "levels": 4,
+    "best_epoch": 1,
+    "best_val_pooled_iou_0.5": 0.6785964737334284,
+    "seed": 42,
+    "val_metrics": {
+      "candidate": "prob_0.35",
+      "threshold": "0.3500",
+      "val_n_patches": 160,
+      "val_pooled_iou": "0.718742",
+      "val_pooled_f1": "0.836358",
+      "val_macro_f1": "0.652950",
+      "val_mean_signed_err_m2": "281255.469",
+      "val_mae_m2": "668882.911",
+      "val_rmse_m2": "1101330.066",
+      "val_mean_rel_err": "2.930783",
+      "val_mean_abs_rel_err": "3.092100"
+    },
+    "note": "weights fitted on TRAIN; threshold selected on VAL by iou; TEST is evaluated exactly once afterwards (evaluate step)"
+  },
+  "timings_sec": {
+    "startup": 0.0,
+    "train": 47.2,
+    "evaluate": 7.6
+  }
+}

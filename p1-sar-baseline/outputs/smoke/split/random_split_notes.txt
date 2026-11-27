@@ -1,0 +1,5 @@
+# Random split notes
+OPTIMISTIC UPPER-BOUND COMPARISON ONLY - spatially adjacent patches
+leak across sets, so metrics on this split overestimate real
+generalization. The main result uses spatial_split.csv.
+seed: 42   ratios: {'train': 0.6, 'val': 0.2, 'test': 0.2}

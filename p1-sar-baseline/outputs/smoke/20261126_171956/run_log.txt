@@ -1,0 +1,32 @@
+2026-11-26 17:19:56,143 WARNING sar_baseline 
+========================================================================
+NOT OFFICIAL RESULTS
+This is a SMOKE run on a small subset of patches. The numbers below are
+for pipeline verification only and must NOT be used as formal results.
+========================================================================
+2026-11-26 17:19:56,143 INFO sar_baseline wrote outputs/smoke/20261126_171956/NOT_OFFICIAL.txt
+2026-11-26 17:19:56,144 INFO sar_baseline wrote outputs/smoke/NOT_OFFICIAL.txt
+2026-11-26 17:19:56,144 INFO sar_baseline run dir: outputs/smoke/20261126_171956
+2026-11-26 17:19:56,144 INFO sar_baseline sar source: CachedSource(DirSource(/tmp/p1-smoke-merged), cache=D:/Grok_working_space/apmcm-26/p1-sar-cache)
+2026-11-26 17:19:56,144 INFO sar_baseline label source: CachedSource(DirSource(/tmp/p1-smoke-merged), cache=D:/Grok_working_space/apmcm-26/p1-sar-cache)
+2026-11-26 17:19:56,144 INFO sar_baseline model: pixel_lr   split: spatial/kmeans   backend: auto
+2026-11-26 17:19:56,145 INFO sar_baseline working with 17 ids: [1001, 1050, 1100, 1125, 1200] ... [1700, 1800, 1875, 1900, 2000]
+2026-11-26 17:19:56,145 WARNING sar_baseline SMOKE RUN: results in outputs/smoke/20261126_171956 are NOT official
+2026-11-26 17:19:56,897 INFO sar_baseline wrote outputs/smoke/20261126_171956/split/spatial_split.csv (17 rows)
+2026-11-26 17:19:56,897 INFO sar_baseline wrote outputs/smoke/20261126_171956/split/patch_meta.csv (17 rows)
+2026-11-26 17:19:56,897 INFO sar_baseline wrote outputs/smoke/20261126_171956/split/split_notes.txt
+2026-11-26 17:19:56,898 INFO sar_baseline wrote outputs/smoke/20261126_171956/split/random_split.csv (17 rows)
+2026-11-26 17:19:56,898 INFO sar_baseline wrote outputs/smoke/20261126_171956/split/random_split_notes.txt
+2026-11-26 17:19:56,898 INFO sar_baseline split written to outputs/smoke/20261126_171956/split
+2026-11-26 17:19:56,898 INFO sar_baseline step 'split' finished (0.8 s total)
+2026-11-26 17:19:56,898 INFO sar_baseline tune: 9 train, 4 val ids
+2026-11-26 17:19:58,207 INFO sar_baseline pixel_lr fitted on 190128 train pixels (61394 positive)
+2026-11-26 17:19:58,208 INFO sar_baseline wrote outputs/smoke/20261126_171956/tuning/selected_model.json
+2026-11-26 17:19:58,208 INFO sar_baseline step 'tune' finished (2.1 s total)
+2026-11-26 17:19:58,208 INFO sar_baseline evaluating TEST once with the selected model (4 patches)
+2026-11-26 17:19:58,326 INFO sar_baseline wrote outputs/smoke/20261126_171956/eval/test/per_patch_metrics.csv (4 rows)
+2026-11-26 17:19:58,326 INFO sar_baseline wrote outputs/smoke/20261126_171956/eval/test/summary_metrics.csv (31 rows)
+2026-11-26 17:19:58,326 INFO sar_baseline wrote outputs/smoke/20261126_171956/eval/test/strata_metrics.csv (2 rows)
+2026-11-26 17:19:58,327 INFO sar_baseline step 'eval' finished (2.2 s total)
+2026-11-26 17:19:58,331 INFO sar_baseline wrote outputs/smoke/20261126_171956/run_info.json
+2026-11-26 17:19:58,335 INFO sar_baseline done. outputs in outputs/smoke/20261126_171956

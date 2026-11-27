@@ -1,0 +1,13 @@
+nohup: ignoring input
+model concat 488289 params on cuda; threshold 0.55
+inference grid 26x30 = 780 tiles
+  240 tiles
+  480 tiles
+  720 tiles
+wrote D:\Grok_working_space\apmcm-26\shared\p3\derived\prob_20260716.tif: prob p50/p90/p99 = [0.002 0.586 0.981], frac>thr = 0.1039
+model concat 488289 params on cuda; threshold 0.55
+inference grid 26x30 = 780 tiles
+  240 tiles
+  480 tiles
+  720 tiles
+wrote D:\Grok_working_space\apmcm-26\shared\p3\derived\prob_20260704.tif: prob p50/p90/p99 = [0.002 0.579 0.982], frac>thr = 0.1031

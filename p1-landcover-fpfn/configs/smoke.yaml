@@ -1,0 +1,47 @@
+# ============================================================
+# SMOKE config for the land-cover FP/FN stratification.
+# Numbers produced with this config are NOT OFFICIAL.
+#
+# - 17 locally sampled patches (support/samples + support/samples-extra)
+# - subset split CSV (NOT the official 684/160/156 spatial split)
+# - NO WorldCover on this machine -> the optical-RGB KMeans fallback proxy is
+#   used (clusters, NOT land-cover classes; explicitly marked NOT OFFICIAL)
+# - NO exported model masks -> synthetic masks (label + fixed-seed flips,
+#   NOT model output)
+#
+# Run from this delivery directory:
+#   python run_landcover.py --config configs/smoke.yaml
+# ============================================================
+
+smoke: true
+
+data:
+  # Two local sample folders joined with ';' (DirSource supports it).
+  optical_source: "../support/samples;../support/samples-extra"
+  sar_source: "../support/samples;../support/samples-extra"
+  label_source: "../support/samples;../support/samples-extra"
+  cache_dir: "outputs/smoke/cache"
+  ram_cache: false
+  backend: auto
+
+split:
+  split_csv: "outputs/smoke/split/smoke_split.csv"
+  allow_subset: true    # smoke-only: counts are logged, not hard-checked
+
+pred_masks:
+  source: synthetic
+  synthetic: {seed: 20261127, flip_p: 0.03}
+
+worldcover:
+  paths: []             # no WorldCover on this machine - fallback proxy is used
+
+proxy:
+  mode: auto            # WorldCover unreadable + smoke -> optical KMeans fallback
+  kmeans: {k: 4, seed: 42, max_iter: 100, n_init: 5}
+
+analysis:
+  splits: [test, val]   # test = official split for this analysis; val = reference only
+  grid: sar
+
+outputs:
+  dir: outputs

@@ -1,0 +1,10 @@
+{
+  "model_a": "concat (20261126_235633)",
+  "dir_a": "outputs\\concat\\20261126_235633",
+  "model_b": "dual (20261126_235942)",
+  "dir_b": "outputs\\dual\\20261126_235942",
+  "baseline": "SAR threshold baseline (run_20261126_180431)",
+  "baseline_csv": "D:\\Grok_working_space\\apmcm-26\\p1-sar-baseline\\outputs\\run_20261126_180431\\eval\\test\\summary_metrics.csv",
+  "baseline_read_ok": true,
+  "note": null
+}

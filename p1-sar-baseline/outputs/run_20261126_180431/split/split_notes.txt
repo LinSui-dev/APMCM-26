@@ -1,0 +1,6 @@
+# Spatial split notes (main result)
+method: kmeans   seed: 42
+ratios: {'train': 0.7, 'val': 0.15, 'test': 0.15}
+counts: {'test': 156, 'train': 684, 'val': 160}
+n_patches: 1000
+Clusters/blocks never span two sets; see 方案.md for the algorithm.

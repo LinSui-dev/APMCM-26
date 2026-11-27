@@ -1,0 +1,14 @@
+2026-11-26 17:20:48,061 WARNING sar_baseline 
+========================================================================
+NOT OFFICIAL RESULTS
+This is a SMOKE run on a small subset of patches. The numbers below are
+for pipeline verification only and must NOT be used as formal results.
+========================================================================
+2026-11-26 17:20:48,061 INFO sar_baseline wrote outputs/smoke/20261126_172048/NOT_OFFICIAL.txt
+2026-11-26 17:20:48,062 INFO sar_baseline wrote outputs/smoke/NOT_OFFICIAL.txt
+2026-11-26 17:20:48,062 INFO sar_baseline run dir: outputs/smoke/20261126_172048
+2026-11-26 17:20:48,062 INFO sar_baseline sar source: CachedSource(ZipSource(/tmp/p1-smoke-zips/post-disaster SAR images.zip), cache=D:/Grok_working_space/apmcm-26/p1-sar-cache)
+2026-11-26 17:20:48,062 INFO sar_baseline label source: CachedSource(ZipSource(/tmp/p1-smoke-zips/label information.zip), cache=D:/Grok_working_space/apmcm-26/p1-sar-cache)
+2026-11-26 17:20:48,062 INFO sar_baseline model: threshold   split: spatial/kmeans   backend: auto
+2026-11-26 17:20:48,063 INFO sar_baseline working with 17 ids: [1001, 1050, 1100, 1125, 1200] ... [1700, 1800, 1875, 1900, 2000]
+2026-11-26 17:20:48,063 WARNING sar_baseline SMOKE RUN: results in outputs/smoke/20261126_172048 are NOT official

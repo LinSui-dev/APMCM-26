@@ -1,0 +1,48 @@
+2026-11-26 17:21:16,826 WARNING sar_baseline 
+========================================================================
+NOT OFFICIAL RESULTS
+This is a SMOKE run on a small subset of patches. The numbers below are
+for pipeline verification only and must NOT be used as formal results.
+========================================================================
+2026-11-26 17:21:16,826 INFO sar_baseline wrote outputs/smoke/20261126_172116/NOT_OFFICIAL.txt
+2026-11-26 17:21:16,827 INFO sar_baseline wrote outputs/smoke/NOT_OFFICIAL.txt
+2026-11-26 17:21:16,827 INFO sar_baseline run dir: outputs/smoke/20261126_172116
+2026-11-26 17:21:16,828 INFO sar_baseline sar source: CachedSource(ZipSource(/tmp/p1-smoke-zips/post-disaster SAR images.zip), cache=D:/Grok_working_space/apmcm-26/p1-sar-cache)
+2026-11-26 17:21:16,828 INFO sar_baseline label source: CachedSource(ZipSource(/tmp/p1-smoke-zips/label information.zip), cache=D:/Grok_working_space/apmcm-26/p1-sar-cache)
+2026-11-26 17:21:16,828 INFO sar_baseline model: threshold   split: spatial/kmeans   backend: auto
+2026-11-26 17:21:16,828 INFO sar_baseline working with 17 ids: [1001, 1050, 1100, 1125, 1200] ... [1700, 1800, 1875, 1900, 2000]
+2026-11-26 17:21:16,828 WARNING sar_baseline SMOKE RUN: results in outputs/smoke/20261126_172116 are NOT official
+2026-11-26 17:21:17,361 INFO sar_baseline wrote outputs/smoke/20261126_172116/split/spatial_split.csv (17 rows)
+2026-11-26 17:21:17,361 INFO sar_baseline wrote outputs/smoke/20261126_172116/split/patch_meta.csv (17 rows)
+2026-11-26 17:21:17,362 INFO sar_baseline wrote outputs/smoke/20261126_172116/split/split_notes.txt
+2026-11-26 17:21:17,362 INFO sar_baseline wrote outputs/smoke/20261126_172116/split/random_split.csv (17 rows)
+2026-11-26 17:21:17,362 INFO sar_baseline wrote outputs/smoke/20261126_172116/split/random_split_notes.txt
+2026-11-26 17:21:17,362 INFO sar_baseline wrote outputs/smoke/split/spatial_split.csv (17 rows)
+2026-11-26 17:21:17,363 INFO sar_baseline wrote outputs/smoke/split/patch_meta.csv (17 rows)
+2026-11-26 17:21:17,363 INFO sar_baseline wrote outputs/smoke/split/split_notes.txt
+2026-11-26 17:21:17,363 INFO sar_baseline wrote outputs/smoke/split/random_split.csv (17 rows)
+2026-11-26 17:21:17,363 INFO sar_baseline wrote outputs/smoke/split/random_split_notes.txt
+2026-11-26 17:21:17,363 INFO sar_baseline split written to outputs/smoke/20261126_172116/split (shared copy: outputs/smoke/split)
+2026-11-26 17:21:17,363 INFO sar_baseline step 'split' finished (0.5 s total)
+2026-11-26 17:21:17,363 INFO sar_baseline tune: 9 train, 4 val ids
+2026-11-26 17:21:17,394 INFO sar_baseline threshold tuning: 32 candidates x 3 morphology options on 4 val patches
+2026-11-26 17:21:18,068 INFO sar_baseline wrote outputs/smoke/20261126_172116/tuning/threshold_tuning_val.csv (96 rows)
+2026-11-26 17:21:18,069 INFO sar_baseline wrote outputs/smoke/20261126_172116/tuning/selected_model.json
+2026-11-26 17:21:18,069 INFO sar_baseline selected global_q0.18 + morph=open_close (val iou = 0.148255)
+2026-11-26 17:21:18,069 INFO sar_baseline step 'tune' finished (1.2 s total)
+2026-11-26 17:21:18,069 WARNING sar_baseline evaluating non-test split 'train' - for debugging only; the paper number is TEST
+2026-11-26 17:21:18,125 INFO sar_baseline wrote outputs/smoke/20261126_172116/eval/train/per_patch_metrics.csv (9 rows)
+2026-11-26 17:21:18,125 INFO sar_baseline wrote outputs/smoke/20261126_172116/eval/train/summary_metrics.csv (31 rows)
+2026-11-26 17:21:18,125 INFO sar_baseline wrote outputs/smoke/20261126_172116/eval/train/strata_metrics.csv (3 rows)
+2026-11-26 17:21:18,125 INFO sar_baseline split train: 1/9 patches are flagged known anomalies ([1375])
+2026-11-26 17:21:18,125 WARNING sar_baseline evaluating non-test split 'val' - for debugging only; the paper number is TEST
+2026-11-26 17:21:18,145 INFO sar_baseline wrote outputs/smoke/20261126_172116/eval/val/per_patch_metrics.csv (4 rows)
+2026-11-26 17:21:18,145 INFO sar_baseline wrote outputs/smoke/20261126_172116/eval/val/summary_metrics.csv (31 rows)
+2026-11-26 17:21:18,145 INFO sar_baseline wrote outputs/smoke/20261126_172116/eval/val/strata_metrics.csv (2 rows)
+2026-11-26 17:21:18,145 INFO sar_baseline evaluating TEST once with the selected model (4 patches)
+2026-11-26 17:21:18,169 INFO sar_baseline wrote outputs/smoke/20261126_172116/eval/test/per_patch_metrics.csv (4 rows)
+2026-11-26 17:21:18,169 INFO sar_baseline wrote outputs/smoke/20261126_172116/eval/test/summary_metrics.csv (31 rows)
+2026-11-26 17:21:18,170 INFO sar_baseline wrote outputs/smoke/20261126_172116/eval/test/strata_metrics.csv (2 rows)
+2026-11-26 17:21:18,170 INFO sar_baseline step 'eval' finished (1.3 s total)
+2026-11-26 17:21:18,170 INFO sar_baseline wrote outputs/smoke/20261126_172116/run_info.json
+2026-11-26 17:21:18,170 INFO sar_baseline done. outputs in outputs/smoke/20261126_172116
