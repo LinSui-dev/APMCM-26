@@ -1,0 +1,51 @@
+{
+  "optical": [
+    {
+      "cutoff": -0.05,
+      "valid_km2": 46.260000000000005,
+      "baseline_water_km2": 0.4476,
+      "classified_water_km2": 1.292,
+      "new_km2": 0.9088,
+      "loss_km2": 0.0644,
+      "net_km2": 0.8444,
+      "new_pct": 1.9645482057933419,
+      "new_inside_july6_km2": 0.42760000000000004,
+      "new_inside_july7_union_km2": 0.27
+    },
+    {
+      "cutoff": 0,
+      "valid_km2": 46.260000000000005,
+      "baseline_water_km2": 0.1976,
+      "classified_water_km2": 0.67,
+      "new_km2": 0.48400000000000004,
+      "loss_km2": 0.011600000000000001,
+      "net_km2": 0.47240000000000004,
+      "new_pct": 1.0462602680501514,
+      "new_inside_july6_km2": 0.22160000000000002,
+      "new_inside_july7_union_km2": 0.1384
+    },
+    {
+      "cutoff": 0.05,
+      "valid_km2": 46.260000000000005,
+      "baseline_water_km2": 0.11800000000000001,
+      "classified_water_km2": 0.42560000000000003,
+      "new_km2": 0.31,
+      "loss_km2": 0.0024000000000000002,
+      "net_km2": 0.3076,
+      "new_pct": 0.6701253782965845,
+      "new_inside_july6_km2": 0.138,
+      "new_inside_july7_union_km2": 0.08560000000000001
+    }
+  ],
+  "positive_blocks": 41,
+  "control_blocks": 104,
+  "pairs": 34,
+  "unique_controls": 22,
+  "median_ndmi_diff": -0.04441674659028649,
+  "p25_p75": [
+    -0.11184665281325579,
+    0.010430767200887203
+  ],
+  "positive_pairs": 10,
+  "alternative_index_positive_km2": 1.0756000000000001
+}

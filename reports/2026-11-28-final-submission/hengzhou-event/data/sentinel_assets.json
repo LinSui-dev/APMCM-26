@@ -1,0 +1,134 @@
+[
+  {
+    "collection": "sentinel-1-rtc",
+    "item": "S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_rtc",
+    "band": "vv",
+    "nonzero": 770000
+  },
+  {
+    "collection": "sentinel-1-rtc",
+    "item": "S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_rtc",
+    "band": "vv",
+    "nonzero": 770000
+  },
+  {
+    "collection": "sentinel-1-rtc",
+    "item": "S1D_IW_GRDH_1SDV_20260716T104923_20260716T104948_003698_0069DD_rtc",
+    "band": "vv",
+    "nonzero": 770000
+  },
+  {
+    "collection": "sentinel-2-l2a",
+    "item": "S2C_MSIL2A_20260531T030521_R075_T49QCF_20260531T082316",
+    "band": "SCL",
+    "nonzero": 450129
+  },
+  {
+    "collection": "sentinel-2-l2a",
+    "item": "S2C_MSIL2A_20260531T030521_R075_T49QCF_20260531T082316",
+    "band": "B02",
+    "nonzero": 450129
+  },
+  {
+    "collection": "sentinel-2-l2a",
+    "item": "S2C_MSIL2A_20260531T030521_R075_T49QCF_20260531T082316",
+    "band": "B03",
+    "nonzero": 450129
+  },
+  {
+    "collection": "sentinel-2-l2a",
+    "item": "S2C_MSIL2A_20260531T030521_R075_T49QCF_20260531T082316",
+    "band": "B04",
+    "nonzero": 450129
+  },
+  {
+    "collection": "sentinel-2-l2a",
+    "item": "S2C_MSIL2A_20260531T030521_R075_T49QCF_20260531T082316",
+    "band": "B08",
+    "nonzero": 450129
+  },
+  {
+    "collection": "sentinel-2-l2a",
+    "item": "S2C_MSIL2A_20260531T030521_R075_T49QCE_20260531T082316",
+    "band": "SCL",
+    "nonzero": 0
+  },
+  {
+    "collection": "sentinel-2-l2a",
+    "item": "S2B_MSIL2A_20260409T031539_R118_T49QCF_20260409T071452",
+    "band": "SCL",
+    "nonzero": 770000
+  },
+  {
+    "collection": "sentinel-2-l2a",
+    "item": "S2B_MSIL2A_20260409T031539_R118_T49QCF_20260409T071452",
+    "band": "B02",
+    "nonzero": 770000
+  },
+  {
+    "collection": "sentinel-2-l2a",
+    "item": "S2B_MSIL2A_20260409T031539_R118_T49QCF_20260409T071452",
+    "band": "B03",
+    "nonzero": 770000
+  },
+  {
+    "collection": "sentinel-2-l2a",
+    "item": "S2B_MSIL2A_20260409T031539_R118_T49QCF_20260409T071452",
+    "band": "B04",
+    "nonzero": 770000
+  },
+  {
+    "collection": "sentinel-2-l2a",
+    "item": "S2B_MSIL2A_20260409T031539_R118_T49QCF_20260409T071452",
+    "band": "B08",
+    "nonzero": 770000
+  },
+  {
+    "collection": "sentinel-2-l2a",
+    "item": "S2B_MSIL2A_20260409T031539_R118_T49QCE_20260409T071452",
+    "band": "SCL",
+    "nonzero": 0
+  },
+  {
+    "collection": "sentinel-2-l2a",
+    "item": "S2A_MSIL2A_20260712T031151_R075_T49QCE_20260712T063916",
+    "band": "SCL",
+    "nonzero": 0
+  },
+  {
+    "collection": "sentinel-2-l2a",
+    "item": "S2A_MSIL2A_20260712T031151_R075_T49QCF_20260712T063916",
+    "band": "SCL",
+    "nonzero": 439201
+  },
+  {
+    "collection": "sentinel-2-l2a",
+    "item": "S2A_MSIL2A_20260712T031151_R075_T49QCF_20260712T063916",
+    "band": "B02",
+    "nonzero": 439201
+  },
+  {
+    "collection": "sentinel-2-l2a",
+    "item": "S2A_MSIL2A_20260712T031151_R075_T49QCF_20260712T063916",
+    "band": "B03",
+    "nonzero": 439201
+  },
+  {
+    "collection": "sentinel-2-l2a",
+    "item": "S2A_MSIL2A_20260712T031151_R075_T49QCF_20260712T063916",
+    "band": "B04",
+    "nonzero": 439201
+  },
+  {
+    "collection": "sentinel-2-l2a",
+    "item": "S2A_MSIL2A_20260712T031151_R075_T49QCF_20260712T063916",
+    "band": "B08",
+    "nonzero": 439201
+  },
+  {
+    "collection": "sentinel-2-l2a",
+    "item": "S2A_MSIL2A_20260712T031151_R075_T49QCF_20260712T063916",
+    "band": "B11",
+    "nonzero": 439201
+  }
+]
