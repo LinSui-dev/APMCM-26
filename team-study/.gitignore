@@ -1,0 +1,8 @@
+__pycache__/
+_build/
+.scratch*/
+results/q3_cache/
+*.aux
+*.log
+*.out
+*.toc

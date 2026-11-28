@@ -1,0 +1,29 @@
+[
+  {
+    "file": "Problem A Dataset 1/Dataset/label information.zip",
+    "bytes": 1676105,
+    "sha256": "74e3b4435d70e3824d6b3610e49000ae3a49ac395669eb7f362e1b66e36783f4",
+    "count": 1000,
+    "first_id": 1001,
+    "last_id": 2000,
+    "zip_crc_verified": true
+  },
+  {
+    "file": "Problem A Dataset 1/Dataset/post-disaster SAR images.zip",
+    "bytes": 51947800,
+    "sha256": "2014210fd14d58a6df224a63adf4ad228ae77231be52f059fe7ee5fb164f9e96",
+    "count": 1000,
+    "first_id": 1001,
+    "last_id": 2000,
+    "zip_crc_verified": true
+  },
+  {
+    "file": "Problem A Dataset 2/Dataset/pre-disaster optical images.zip",
+    "bytes": 179125150,
+    "sha256": "366d3c4d4c1719fc4664afcca76735ad97b32a0638d3c34e64db8a5f31dfac27",
+    "count": 1000,
+    "first_id": 1001,
+    "last_id": 2000,
+    "zip_crc_verified": true
+  }
+]
