@@ -1,0 +1,106 @@
+\section{Problem 3. Flood mapping in Hengzhou}
+\label{sec:hengzhou}
+\label{sec:q3}
+
+\subsection{Study area and observation dates}
+
+The archived study window covers the Yujiang River and tributaries around Hengzhou. Its UTM 49N raster has \(5710\times5049\) cells at 10 m spacing. The pre-event valid domain \(\Omega\) covers \(2882.961\,\mathrm{km}^2\). Bounds in longitude and latitude are approximately \(108.9934^\circ\)--\(109.5547^\circ\)~E and \(22.4441^\circ\)--\(22.9060^\circ\)~N. The gazetteer reference points of Liulan and Yunbiao reservoirs lie north of this window. Both fall within the source catalogue footprints~\cite{mca-gazetteer,sentinel1}.
+
+Sentinel-2 Level-2A imagery from 31 May 2026 with 9 April gap fill provides the pre-event optical baseline~\cite{sentinel2}. The radar time series uses terrain-corrected Sentinel-1 IW GRD observations from 27 June, 4 July and 16 July~\cite{sentinel1}. The latter dates bracket the 6--7 July emergency response reported by the Ministry of Emergency Management~\cite{mem-hengzhou}. The Sentinel-1 GRD and RTC catalogue searches over the archived window found no intersection from 5 to 10 July. A separate Sentinel-2 scene-class assessment identifies vegetation, unvegetated surface or water in 19.8\% of the tested 20 m grid on 10 July. POWERCHINA reports SAR acquisition across 11 townships at 22:38 on 6 July and 12:00 on 7 July Beijing time~\cite{powerchina-hengzhou}. The national cryosphere data service lists related GF-3B and LT-1B archives~\cite{ncdc-hengzhou}. The exact product timestamps, scene boundaries and raster reference data from those response archives are still needed for peak-period quantitative validation.
+
+\subsection{Sensor transfer and area identities}
+
+The archived fusion model direct-transfer diagnostic gives \(256.501\,\mathrm{km}^2\) of candidates after cleaning, or \(8.915\%\) of its \(2877.132\,\mathrm{km}^2\) valid subset. Attachment training uses GF-3 HH digital numbers while the case-study radar measures Sentinel-1 VV backscatter; absolute values and polarization-dependent feature distributions differ. To apply the area and spatial-coherence principles of Problem~2, we compare the radar scene to its local pre-event reference and combine the change signal with an optical water mask. The direct-transfer experiment evaluates the archived classifier. The newer Problem~2 fit still requires sensor adaptation and independent Hengzhou labels to establish target-scene performance.
+
+Let \(G_i\) and \(N_i\) be the green and near-infrared reflectances. The pre-event water mask \(W_0\) uses optical water class 6 or positive \(\mathrm{NDWI}_i=(G_i-N_i)/(G_i+N_i)\) on usable pixels, followed by binary closing and deletion of components below 20 pixels. If \(V_{it}\) is VV intensity in dB and \(B_3\) averages the corresponding linear powers across a \(3\times3\) window, the log-power ratio is
+\begin{equation}
+\Delta_{it}=10\log_{10}\!\left(
+\frac{\max\{B_3(10^{V_{it}/10})_i,10^{-10}\}}
+     {\max\{B_3(10^{V_{i0}/10})_i,10^{-10}\}}\right).
+\label{eq:hengzhou-delta}
+\end{equation}
+Here \(t=0\) is 27 June, and a cutoff of \(-3\,\mathrm{dB}\) corresponds to a ratio of \(10^{-0.3}\simeq0.50\). Let \(H\) close and open a binary mask with a radius-two disk and remove four-connected components smaller than 25 pixels, equivalent to \(0.25\,\mathrm{ha}\). Let \(K_{25}\) repeat the component filter. With \(d=3\,\mathrm{dB}\), the intended support of the candidate newly inundated and receded masks is
+\begin{align}
+F_t &= K_{25}\!\left[H\{i\in\Omega\setminus W_0\colon\Delta_{it}\le-d\}
+          \cap(\Omega\setminus W_0)\right],\\
+R_t &= H\{i\in W_0\colon\Delta_{it}\ge d\}\cap W_0 .
+\end{align}
+The archived implementation reapplies the optical water exclusion for \(F_t\) immediately after morphology and applies the full valid-domain mask at export. The archived grid counts were computed before that export. The exported 10 m mask is absent from the shared archive.
+
+By construction \(F_t\cap W_0=\varnothing\) and \(R_t\subset W_0\). The estimated water set is \(W_t=(W_0\setminus R_t)\cup F_t\), so writing \(a=10^{-4}\,\mathrm{km}^2\) for the pixel area gives
+\begin{align}
+A_0 &= a|W_0|,& A_{\rm new}(t)&=a|F_t|,& A_{\rm rec}(t)&=a|R_t|,\\
+A_t &= A_0+A_{\rm new}(t)-A_{\rm rec}(t),&
+A_{\rm net}(t)&=A_{\rm new}(t)-A_{\rm rec}(t),&
+p_t&=\frac{A_{\rm new}(t)}{a|\Omega|}.
+\end{align}
+Thus the stock of water can shrink while new wet areas appear elsewhere. The symmetric brightening rule for \(R_t\) is a proxy for retreat. Vegetation, roughness, radar geometry and irrigation can also change backscatter.
+
+\subsection{Area, spatial structure and threshold sensitivity}
+
+\begin{table}[htbp]
+\centering
+\caption{Archived candidate changes relative to 27 June on a \(2882.961\,\mathrm{km}^2\) analysis footprint. Independent rounding can affect the last reported digit.}
+\label{tab:q3-area}
+\begin{tabular}{lrr}
+\toprule
+Quantity & 4 July & 16 July \\
+\midrule
+Pre-existing water (\(\mathrm{km}^2\)) & 131.019 & 131.019 \\
+New inundation (\(\mathrm{km}^2\)) & 8.550 & 38.881 \\
+New share (\%) & 0.297 & 1.349 \\
+Receded water (\(\mathrm{km}^2\)) & 9.607 & 1.691 \\
+Net increase (\(\mathrm{km}^2\)) & \(-1.058\) & \(+37.189\) \\
+Total inferred water (\(\mathrm{km}^2\)) & 129.961 & 168.208 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The area in Table~\ref{tab:q3-area} reconciles with \(8.5496\) and \(38.8808\,\mathrm{km}^2\) recomputed from the archived 500 m sums. The nominal 500 m maps include partial cells at the study-window edges. Among the 5,611 cells with candidates on either date, 1,213 are positive twice, giving a support Jaccard index of \(0.216\). These cells contain \(13.074\,\mathrm{km}^2\) of the 16 July estimate. This overlap is at the cell level, since the table contains areas rather than within-cell locations. The largest 16 July component covers \(72.3\,\mathrm{ha}\) around \(109.161^\circ\)~E, \(22.694^\circ\)~N.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{../figures/q3_archived_maps.pdf}
+\caption{Archived 500 m candidate areas and their change between observations. Each date uses the same area scale. Pale cells carry zero sums in the archived table.}
+\label{fig:q3-archive-maps}
+\end{figure}
+
+For a land-distance band \(B\), define enrichment as \((|F_t\cap B|/|B|)/(|F_t\cap L|/|L|)\), where \(L=\Omega\setminus W_0\). On 16 July this ratio drops from \(2.24\) within 100 m of baseline water to \(0.85\) at 1--2 km. About \(36.4\%\) of the candidate area lies within 500 m of baseline water, compared with \(26.9\%\) on 4 July. This spatial concentration supports hydrological plausibility. Its dependence on the same baseline water mask prevents it from serving as an independent accuracy estimate.
+
+Moving the 16 July cutoff from \(-3.5\) through \(-3.0\) to \(-2.5\,\mathrm{dB}\) increases the candidate estimates from \(21.522\) through \(38.881\) to \(87.825\,\mathrm{km}^2\), or \(0.747\%\), \(1.349\%\) and \(3.046\%\) of the footprint. All three shares are below the first Problem~2 patch cutpoint of \(3.215\%\). The result under this arithmetic check is general at every tested cutoff. A validated regional class requires cutpoints calibrated on equivalent regional units. A cutoff sweep diagnoses model sensitivity and offers no statistical coverage guarantee for the true area. The 16 July archived candidate supports the downstream exposure and allocation exercises on the same extent.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.93\linewidth]{../figures/q3_archived_diagnostics.pdf}
+\caption{Distance enrichment and response of the archived candidate area to the VV cutoff. The cutpoint line on the right converts the first patch threshold to equivalent area on the full analysis footprint.}
+\label{fig:q3-diagnostics}
+\end{figure}
+
+\subsection{Reservoir coverage and near-event optical comparison}
+
+We processed an independent \(80\,\mathrm{m}\) screening grid from public cloud-optimised raster overviews. It extends approximately 12 km north of the archived window to include both reservoir reference points and covers \(3573.427\,\mathrm{km}^2\). We use same-relative-orbit VV, require a valid \(3\times3\) mean-power window on all three radar dates, and use the most recent pre-event optical cell with SCL 4, 5 or 6. For positive reflectance sum, a positive optical index is equivalent to greater green than near-infrared reflectance. For radar masks we use a one-cell cross for closing and opening, and restrict to the valid land or water support before counting. This coarser geometry and cleaning change the sensitivity to narrow or fragmented flooding.
+
+\begin{table}[htbp]
+\centering
+\caption{New screening computations from Sentinel overviews on the extended grid. Areas use each row's explicitly shared valid footprint. The optical row uses the same-date water indicator from clear pixels.}
+\label{tab:q3-extended}
+\begin{tabular}{lrrrr}
+\toprule
+Observation & Valid area & Pre-existing water & New area & Net change \\
+ & \multicolumn{4}{c}{(\(\mathrm{km}^2\))} \\
+\midrule
+4 July SAR & 2728.979 & 266.842 & 0.742 & \(-1.370\) \\
+10 July optical & 562.266 & 32.755 & 50.246 & \(+27.936\) \\
+16 July SAR & 2728.979 & 266.842 & 3.750 & \(+2.291\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At the \(-3\,\mathrm{dB}\) cutoff, the 16 July SAR map places \(2.502\,\mathrm{km}^2\) of candidates north of the archived boundary, and \(1.248\,\mathrm{km}^2\) inside the archived window. Its whole-window estimate ranges from \(2.310\) to \(6.227\,\mathrm{km}^2\) over the three cutoffs. The 10 July optical comparison covers \(15.73\%\) of the complete extended grid. It gives an \(8.94\%\) candidate expansion share where both baseline and follow-up are clear. This estimate describes the clear subset, which has uneven spatial coverage. On \(559.859\,\mathrm{km}^2\) valid in both the optical comparison and the SAR series, the 10 July optical and 16 July radar candidates overlap by \(0.032\,\mathrm{km}^2\). The date gap, spectral and radar responses, and large processing-scale differences limit agreement. These results flag where new comparisons are needed. A contemporaneous independent reference would be required to estimate errors or reconcile the estimates.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.97\linewidth]{../figures/q3_reservoir_case.pdf}
+\caption{Reservoir-inclusive 80 m screening maps. Triangles mark the gazetteer reservoir reference points and the dashed line indicates the old northern boundary. Gray denotes unavailable comparison support.}
+\label{fig:q3-extended}
+\end{figure}

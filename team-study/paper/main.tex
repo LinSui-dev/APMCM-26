@@ -1,0 +1,75 @@
+\documentclass[withoutpreface]{apmcmthesis}
+\usepackage{microtype}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{siunitx}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+
+\hypersetup{
+  pdftitle={Flood Inundation, Exposure, and Relief Allocation in Hengzhou},
+  pdfauthor={APMCM Problem A Study Project},
+  pdfsubject={AI-assisted mathematical modeling study reference}
+}
+\graphicspath{{../figures/}}
+\colorlet{StudyBlue}{MidnightBlue}
+\fancypagestyle{study}{%
+  \fancyhf{}%
+  \fancyhead[L]{\small APMCM 2026 Problem A \textbar{} Study reference}%
+  \fancyhead[R]{\small Page \thepage\ of \pageref{LastPage}}%
+  \renewcommand{\headrulewidth}{0.4pt}%
+}
+\pagestyle{study}
+\setlength{\headheight}{16pt}
+\renewcommand{\baselinestretch}{1.20}
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{1.75em}
+\widowpenalty=10000
+\clubpenalty=10000
+\brokenpenalty=10000
+\raggedbottom
+\titleformat{\section}{\large\bfseries\color{StudyBlue}}{\thesection.}{0.55em}{}
+\titlespacing*{\section}{0pt}{2.4ex plus 0.6ex minus 0.2ex}{1.2ex}
+\titlespacing*{\subsection}{0pt}{2.0ex plus 0.6ex minus 0.2ex}{0.8ex}
+\captionsetup{font=small,labelfont=bf}
+
+\begin{document}
+\begin{center}
+  {\color{StudyBlue}\bfseries 2026 APMCM \quad Problem A}\par
+  \vspace{1.3em}
+  {\LARGE\bfseries Flood Inundation, Exposure, and\\[0.4em]
+  Relief Allocation in Hengzhou}\par
+  \vspace{0.9em}
+  {\large Summary}\par
+  \textit{AI-assisted study reference for team learning}\par
+\end{center}
+\vspace{0.6em}
+\input{sections/summary}
+
+\clearpage
+\tableofcontents
+\clearpage
+
+\input{sections/study-design}
+\FloatBarrier
+\input{sections/q1}
+\FloatBarrier
+\input{sections/q2}
+\FloatBarrier
+\input{sections/q3}
+\FloatBarrier
+\input{sections/q4}
+\FloatBarrier
+\input{sections/q5}
+\FloatBarrier
+\input{sections/letter}
+\input{sections/conclusion}
+\clearpage
+\input{sections/references}
+
+\clearpage
+\appendix
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\input{sections/derivations}
+
+\end{document}

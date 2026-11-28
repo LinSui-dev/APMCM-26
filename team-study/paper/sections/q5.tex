@@ -1,0 +1,100 @@
+\section{Problem 5. Emergency supply allocation}
+\label{sec:study-q5}
+
+\subsection{Decision time, demand and resources}
+
+We consider opening distribution depots for a three-day replenishment cycle. The exercise assumes a decision at 22:00 China Standard Time on 16 July 2026. The Sentinel-1 follow-up was collected at 18:49 and its product metadata reports processing at 19:53 that day~\cite{sentinel1}. The assumed decision time leaves processing time for an analyst. The settlement, depot and resource data support a retrospective planning exercise. For a historical dispatch reconstruction, an evidence ledger would also need to show which road and depot reports were available at each decision time. The July 6--7 emergency response preceded the follow-up observation~\cite{mem-hengzhou}.
+
+We assign each Q4 grid block to the nearest of the 23 archived settlement reference nodes by great-circle distance. The nodes represent service catchments, with \(I_j\) the blocks assigned to node \(j\). Block population and screening score give the node population and priority
+\begin{equation}
+  E_j=\sum_{i\in I_j}P_i,\qquad v_j=\frac{\sum_{i\in I_j}P_i V_i}{E_j},
+  \qquad w_j=1+0.5v_j .
+  \label{eq:study-q5-weights}
+\end{equation}
+The sum of \(E_j\) is 13,708.3. For commodity \(k\), daily allowance \(a_k\), one-time allowance \(b_k\) and load-equivalent factor \(\gamma_k\), nominal demand in load equivalents is
+\begin{equation}
+  \bar d_{jkt}=\gamma_k E_j\bigl(a_k+\mathbf{1}_{\{t=1\}}b_k\bigr),
+  \qquad d_{jkt}^{s}=m_s\bar d_{jkt},
+  \label{eq:study-q5-demand}
+\end{equation}
+where \(m_s\) is the scenario demand multiplier. Water uses 15 L per person per day as a planning allowance drawn from Sphere~\cite{sphere}. Food, tents, medical kits and vehicle payloads use the illustrative planning assumptions in Table~\ref{tab:study-q5-parameters}. In particular, a medical kit is a generic inventory item, with quantities unrelated to clinical need. Fractions describe load equivalents and expected demands. Physical shipments would require package rounding, verified stocks and dispatcher-approved vehicle routes.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Supply parameters used for the replenishment exercise.}
+  \label{tab:study-q5-parameters}
+  \begin{tabular}{lcrrr}
+    \toprule
+    Commodity & Unit & Daily rate \(a_k\) & First-day rate \(b_k\) & Units per load\\
+    \midrule
+    Water & L & 15.00 & 0 & 8,000\\
+    Food & kg & 0.50 & 0 & 8,000\\
+    Tent & set & 0 & 0.25 & 400\\
+    Medical kit & kit & 0 & 0.02 & 2,000\\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Candidate depots are Hengzhou, Luancheng, Nayang and Pingnan. We allow up to three to open at a fixed \(40{,}000\) CNY per site. Each usable depot has \(F_s\) loads per day and commodity \(k\) stock \(b_s\sum_{jt}\bar d_{jkt}\). The stock level \(b_s\) applies to nominal demand, so higher demand does not enlarge available inventory. Road access contributes to a transport cost proxy. For warehouse \(a\) and node \(j\), let \(h_{aj}\) be great-circle distance and \(\bar r_j\) the ratio of candidate-road overlap to all mapped road length in \(I_j\). We approximate the lane cost per load by \(3.2\cdot 1.25 h_{aj}(1+2\bar r_j)\) CNY in the delay cases and omit the last factor in the baseline. The 1.25 detour factor, road adjustment and tariff are assumptions. The archive lacks event-time lane conditions for this rebuild, so the program permits all planning lanes from usable depots. Actual travel times and physical road accessibility require route verification.
+
+\subsection{Scenario-adaptive optimization and capacity bound}
+
+Let \(Y\) denote the depots opened before conditions are known, and let \(Y_s\subseteq Y\) be the opened depots usable in scenario \(s\). The allocation \(x_{ajkt}^s\ge0\) assumes the entire three-day scenario is revealed immediately after opening. If new information arrives during the exercise, the dispatcher can rerun the model with the residual stocks, fleet and demand. For every positive demand row \(jkt\), its fill fraction is \(f_{jkt}^s=\sum_{a\in Y_s}x_{ajkt}^s/d_{jkt}^s\). Let \(g_s\) be its minimum over such rows. In load equivalents the constraints are
+\begin{align}
+    g_s d_{jkt}^{s} \le \sum_{a\in Y_s}x_{ajkt}^s &\le d_{jkt}^{s} & &\text{for each positive demand},\\
+    \sum_{j,k}x_{ajkt}^s &\le F_s & &a\in Y_s,\ \text{each }t,\\
+    \sum_{j,t}x_{ajkt}^s &\le b_s\sum_{j,t}\bar d_{jkt} & &a\in Y_s,\ \text{each }k .
+\end{align}
+The first inequality bounds fractional service and prevents overdelivery. The other two enforce total daily loading capacity and three-day stocks independently for every depot.
+
+Summing the lower bound over a day against available fleet and over a commodity against available stock bounds \(g_s\). Let \(B=\max_t\sum_{j,k}\bar d_{jkt}\) be the largest nominal daily load. Then for \(n_s=|Y_s|\),
+\begin{equation}
+  g_s \le g_s^\star=\min\left\{1,\frac{n_s F_s}{m_s B},\frac{n_s b_s}{m_s}\right\}.
+  \label{eq:study-q5-bound}
+\end{equation}
+When \(n_s>0\), the allocation \(x_{ajkt}^s=g_s^\star d_{jkt}^s/n_s\) for each usable depot attains the bound. Its day and commodity sums equal the corresponding aggregate requirement multiplied by \(g_s^\star/n_s\). Thus Equation~\eqref{eq:study-q5-bound} is exact for homogeneous resources and complete planning lanes. If \(Y_s\) is empty, \(g_s^\star=0\).
+
+For each scenario and portfolio we fix this minimum service, minimize the weighted shortage
+\begin{equation}
+   U_s=\frac{\sum_{jkt} w_j\bigl(d_{jkt}^s-\sum_a x_{ajkt}^s\bigr)}
+                 {\sum_{jkt}w_j d_{jkt}^s},
+\end{equation}
+then minimize transport proxy cost among the allocations with the same optimum \(U_s\). Load equivalents keep the objective dimensionless and prevent litres, kilograms and counts from being added directly. We enumerate the 14 portfolios of one to three depots. The portfolio ordering first maximizes \(\min_s g_s^\star\), then minimizes unweighted scenario-average \(U_s\), and finally minimizes the opening cost plus the unweighted scenario-average transport proxy. Equal scenario weights express the comparison rule. Scenario probabilities are unavailable.
+
+\subsection{Results and resource sensitivity}
+
+The baseline starts with all candidate depots eligible and sets \(m_s=1\), \(F_s=12\), and \(b_s=0.55\). The second scenario adds a 15\% demand increase and the road cost adjustment. The third makes only Hengzhou and Nayang eligible while retaining the road adjustment at nominal demand. The fourth additionally cuts the per-depot inventory share to \(0.30\). The service-first solution opens Hengzhou, Nayang and Pingnan. The largest daily requirement is 35.265 load equivalents on day 1. Days 2 and 3 each require 26.560. In the two-depot case, \(24/35.265=68.06\%\) sets the minimum fill. With the lower per-depot inventory share, the binding limit is \(2(0.30)=60.00\%\).
+
+\begin{table}[htbp]
+  \centering
+  \caption{Three-day service and shortages for the service-first policy. Minimum fill is over positive settlement--commodity--day rows. The three stress cases use the road cost adjustment.}
+  \label{tab:study-q5-results}
+  \begin{tabular}{lrrrrr}
+    \toprule
+    Scenario & Min. fill & Water (L) & Food (kg) & Tents & Kits\\
+    \midrule
+    Baseline        & 100.00\% & 0 & 0 & 0 & 0\\
+    Higher demand   & 88.77\%  & 26,556 & 885 & 443 & 35.4\\
+    Two depots      & 68.06\%  & 105,156 & 3,673 & 1,095 & 87.6\\
+    Low stock       & 60.00\%  & 246,749 & 8,225 & 1,371 & 109.7\\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Optimizing weighted coverage without the fill floor leaves at least one settlement--commodity--day requirement entirely unserved in each stress case. In the low-stock scenario it cuts weighted shortage from 40.00\% to 37.52\% by directing inventory toward higher-priority rows. Replacing Hengzhou with Luancheng halves the worst-case floor from 60.00\% to 30.00\% because Nayang is then the only usable depot in the last two scenarios. The choice of three depots coincides with the baseline optimum under these parameters. Reaggregating the exported shipment table verified all demand balances, depot-day limits and depot-commodity stocks within \(10^{-6}\) load equivalents.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{../figures/q5_service_comparison.pdf}
+  \caption{Minimum fill and weighted shortage over four scenarios. The first two policies use the same opened depots and differ in the required service floor. The replacement portfolio uses the service-first rule.}
+  \label{fig:study-q5-comparison}
+\end{figure}
+
+For an additional extent sensitivity, we scale demand by \(A/38.881\) for \(A=21.522\), \(38.881\), and \(87.825\,\mathrm{km}^2\) from the Q3 threshold sweep. This stress test holds the demand geography fixed and assumes a constant exposed-population density. At 12 daily loads per depot, the minimum fills are 100.00\%, 100.00\%, and 45.19\%, respectively. With the broad extent, raising fleet capacity to 24 loads increases minimum fill to 73.05\%, where inventory binds. Acquiring more trucks alone beyond that point leaves the minimum fill unchanged under Equation~\eqref{eq:study-q5-bound}.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{../figures/q5_fleet_and_nodes.pdf}
+  \caption{Fleet and candidate-extent sensitivities for the selected portfolio, and its reference demand nodes and candidate depots. Filled triangles indicate opened depots. Circle area increases with exposed-population equivalents and shading indicates node priority.}
+  \label{fig:study-q5-fleet}
+\end{figure}

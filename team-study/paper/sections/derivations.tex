@@ -1,0 +1,48 @@
+\section{Supplementary derivations}\label{app:derivations}
+
+\subsection{From pixel errors to area errors}
+
+On a common valid domain, let \(y_i,\widehat y_i\in\{0,1\}\) be the reference and predicted labels and let \(a_i\) be ground area. The binary differences obey
+\begin{align}
+\widehat y_i-y_i
+  &= \widehat y_i(1-y_i) - (1-\widehat y_i)y_i,\\
+\widehat A-A
+  &= \sum_i a_i\widehat y_i(1-y_i) - \sum_i a_i(1-\widehat y_i)y_i.
+\end{align}
+The two terms are the ground areas of false positives and false negatives. The symmetric difference area is their sum, so \(|\widehat A-A|\le A_{\mathrm{FP}}+A_{\mathrm{FN}}\). Equal-area false positives and false negatives can leave the total area unbiased even when overlap is poor. If the land-cover groups partition the same domain, each term can be split over groups and the group contributions add exactly. If the reference area vanishes, division by it is undefined. Absolute error still counts the full predicted area.
+
+\subsection{Why a tile-area penalty changes fusion training}
+
+Let \(A_V=\sum_i a_i>0\), \(r=\sum_i a_i y_i/A_V\), and \(\widetilde r=\sum_i a_i p_i/A_V\). The soft area share is the expected labelled fraction when the pixel marginals are calibrated. This expectation follows from linearity without assuming pixel independence. With \(e=\widetilde r-r\) and a differentiable area penalty \(\phi(e)\), one term in the derivative with respect to a pixel logit \(z_i\), where \(p_i=\operatorname{logit}^{-1}(z_i)\), is
+\[
+\frac{\partial\phi(e)}{\partial z_i}
+=\phi'(e)\,\frac{a_i}{A_V}\,p_i(1-p_i).
+\]
+An excessive tile area therefore increases the penalty gradient for every uncertain positive pixel, while a deficient tile area reverses its sign. The pixel loss and the Dice term still distinguish where the positives should be. The result can trade aggregate bias for the lower typical per-tile error used for selection.
+
+A four-level grading function changes only at its three ordered thresholds. For a valid share interval \([L,U]\), monotonicity gives the extreme admissible grades \(g(L)\) and \(g(U)\). They agree exactly when no threshold changes the classification inside the interval. At a fixed support area \(S\), the corresponding admissible area interval is \([SL,SU]\). This conversion ties the grade to a specified support even when comparisons use different pixel counts.
+
+\subsection{Water accounting on a common support}
+
+Write \(W_0\) and \(W_t\) for the baseline and later water sets, both clipped to the same valid support. Separate persistent water \(P=W_0\cap W_t\), gains \(N=W_t\setminus W_0\) and losses \(R=W_0\setminus W_t\). The unions \(W_t=P\cup N\) and \(W_0=P\cup R\) are disjoint within each date. Subtracting their areas removes \(A(P)\) and leaves \(\Delta A=A(N)-A(R)\). If a larger target domain contains an unobserved region of area \(M\), classifying its unknown pixels can add between zero and \(M\) to the candidate new area. This geometric bound is conditional on the observed mask and does not account for classification errors there.
+
+\subsection{Exposed population and rank sensitivity}
+
+Suppose population is locally uniform within a source cell of area \(B_j\) containing \(P_j\) estimated people. Its density is \(P_j/B_j\). Integrating that density over the intersection of the new-water set \(N\), source cell \(j\) and reporting cell \(k\) yields the contribution \(P_j A(N\cap j\cap k)/B_j\). Summation over all intersecting source cells gives cell exposure. With disjoint reporting cells, summation also recovers the regional total over the covered footprint.
+
+For a weighted additive score, let \(z_i,z_j\in[0,1]^m\) be two normalized indicator vectors and let \(w\) be the weights. Perturbing the weights to \(w+\delta\) changes their score gap by \(\delta^\top(z_i-z_j)\). The magnitude is bounded by \(\|\delta\|_1\|z_i-z_j\|_\infty\). A priority gap above this bound preserves the ordering for that perturbation. The observed overlap of top-priority sets quantifies the practical effect of the weight scenarios where gaps are small.
+
+\subsection{Service bounds and portfolio enumeration}
+
+Consider one dispatch scenario with positive demand \(D_{icd}\) for node \(i\), commodity \(c\) and day \(d\), and load conversion \(v_c\) in units per truck equivalent. If every row receives at least fraction \(\rho\), its shipment requires at least \(\rho D_{icd}/v_c\) equivalents. Summing over rows serviced by a fleet with available daily capacity \(K_d\) gives
+\[
+\rho \le \min\left(1,\min_{d:\sum_{ic}D_{icd}>0}
+         \frac{K_d}{\sum_{ic}D_{icd}/v_c}\right).
+\]
+Applying the same argument to each commodity over the full horizon gives the stock bound \(\rho\le \min_c I_c/\sum_{id}D_{icd}\) for the positive-demand commodities and reachable stock \(I_c\). The inequalities are necessary. They can be loose when individual nodes can receive shipments from only a subset of depots.
+
+With a fixed set of open depots, the dispatch variables and the common service bound satisfy linear constraints. Solving over every allowed depot subset gives a finite enumeration of feasible portfolios. A sequential objective first finds the largest worst service fraction, retains it as a lower-bound constraint to numerical tolerance, and then optimizes remaining coverage and cost. This makes the fairness condition auditable directly from the delivered quantity of each positive-demand row.
+
+\section{Companion computational materials}
+
+The companion project includes Python entry points for the area audit and training, Sentinel processing, exposure assessment, allocation and figure reconstruction. It also provides the per-tile, per-cell and per-dispatch outputs used for the tables in this paper. The input inventory identifies which procedures use archived results, contest imagery, and public observations. Case-study outputs from different dates and grids retain their respective coverage metadata.\par

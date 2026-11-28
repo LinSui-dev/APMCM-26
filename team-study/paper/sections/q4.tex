@@ -1,0 +1,64 @@
+\section{Problem 4. Regional flood impact screening}
+\label{sec:study-q4}
+
+\subsection{Assessment units and exposure}
+
+We divide the archived 16 July follow-up footprint into 2,958 blocks of nominally \(1\,\mathrm{km}\times1\,\mathrm{km}\). The valid area \(S_i\) includes the smaller edge blocks. Let \(\mathcal{G}_i\) be the valid 10 m pixels of block \(i\), \(a=10^{-4}\,\mathrm{km}^2\) the pixel area, \(n_g\) the Q3 candidate indicator, and \(\rho_g\) the WorldPop population density in people per \(\mathrm{km}^2\). The archived overlay gives
+\begin{equation}
+  S_i=a|\mathcal{G}_i|,\qquad A_i=a\sum_{g\in\mathcal{G}_i}n_g,\qquad
+  p_i=\frac{A_i}{S_i},\qquad P_i=a\sum_{g\in\mathcal{G}_i}\rho_g n_g.
+  \label{eq:study-q4-exposure}
+\end{equation}
+The WorldPop 2020 source supplies counts, which the archive regridded and converted to density using the source-cell area~\cite{worldpop}. Equation~\eqref{eq:study-q4-exposure} integrates that density over the candidate flood. \(P_i\) therefore estimates residential exposure under the population raster, while actual occupancy, relocation and shelter attendance require separate records. For a binary rasterized road indicator \(r_g\), the archived road length proxy is \(R_i=0.01\sum_{g\in\mathcal{G}_i}r_g n_g\) in kilometres. Summing one nominal pixel length per road-marked hit approximates the overlap of mapped roads and candidate water, with errors from diagonal lines, junctions and road mapping coverage~\cite{osm}.
+
+The grid totals are \(2,882.961\,\mathrm{km}^2\) of valid area, \(38.881\,\mathrm{km}^2\) of candidate inundation, 13,708.3 exposed-population equivalents and 22.65 km of road overlap. The building overlay gives 0.43 ha out of 75.68 ha mapped by 290 OpenStreetMap polygons. Cropland intersects \(21.684\,\mathrm{km}^2\) of the candidate area. The Copernicus DEM overlap places the median slope at \(1.59^\circ\) on candidate pixels and \(11.12^\circ\) on dry pixels within the footprint~\cite{dem}. These values describe the July 16 candidate and the coverage of the source layers.
+
+\subsection{Composite index and selection stability}
+
+We use the Q2 four-grade rule at the block scale with new local cut points. Applying the 50th, 75th and 90th percentiles to the 2,238 positive block shares gives thresholds of \(0.855\%\), \(1.760\%\), and \(3.726\%\). The grade \(G_i=\sum_{j=1}^{3}\mathbf{1}\{p_i\ge\tau_j\}\) takes values from 0 to 3. The respective counts are 1,839, 556, 339 and 224 blocks, with zero-candidate blocks included in grade 0. The thresholds describe relative severity within this particular footprint and acquisition.
+
+For a nonnegative indicator \(x_i\), define \(h(x_i)=\min\{1,x_i/q_{0.95}^{+}(x)\}\), where the denominator is the 95th percentile over positive values of that indicator. This preserves zero as the origin and bounds the contribution from a single extreme overlap. The separate intensity term is \(G_i/3\). The population and road terms represent exposure and access respectively. The baseline index is
+\begin{equation}
+  V_i=0.15h(A_i)+0.15h(p_i)+0.10\,G_i/3+0.35h(P_i)+0.25h(R_i).
+  \label{eq:study-q4-score}
+\end{equation}
+The weights express a screening policy. The first three terms share a 0.40 weight budget because they all use the same candidate mask. The exposure terms receive the remaining 0.60. We compare this index with its first three terms normalized to sum to one, and with three alternative allocations of weights that emphasize flood extent, population, or roads.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{../figures/q4_priority_map.pdf}
+  \caption{Flood-indicator score and composite regional screening score on the same 1 km grid. The four diamonds mark approximate shelter reference locations in the order shown in Table~\ref{tab:study-q4-facilities}. Scores are dimensionless.}
+  \label{fig:study-q4-map}
+\end{figure}
+
+Using the top 148 cells as a fixed inspection budget, composite screening retains \(50.12\%\) of the population overlap and \(42.96\%\) of the road overlap. Flood-only screening retains \(45.49\%\) and \(31.43\%\), respectively, and captures \(40.34\%\) of candidate area against \(36.76\%\) under the composite. Of the 148 baseline selections, 105 recur in all four composite weight profiles. Jaccard agreement with the baseline ranges from 0.721 to 0.805 across the three alternatives. These results quantify the cost in flood-area coverage when the inspection list prioritizes people and access.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{../figures/q4_priority_tradeoff.pdf}
+  \caption{Percentage of the total overlap retained by the top 148 cells under alternative screening weights. Population and road overlap use separate denominators.}
+  \label{fig:study-q4-tradeoff}
+\end{figure}
+
+\subsection{Critical facilities}
+
+Four schools served as temporary shelters during the response~\cite{samr-shelters}. The national place-name register provides reference coordinates~\cite{mca-gazetteer}. For a review radius \(r\), let \(B_s(r)\) contain every grid block touched by a disk around shelter reference \(s\). Then \(\sum_{i\in B_s(r)}A_i\) and \(\sum_{i\in B_s(r)}R_i\) are ceilings on the overlap accounted for within that neighbourhood, because they include all candidate and road overlap in each touched block. We use review radii of 250, 500 and 1,000 m. The location coordinate reference system is undocumented, so we use the registered points as approximate locations and list approximate neighbourhood indicators. Site and route verification requires campus boundaries, road geometry, and the time-specific flood mask.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Facility neighbourhood screening at a 500 m radius. Values in the last two columns sum the entire touched blocks.}
+  \label{tab:study-q4-facilities}
+  \small
+  \begin{tabular}{@{}lp{0.43\linewidth}rr@{}}
+    \toprule
+    ID & Temporary shelter & Candidate area (ha) & Road overlap (km)\\
+    \midrule
+    S1 & Xiaoyi First Junior Middle School & 5.45 & 0.15\\
+    S2 & Xiaoyi Campus of Hengzhou No. 2 High School & 5.45 & 0.15\\
+    S3 & Maling Town Middle School & 10.89 & 0.00\\
+    S4 & Hengzhou Town No. 5 Junior Middle School & 6.42 & 0.13\\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+S1 and S2 give identical ceilings at 500 m. S3 has the largest ceiling for candidate inundation, while S1, S2 and S4 also merit a mapped-road check. The China CDC service directory lists a Hengzhou People's Hospital service at 125 Chajiang Road~\cite{cdc-hospital}. The available facility inventory lacks matched hospital geometries. This leaves hospital exposure unquantified and makes a separately verified hospital inventory necessary for dispatch. We carry the composite priority, exposed population and road overlap into the Q5 allocation at the demand-node scale.

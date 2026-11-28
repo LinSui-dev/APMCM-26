@@ -1,0 +1,103 @@
+\section{Problem 2. Area-aware fusion and intensity grading}
+\label{sec:q2}
+
+\subsection{From pixel probabilities to an area loss}
+
+The archived ablations give pooled test IoU of 0.625 with SAR alone, 0.599 with the optical channels alone, and 0.783 when the auxiliary optical channel is removed from fusion. The observed input contribution supports retaining all channels whose acquisition product matches Attachment~1. Sparse inundation remains difficult even with both sensors because changing just a few hundred pixels can dominate a small tile's estimated area.
+
+Let $S_b^{(s)}=\sum_i w_{bi}^{(s)}$ be the full SAR tile's area and $S_b^{(y)}$ the corresponding label domain's area. The conditional expectation of $\sum_i w_{bi}^{(s)}Y_{bi}$ equals $\sum_i w_{bi}^{(s)}s_{bi}$ when the model scores are interpreted as marginal inundation probabilities. This identity uses linearity of expectation and therefore needs no independence among pixels. We use the area expectation as a differentiable training statistic. Define
+\begin{equation}
+  \widetilde p_b=\frac{\sum_i w_{bi}^{(s)}s_{bi}}{S_b^{(s)}},\qquad
+  p_b=\frac{\sum_i w_{bi}^{(y)}y_{bi}}{S_b^{(y)}} ,\qquad
+  d_b=\widetilde p_b-p_b.
+  \label{eq:q2-soft-share}
+\end{equation}
+The two denominators preserve each grid's area convention. Optimizing the fraction permits the same objective for tiles of different sizes. For a scale $\beta=0.025$, the smooth $L_1$ term has derivative $d_b/\beta$ for small discrepancies and saturated slope $\operatorname{sgn}(d_b)$ for larger discrepancies. The saturation limits the leverage of extreme residuals. The proposed objective adds this penalty to Equation~\eqref{eq:q1-loss},
+\begin{equation}
+  \mathcal L=\mathcal L_0+\frac{2}{B}\sum_b\rho_\beta(d_b),\qquad
+  \rho_\beta(d)=\begin{cases}
+   d^2/(2\beta), & |d|<\beta,\\
+   |d|-\beta/2, & |d|\ge\beta.
+  \end{cases}
+  \label{eq:q2-objective}
+\end{equation}
+The spatial weights follow each joint image--label transform. The hard mask still uses $\hat m_{bi}(t)=\mathbf 1\{s_{bi}>t\}$, which supplies both a map and a deterministic area estimate. For cross-sensor transfer the calibrated intensity and its before--after definition also depend on image comparability, as discussed in Problem~3.
+
+We retain the archived 488,289-parameter concatenation architecture. In the new run, AdamW uses initial learning rate 0.001, weight decay 0.0001, cosine decay, batch size 12 and seed 42 for 55 epochs. The checkpoint maximizes validation pooled IoU at cutoff 0.5, which selects epoch 50. We search cutoffs $t\in\{0.10,0.125,\ldots,0.90\}$ and minimize validation area MAE among those achieving pooled IoU within 0.005 of the best value on that grid. This overlap constraint prevents improvements in area alone from selecting severely misplaced masks. The rule selects $t=0.525$.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{../figures/q2_validation.pdf}
+  \caption{Training and cutoff selection use the validation set. The left dotted line marks the area-aware checkpoint and the right dotted line marks the selected cutoff.}
+  \label{fig:q2-training}
+\end{figure}
+
+\subsection{Held-out results and weak cases}
+
+\begin{table}[htbp]
+  \centering
+  \caption{Area-aware fusion and archived comparisons on 156 test tiles. Sparse MAE is computed on the 29 nonempty tiles with at most 1\% positive reference pixels. MAE columns are in km$^2$ per tile.}
+  \label{tab:q2-fusion}
+  \begin{tabular}{lrrrr}
+    \toprule
+    Model & Area MAE & Sparse MAE & Pooled IoU & WAPE (\%) \\
+    \midrule
+    Archived channel concat & 0.07742 & 0.01945 & 0.84943 & 6.90 \\
+    Archived dual encoder & 0.08888 & 0.04736 & 0.84103 & 7.92 \\
+    SAR-only U-Net & 0.47652 & 0.08471 & 0.62500 & 42.46 \\
+    Optical-only U-Net & 0.29309 & 0.05570 & 0.59934 & 26.12 \\
+    Fusion without auxiliary channel & 0.17108 & 0.12481 & 0.78312 & 15.24 \\
+    Matched zero-area-loss concat & 0.06984 & 0.00880 & 0.86072 & 6.22 \\
+    Area-aware concat & 0.06946 & 0.00858 & 0.85910 & 6.19 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+The area-aware model improves test MAE by 10.3\% and sparse MAE by 55.9\% compared with the archived channel concat. Pooled overlap also improves. Aggregate bias changes from $-6.025$ to $-7.107$ km$^2$, although tile-level absolute errors decrease. The 2.5th--97.5th percentile range of paired, four-block reweighting for the area-aware-minus-archived MAE is $[-0.0174,0.0104]$ km$^2$ per tile. The aggregate ranking can therefore depend on test block composition. The archived and new training procedures differ in optimizer scheduling, augmentation, batch size, arithmetic and cutoff selection. The matched zero-area-loss run uses the new procedure with the penalty removed at the same seed. Adding the penalty lowers the matched MAE by 0.00038 km$^2$ per tile and reduces pooled IoU by 0.00162. The paired block range for the MAE difference is $[-0.0063,0.0136]$ km$^2$ per tile. Most of the improvement over the archived run also occurs in the matched control.
+
+\subsection{Four grades and uncertainty}
+
+For a study unit of total area $S$, retain its new inundation estimate $A_{\mathrm{new}}$ in km$^2$ and set $p=100A_{\mathrm{new}}/S$. This ratio compares inundation burdens across units of different area, and thresholds in km$^2$ are $S\tau_k/100$. We use the archived calibration from linear empirical quantiles of reference $p$ on the 844 training and validation tiles. The 50th, 75th and 90th percentiles give $\tau=(3.214956,17.820838,78.915276)$ in percent. The grade is
+\begin{equation}
+  G(p)=\sum_{k=1}^{3}\mathbf 1\{p\ge \tau_k\},
+  \qquad G=0,1,2,3\quad\text{from general to extremely strong}.
+  \label{eq:q2-grade}
+\end{equation}
+The two intermediate grades are relatively strong and strong in ascending order. The cutoffs operationalize the attachment distribution at the tile scale. Other units, including the Hengzhou study region, require scale-specific calibration before the grades can be treated as operational.
+
+With the original cutoffs, the area-aware model makes 19 grade errors out of 156, all one level apart. The archived channel concat makes 17. The difference illustrates the sensitivity of a discrete grade to small perturbations near a cutoff, even when area MAE decreases. For a validation-based uncertainty flag, let $q_{.9}$ be the higher empirical 90th percentile of $|p_b-\widehat p_b|$, evaluated in percentage points on the 160 validation tiles. Our estimate is $q_{.9}=8.34$ points. The interval and the resulting admissible levels are
+\begin{equation}
+  [\ell,u]=[\max(0,\widehat p-q_{.9}),\min(100,\widehat p+q_{.9})],\qquad
+  \mathcal G=\{G(\ell),G(\ell)+1,\ldots,G(u)\}.
+  \label{eq:q2-uncertainty}
+\end{equation}
+The ratio interval contains the reference percentage on 154 test tiles, and the grade set contains the reference grade on 155. Only 39 test tiles receive a singleton grade set. The four block-wise validation 90th percentiles range from 2.02 to 44.29 points. This wide variation and the reuse of validation data for model selection limit the interval to an empirical review flag.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{../figures/q2_grades.pdf}
+  \caption{Left panel shows integer grade transitions. Right panel shows held-out percentage error and the empirical validation residual envelope. Vertical dotted lines show grading cutoffs.}
+  \label{fig:q2-grades}
+\end{figure}
+
+\begin{table}[htbp]
+  \centering
+  \caption{Sensitivity of the area-aware test grades. Percentage-point shifts and area scaling are clipped to the feasible range. The tile area stays fixed.}
+  \label{tab:q2-sensitivity}
+  \begin{tabular}{lrr}
+    \toprule
+    Perturbation & Changed from predicted grade & Different from reference \\
+    \midrule
+    $-10$ percentage points & 54 & 64 \\
+    $-5$ percentage points & 34 & 44 \\
+    $+5$ percentage points & 67 & 58 \\
+    $+10$ percentage points & 82 & 73 \\
+    Area $\times 0.8$ & 27 & 37 \\
+    Area $\times 1.2$ & 7 & 20 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+The perturbations in Table~\ref{tab:q2-sensitivity} simulate additive and proportional area error. The five-point increase moves 54 of the 67 affected tiles across the general-to-relatively-strong boundary. Reporting both the point grade and crossed boundaries gives the downstream assessment an explicit review criterion.
+
+\FloatBarrier

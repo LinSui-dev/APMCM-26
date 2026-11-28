@@ -1,0 +1,97 @@
+\section{Problem 1. Flood detection and area estimation}
+\label{sec:q1}
+
+\subsection{Input audit and geographic holdout}
+
+Attachment 1 supplies 1,000 matched $256\times256$ tiles. Each triplet contains four pre-event optical channels, an 8-bit post-event GF-3 HH intensity image, and a supplied binary mask. The fourth optical channel varies spatially, and its spectral identity is unavailable. We preserve it as an auxiliary input. The neural models divide each image channel by 255 and apply the same reflections and quarter rotations to all inputs and the label during training. Inference uses the supplied pixel order.
+
+We use the archived split, obtained by clustering tile centres in approximate metric coordinates into 24 blocks. The 16 training blocks contain 684 tiles. The four validation and four test blocks contain 160 and 156 tiles, respectively. A whole block belongs to one split. The split controls geographic proximity more directly than an independent tile shuffle, and nearby tiles may still lie on opposite sides of a block boundary. We retain empty labels and suspected anomalies. A registration audit found nine same-column label tiles whose TIFF extent diverges from the SAR grid by about 13 pixels at the eastern boundary. Comparison of the visible banks and candidate alignments supported retaining the supplied pixel correspondence. Some positives also coincide with water visible before the event. Thus the held-out scores below measure agreement with the supplied reference masks. Physical newly flooded area requires a separate before--after water definition, introduced in Section~\ref{sec:q3}.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{../figures/q1_split_area.pdf}
+  \caption{Left panel shows geographic split membership. Right panel compares predicted and reference area per held-out tile. The diagonal indicates equal areas.}
+  \label{fig:q1-split-area}
+\end{figure}
+
+\subsection{Image models and area calculation}
+
+A physically interpretable baseline identifies a dark SAR pixel when its intensity satisfies $x_i<\tau$. Opening and closing with a $3\times3$ square follow thresholding. Validation pooled intersection over union (IoU) selects $\tau=80.7582$, the 42nd percentile of the training intensity histogram, and the opening-then-closing order. Low return from smooth open water motivates this rule. Terrain shadow and other smooth surfaces can also appear dark, and flooding in built-up areas may increase backscatter through double bounce.
+
+The archived channel-concatenation model stacks four optical channels with SAR and uses a shared U-Net encoder~\cite{unet}. The dual-encoder comparator extracts sensor features separately before combining bottleneck and skip features. Both use four encoder scales with 16, 32, 64 and 128 channels. Let $y_{bi}\in\{0,1\}$ be the label at pixel $i$ in training tile $b$, and let $s_{bi}=\sigma(z_{bi})$ be the sigmoid of the network logit. Bernoulli negative log-likelihood gives the binary cross-entropy, and replacing hard intersections by probability-weighted intersections yields the soft Dice term. For $B$ tiles of $N$ pixels each, the archived training objective is
+\begin{equation}
+  \begin{aligned}
+    \mathcal L_0={}&-\frac{1}{BN}\sum_{b,i}
+    \{y_{bi}\log s_{bi}+(1-y_{bi})\log(1-s_{bi})\}\\
+    &+\frac{1}{B}\sum_b\left(1-\frac{2\sum_i s_{bi}y_{bi}+1}{\sum_i s_{bi}+\sum_i y_{bi}+1}\right).
+  \end{aligned}
+  \label{eq:q1-loss}
+\end{equation}
+The additive unit keeps the Dice denominator positive on empty masks. Checkpoint selection uses validation pooled IoU at a probability cutoff of 0.5. The final validation-selected cutoffs are 0.55 for channel concatenation and 0.20 for the dual encoder.
+
+On a WGS~84 geographic grid, the physical increments corresponding to longitude and latitude steps are $R_N(\varphi)\cos\varphi\,d\lambda$ and $R_M(\varphi)d\varphi$. These orthogonal increments give the midpoint approximation for the area of one pixel in row $r$,
+\begin{equation}
+\begin{aligned}
+  R_N(\varphi_r)&=\frac{a}{\sqrt{1-e^2\sin^2\varphi_r}}, \qquad
+  R_M(\varphi_r)=\frac{a(1-e^2)}{(1-e^2\sin^2\varphi_r)^{3/2}},\\
+  w_r&=R_N(\varphi_r)R_M(\varphi_r)\cos\varphi_r\,|\Delta\lambda\Delta\varphi|,\\
+  A(m)&=\sum_{r,c} w_r m_{rc}.
+\end{aligned}
+  \label{eq:q1-pixel-area}
+\end{equation}
+Here $a=6{,}378{,}137$ m, $e^2=0.00669438$, $\varphi_r$ is the row-centre latitude, and the angular increments are in radians. The prediction uses SAR row weights and the reference uses label row weights. Thus the area comparison respects the extent of each raster, while pixel overlap uses their supplied row and column pairing.
+
+\subsection{Area error, overlap and land cover}
+
+Let $e_b=\widehat A_b-A_b$ for tile $b$, and let $w_{0b}$ be its centre-row SAR pixel area. Area MAE averages $|e_b|$, while signed pooled relative error and area-weighted absolute percentage error measure direction and magnitude at the full test-set scale. We compute
+\begin{equation}
+  \mathrm{MARE}=\frac{1}{n}\sum_b\frac{|e_b|}{\max(A_b,w_{0b})},\qquad
+  \mathrm{RB}=\frac{\sum_b e_b}{\sum_b A_b},\qquad
+  \mathrm{WAPE}=\frac{\sum_b|e_b|}{\sum_b A_b}.
+  \label{eq:q1-errors}
+\end{equation}
+The MARE denominator floor stabilizes the dry-tile case and gives small positive reference areas considerable leverage. IoU equals $TP/(TP+FP+FN)$. Pooled IoU combines counts before division, whereas macro IoU averages tile scores and assigns 1 when both masks are empty. Boundary $F_1$ is twice the intersection of the two dilation-minus-erosion rings divided by the sum of their sizes.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Detection performance on 156 held-out tiles. The total reference area is 175.072 km$^2$.}
+  \label{tab:q1-models}
+  \begin{tabular}{lrrr}
+    \toprule
+    Metric & SAR threshold & Channel concat & Dual encoder \\
+    \midrule
+    Pixel accuracy & 0.730 & 0.963 & 0.960 \\
+    Pooled $F_1$ & 0.605 & 0.919 & 0.914 \\
+    Pooled IoU & 0.434 & 0.849 & 0.841 \\
+    Macro IoU & 0.373 & 0.582 & 0.562 \\
+    Boundary $F_1$ & 0.275 & 0.480 & 0.451 \\
+    Area MAE (km$^2$ per tile) & 1.172 & 0.077 & 0.089 \\
+    MARE (ratio) & 29.640 & 0.415 & 0.787 \\
+    WAPE (\%) & 104.47 & 6.90 & 7.92 \\
+    Pooled relative bias (\%) & 99.57 & $-3.44$ & 1.60 \\
+    Estimated area (km$^2$) & 349.397 & 169.047 & 177.872 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Channel concatenation has the lowest test MAE and highest pooled IoU among the archived candidates. Its MAE is smaller than the SAR threshold in all four test blocks. We enumerate all $4^4$ equal-probability, paired test-block bootstrap draws, keeping all tiles in a selected block and reusing the same draw for both models. The 2.5th--97.5th percentile range for the concat-minus-SAR MAE is $[-1.892,-0.403]$ km$^2$ per tile, and the range for the IoU difference is $[0.233,0.569]$. These ranges describe how the model comparison changes as the four observed blocks are reweighted. With four blocks they provide limited information about new flood events.
+
+The 54 tiles with positive labels above 20\% account for 82.6\% of total labelled area. The 29 nonempty tiles at or below 1\% have mean tile IoU 0.226 under channel concatenation. Their total estimated area is 1.154 km$^2$ and the label total is 0.647 km$^2$. This group motivates the weak-case check in Problem~2 and explains why pooled IoU alone is inadequate.
+
+We sample the 2021 ESA WorldCover map~\cite{worldcover} at the SAR pixel centres by nearest neighbour. For land-cover class $c$, write $m$ for the channel-concat mask, $y$ for the aligned label, and $a_i$ for the SAR pixel area. The identity $m-y=m(1-y)-(1-m)y$ gives an additive signed error decomposition on the common SAR grid,
+\begin{equation}
+  \Delta A_c=\sum_{i\,\in\,c}a_i(m_i-y_i)
+       =\underbrace{\sum_{i\,\in\,c}a_i m_i(1-y_i)}_{A_{\mathrm{FP},c}}
+        -\underbrace{\sum_{i\,\in\,c}a_i(1-m_i)y_i}_{A_{\mathrm{FN},c}}.
+  \label{eq:q1-cover}
+\end{equation}
+The five classes sum to the channel-concat confusion counts and yield 11.027 km$^2$ of false positives and 17.024 km$^2$ of false negatives. The common-grid gap of $-5.998$ km$^2$ differs slightly from the $-6.025$ km$^2$ bias calculated with each raster's own geometry. Cropland contributes 5.553 km$^2$ of false positives and 10.038 km$^2$ of false negatives, accounting for 73.8\% of the sum of absolute class residuals. Built-up recall is 0.561, compared with 0.921 in cropland. These comparisons identify coverage and error concentration, while older cover classes and reference semantics limit attribution to physical causes.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{../figures/q1_landcover.pdf}
+  \caption{WorldCover-stratified channel-concat errors. The left panel weights each erroneous pixel by SAR row area. The right panel shows pooled precision and recall within each cover class.}
+  \label{fig:q1-land-cover}
+\end{figure}
+
+\FloatBarrier

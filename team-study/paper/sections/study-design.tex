@@ -1,0 +1,14 @@
+\section{Study design and data flow}\label{sec:study-design}
+
+Problem A starts with flood mapping from a labelled attachment and ends with a decision for the Hengzhou event around 6 July 2026~\cite{problem-a}. The attachment includes paired pre-disaster optical and post-disaster radar imagery with reference masks. The case study uses an independent collection of Sentinel acquisitions, emergency image catalogues and geographic layers. Figure~\ref{fig:roadmap} identifies the inputs carried from each question to the next.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{../figures/fig_roadmap.pdf}
+  \caption{Data flow across the five questions. The dashed arrow marks a test of transfer between attachment and Hengzhou sensor domains. The downstream exposure and demand models use the dated local map with a documented spatial support.}
+  \label{fig:roadmap}
+\end{figure}
+
+Throughout the study, inundation area is the sum of the ground areas of the pixels classified as newly flooded. We record the date and valid area alongside each comparison. New inundation is a gain in water extent relative to the chosen baseline. Net change also subtracts areas that became dry. For the attachment, error is measured against supplied reference masks. For Hengzhou, we compare plausible local definitions and acquisition footprints to assess how much the candidate estimate depends on those choices.
+
+Population and road exposure refer to overlap with candidate water pixels. The estimates guide a limited review budget and serve as model inputs for relief allocation. Resource availability, transport assumptions, coverage denominators and uncertain observations are specified alongside the corresponding decisions. The historical July 16 exposure grid makes the Q4--Q5 exercise independently auditable at aggregate resolution. The July 6 emergency response has a different information set and is discussed in its own temporal context.
