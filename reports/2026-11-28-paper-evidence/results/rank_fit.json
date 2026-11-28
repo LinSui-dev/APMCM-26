@@ -1,0 +1,36 @@
+[
+  {
+    "penalty": 0,
+    "cut": 0.1,
+    "iterations": 400,
+    "stop": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+    "objective": 1.1283629658836596,
+    "val": {
+      "iou": 0.33649265899736996,
+      "mae_km2": 1.5299849192732302,
+      "bias_km2": -117.52770726120595
+    },
+    "test": {
+      "iou": 0.3012860794368175,
+      "mae_km2": 1.073651713241212,
+      "bias_km2": 42.66643245229403
+    }
+  },
+  {
+    "penalty": 2,
+    "cut": 0.1,
+    "iterations": 400,
+    "stop": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+    "objective": 1.3521164112071258,
+    "val": {
+      "iou": 0.202995197581985,
+      "mae_km2": 1.8063481144689497,
+      "bias_km2": -232.25529270048446
+    },
+    "test": {
+      "iou": 0.2441435571782028,
+      "mae_km2": 0.9076991184979644,
+      "bias_km2": -51.62362819984644
+    }
+  }
+]

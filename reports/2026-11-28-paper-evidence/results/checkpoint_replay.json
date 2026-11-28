@@ -1,0 +1,18 @@
+[
+  {
+    "penalty": 0,
+    "tiles": 156,
+    "sparse_tiles": 29,
+    "sparse_mae_km2": 0.010137965902686119,
+    "wrong_grade": 26,
+    "wrong_by_more_than_one": 0
+  },
+  {
+    "penalty": 2,
+    "tiles": 156,
+    "sparse_tiles": 29,
+    "sparse_mae_km2": 0.016326114535331726,
+    "wrong_grade": 30,
+    "wrong_by_more_than_one": 0
+  }
+]

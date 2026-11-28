@@ -1,0 +1,7 @@
+numpy==2.3.5
+Pillow==13.0.0
+scipy==1.18.1
+rasterio==1.5.2
+torch==2.15.0
+PyMuPDF==2.2
+reportlab==4.4.9

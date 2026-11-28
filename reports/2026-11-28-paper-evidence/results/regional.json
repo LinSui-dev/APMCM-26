@@ -1,0 +1,176 @@
+{
+  "optical": [
+    {
+      "date": "20260712",
+      "window_km2": 2882.4080000000004,
+      "observed_km2": 1727.6632000000002,
+      "clear_km2": 1084.0272,
+      "both_clear_km2": 1010.2748,
+      "prewater_on_common_km2": 35.5648,
+      "new_waterclass_km2": 21.2516,
+      "lost_waterclass_km2": 0.5548000000000001
+    },
+    {
+      "date": "20260715",
+      "window_km2": 2882.4080000000004,
+      "observed_km2": 1746.876,
+      "clear_km2": 0.0,
+      "both_clear_km2": 0.0,
+      "prewater_on_common_km2": 0.0,
+      "new_waterclass_km2": null,
+      "lost_waterclass_km2": null
+    }
+  ],
+  "chip": {
+    "chip_km2": 6.5536,
+    "valid_km2": 2.3666,
+    "land_km2": 1.9898,
+    "rank_km2": 0.1517,
+    "change_km2": 0.1743,
+    "intersection_km2": 0.1368,
+    "jaccard": 0.7230443974630021
+  },
+  "controls": {
+    "centre": {
+      "chip_km2": 6.5536,
+      "valid_km2": 6.340400000000001,
+      "land_km2": 5.560300000000001,
+      "rank_km2": 0.0253,
+      "change_km2": 0.014400000000000001,
+      "intersection_km2": 0.0,
+      "jaccard": 0.0
+    },
+    "quarter": {
+      "chip_km2": 6.5536,
+      "valid_km2": 3.7175000000000002,
+      "land_km2": 3.7081000000000004,
+      "rank_km2": 0.1598,
+      "change_km2": 0.015300000000000001,
+      "intersection_km2": 0.00030000000000000003,
+      "jaccard": 0.0017162471395881006
+    }
+  },
+  "july04": {
+    "hotspot": {
+      "chip_km2": 6.5536,
+      "valid_km2": 2.3666,
+      "land_km2": 1.9898,
+      "rank_km2": 0.033,
+      "change_km2": 0.0073,
+      "intersection_km2": 0.0,
+      "jaccard": 0.0
+    },
+    "centre": {
+      "chip_km2": 6.5536,
+      "valid_km2": 6.340400000000001,
+      "land_km2": 5.560300000000001,
+      "rank_km2": 0.029900000000000003,
+      "change_km2": 0.0217,
+      "intersection_km2": 0.0,
+      "jaccard": 0.0
+    },
+    "quarter": {
+      "chip_km2": 6.5536,
+      "valid_km2": 3.7175000000000002,
+      "land_km2": 3.7081000000000004,
+      "rank_km2": 0.21200000000000002,
+      "change_km2": 0.0037,
+      "intersection_km2": 0.0024000000000000002,
+      "jaccard": 0.011251758087201125
+    }
+  },
+  "budgets": [
+    {
+      "budget": 74,
+      "method": "flood",
+      "population_pct": 28.700860062881613,
+      "road_pct": 21.280353200883003,
+      "area_pct": 23.707906493453056
+    },
+    {
+      "budget": 74,
+      "method": "composite",
+      "population_pct": 37.515228000554416,
+      "road_pct": 32.00883002207506,
+      "area_pct": 25.35396739256238
+    },
+    {
+      "budget": 148,
+      "method": "flood",
+      "population_pct": 45.49141760831029,
+      "road_pct": 31.434878587196465,
+      "area_pct": 40.34366665209218
+    },
+    {
+      "budget": 148,
+      "method": "composite",
+      "population_pct": 50.116352866511534,
+      "road_pct": 42.95805739514349,
+      "area_pct": 36.763741393544876
+    },
+    {
+      "budget": 296,
+      "method": "flood",
+      "population_pct": 57.43162901307967,
+      "road_pct": 40.61810154525386,
+      "area_pct": 55.034760176642926
+    },
+    {
+      "budget": 296,
+      "method": "composite",
+      "population_pct": 64.84173821699264,
+      "road_pct": 58.45474613686535,
+      "area_pct": 52.4933964666274
+    }
+  ],
+  "lanes": [
+    {
+      "stock": 0.55,
+      "removed_backup_lanes": 0,
+      "active_lanes": 46,
+      "minimum_fill_pct": 68.05691489199931
+    },
+    {
+      "stock": 0.55,
+      "removed_backup_lanes": 6,
+      "active_lanes": 40,
+      "minimum_fill_pct": 68.05691489199933
+    },
+    {
+      "stock": 0.55,
+      "removed_backup_lanes": 12,
+      "active_lanes": 34,
+      "minimum_fill_pct": 68.05691489199933
+    },
+    {
+      "stock": 0.55,
+      "removed_backup_lanes": 23,
+      "active_lanes": 23,
+      "minimum_fill_pct": 55.55688853506867
+    },
+    {
+      "stock": 0.3,
+      "removed_backup_lanes": 0,
+      "active_lanes": 46,
+      "minimum_fill_pct": 60.0
+    },
+    {
+      "stock": 0.3,
+      "removed_backup_lanes": 6,
+      "active_lanes": 40,
+      "minimum_fill_pct": 60.00000000000001
+    },
+    {
+      "stock": 0.3,
+      "removed_backup_lanes": 12,
+      "active_lanes": 34,
+      "minimum_fill_pct": 60.00000000000001
+    },
+    {
+      "stock": 0.3,
+      "removed_backup_lanes": 23,
+      "active_lanes": 23,
+      "minimum_fill_pct": 48.97978871645845
+    }
+  ]
+}
