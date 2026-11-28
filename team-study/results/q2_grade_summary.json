@@ -1,0 +1,22 @@
+{
+  "thresholds_pct": [
+    3.21495642719835,
+    17.82083815418784,
+    78.91527648208687
+  ],
+  "calibration_tiles": 844,
+  "archived_grade_errors": 17,
+  "area_unet_grade_errors": 19,
+  "area_unet_grade_errors_by_two_or_more": 0,
+  "validation_absolute_residual_q90_pp": 8.335605959804411,
+  "validation_q90_by_block_pp": {
+    "2": 2.018791831691402,
+    "7": 44.290095545704084,
+    "9": 2.934119088911393,
+    "20": 2.4507365548935383
+  },
+  "test_coverage_tiles": 154,
+  "test_interval_single_grade_tiles": 39,
+  "test_interval_grade_coverage_tiles": 155,
+  "test_tiles": 156
+}

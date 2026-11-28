@@ -1,0 +1,15 @@
+opened,minimum_fill,average_weighted_shortfall,opening_plus_average_cost
+Hengzhou|Nayang|Pingnan,0.6,0.1563197123,125045.5168
+Hengzhou|Luancheng|Nayang,0.6,0.1563197123,125362.0524
+Hengzhou|Nayang,0.5917992599,0.2617037375,84450.31079
+Luancheng|Nayang|Pingnan,0.3,0.33315465,124697.4548
+Hengzhou|Luancheng|Pingnan,0.3,0.33315465,125098.6648
+Nayang|Pingnan,0.3,0.4385386751,84012.57955
+Hengzhou|Pingnan,0.3,0.4385386751,84355.44899
+Luancheng|Nayang,0.3,0.4385386751,84550.59453
+Hengzhou|Luancheng,0.3,0.4385386751,84887.51368
+Nayang,0.29589963,0.6292994621,42352.46381
+Hengzhou,0.29589963,0.6292994621,42546.3676
+Luancheng|Pingnan,0,0.6165858323,84351.72864
+Pingnan,0,0.8073466193,42304.45826
+Luancheng,0,0.8073466193,43055.87724

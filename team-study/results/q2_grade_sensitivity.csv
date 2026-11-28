@@ -1,0 +1,7 @@
+perturbation,changed_vs_original,different_from_reference
+-10 pp,54,64
+-5 pp,34,44
++5 pp,67,58
++10 pp,82,73
+Area × 0.8,27,37
+Area × 1.2,7,20

@@ -1,0 +1,176 @@
+{
+  "checked_at_utc": "2026-11-27T17:11:06.128792+00:00",
+  "source_frozen_extent": "4550989:shared/p3/derived/p3_raster_extent.json",
+  "liulan": {
+    "name": "六蓝水库",
+    "id": "5ca73a71810f6fe961508861515e57f2",
+    "place_code": "45012711324230000009",
+    "registry_query": "https://dmfw.mca.gov.cn/9095/stname/listPub?stName=%E5%85%AD%E8%93%9D%E6%B0%B4%E5%BA%93&code=450181&page=1&size=60&searchType=%E6%A8%A1%E7%B3%8A",
+    "gdm": {
+      "type": "multipoint",
+      "coordinates": [
+        [
+          109.2643738,
+          22.9441001
+        ]
+      ]
+    }
+  },
+  "dgut_tasking_box": {
+    "source": "https://eslab.dgut.edu.cn/posts/guang-xi-heng-zhou-liu-lan-shui-ku-fa-sheng",
+    "west": 109.22,
+    "south": 22.88,
+    "east": 109.3,
+    "north": 22.99
+  },
+  "stac_scene_footprints": [
+    {
+      "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_rtc",
+      "id": "S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_rtc",
+      "datetime": "2026-06-27T10:50:15.128886Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              109.25666490897547,
+              21.445692024407066
+            ],
+            [
+              110.54542791439412,
+              21.66832671706683
+            ],
+            [
+              110.25540260962734,
+              23.175430706594856
+            ],
+            [
+              107.84428965951727,
+              22.75853419114486
+            ],
+            [
+              108.15997047590561,
+              21.248100470617207
+            ],
+            [
+              109.25666490897547,
+              21.445692024407066
+            ]
+          ]
+        ]
+      },
+      "contains_reported_liulan_point": true,
+      "contains_all_corners_of_dgut_box": true,
+      "contains_reported_yunbiao_point": true
+    },
+    {
+      "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_rtc",
+      "id": "S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_rtc",
+      "datetime": "2026-07-04T10:49:35.508034Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              109.24780075336461,
+              21.460863602934204
+            ],
+            [
+              110.54073789895125,
+              21.684305244014965
+            ],
+            [
+              110.25208873780265,
+              23.19158353894877
+            ],
+            [
+              107.8393548585039,
+              22.774228541126597
+            ],
+            [
+              108.15495019875753,
+              21.263813226624567
+            ],
+            [
+              109.24780075336461,
+              21.460863602934204
+            ]
+          ]
+        ]
+      },
+      "contains_reported_liulan_point": true,
+      "contains_all_corners_of_dgut_box": true,
+      "contains_reported_yunbiao_point": true
+    },
+    {
+      "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1D_IW_GRDH_1SDV_20260716T104923_20260716T104948_003698_0069DD_rtc",
+      "id": "S1D_IW_GRDH_1SDV_20260716T104923_20260716T104948_003698_0069DD_rtc",
+      "datetime": "2026-07-16T10:49:36.380203Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              109.24876441181523,
+              21.46096401697454
+            ],
+            [
+              110.54122121918968,
+              21.684306581238893
+            ],
+            [
+              110.2524795724138,
+              23.19158539584698
+            ],
+            [
+              107.83993639022763,
+              22.774330307572505
+            ],
+            [
+              108.15562235906661,
+              21.263914852210004
+            ],
+            [
+              109.24876441181523,
+              21.46096401697454
+            ]
+          ]
+        ]
+      },
+      "contains_reported_liulan_point": true,
+      "contains_all_corners_of_dgut_box": true,
+      "contains_reported_yunbiao_point": true
+    }
+  ],
+  "scope": "The reservoir points are registry reference locations. The DGUT box is the planned emergency tasking area. STAC geometries describe catalogue footprints. Verification covers these published geometries. Pixel validity and inundation outside the archived raster require raster inspection.",
+  "yunbiao": {
+    "name": "云表水库",
+    "id": "11072862fc8e5337c7c186e658a38df0",
+    "place_code": "45012711424230000006",
+    "registry_query": "https://dmfw.mca.gov.cn/9095/stname/listPub?stName=%E4%BA%91%E8%A1%A8%E6%B0%B4%E5%BA%93&code=450181114&page=1&size=60&searchType=%E6%A8%A1%E7%B3%8A",
+    "gdm": {
+      "type": "multipoint",
+      "coordinates": [
+        [
+          109.3244678,
+          22.9494131
+        ]
+      ]
+    }
+  },
+  "ncdc_event_catalogue": {
+    "url": "https://www.ncdc.ac.cn/portal/emergency?eid=98e37958-f93c-457b-894b-8e042b731d38",
+    "entries": [
+      {
+        "file_suffix": "LT1B-after.zip",
+        "id": "b4f90b8e-2812-4f45-bbd3-107359c8a1c6",
+        "bytes": 3210150997
+      },
+      {
+        "file_suffix": "Liulan Reservoir location .zip",
+        "id": "4bed381d-8ab4-4c20-bcf1-913d473f2f17",
+        "bytes": 2927
+      }
+    ]
+  }
+}

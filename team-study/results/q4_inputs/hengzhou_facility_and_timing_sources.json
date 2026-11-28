@@ -1,0 +1,77 @@
+{
+  "checked_at_utc": "2026-11-27T17:00:16.629714+00:00",
+  "sentinel1_product": {
+    "source": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1D_IW_GRDH_1SDV_20260716T104923_20260716T104948_003698_0069DD_rtc",
+    "id": "S1D_IW_GRDH_1SDV_20260716T104923_20260716T104948_003698_0069DD_rtc",
+    "datetime": "2026-07-16T10:49:36.380203Z",
+    "start_datetime": "2026-07-16T10:49:23.880705Z",
+    "end_datetime": "2026-07-16T10:49:48.879700Z",
+    "s1:processing_datetime": "2026-07-16T11:53:34.000000Z",
+    "s1:product_timeliness": "Fast-24h"
+  },
+  "registry_query": "https://dmfw.mca.gov.cn/9095/stname/listPub?stName=%E4%B8%AD%E5%AD%A6&code=450181&page=1&size=60&searchType=%E6%A8%A1%E7%B3%8A",
+  "shelter_use_source": "https://www.samr.gov.cn/xw/df/art/2026/art_cb2f9b09b20348be8e3305cf56f8c9d1.html",
+  "features": [
+    {
+      "id": "48debd2ba543b0480308492ce93dc5b6",
+      "place_code": "45012711327300000023",
+      "official_name": "横州市校椅镇第一初级中学",
+      "area_name": "横州市",
+      "gdm": {
+        "type": "multipoint",
+        "coordinates": [
+          [
+            109.2370048,
+            22.8268411
+          ]
+        ]
+      }
+    },
+    {
+      "id": "76c572e9e056dfac3560e6b13c438205",
+      "place_code": "45012711327300000022",
+      "official_name": "横州市校椅第二高级中学校椅分校",
+      "area_name": "横州市",
+      "gdm": {
+        "type": "multipoint",
+        "coordinates": [
+          [
+            109.2395129,
+            22.8340403
+          ]
+        ]
+      }
+    },
+    {
+      "id": "de84f17397bd3074836950f4d29b15c",
+      "place_code": "45012711527300000010",
+      "official_name": "横州市马岭镇中学",
+      "area_name": "横州市",
+      "gdm": {
+        "type": "multipoint",
+        "coordinates": [
+          [
+            109.3310868,
+            22.8209981
+          ]
+        ]
+      }
+    },
+    {
+      "id": "62a35a02aaac58a4be669c18813f7285",
+      "place_code": "45012710027300000063",
+      "official_name": "横州市横州镇第五初级中学",
+      "area_name": "横州市",
+      "gdm": {
+        "type": "multipoint",
+        "coordinates": [
+          [
+            109.3274928,
+            22.7232311
+          ]
+        ]
+      }
+    }
+  ],
+  "scope": "The four rows locate named schools serving as temporary shelters. The individual place-name records give reference points with no declared CRS or campus footprint. Exposure was not evaluated."
+}

@@ -1,0 +1,13 @@
+policy,scenario,demand_multiplier,fleet_per_depot_day,stock_share,active_depots,minimum_fill,weighted_shortfall,truck_equivalents,transport_proxy_cny,analytic_fill_bound,max_constraint_residual
+Service-first,Baseline,1,12,0.55,Hengzhou|Nayang|Pingnan,0.9999998738,8.963518311e-11,88.38426424,5525.427722,1,9.062339101e-09
+Service-first,Higher demand,1.15,12,0.55,Hengzhou|Nayang|Pingnan,0.8876988899,0.04480722858,97.08761187,6346.327864,0.8876988899,5.169042278e-15
+Service-first,Two depots,1,12,0.55,Hengzhou|Nayang,0.6805691489,0.1804716206,72,4792.643864,0.6805691489,1.421085472e-13
+Service-first,"Two depots, low stock",1,12,0.3,Hengzhou|Nayang,0.5999999635,0.4000000001,53.03055854,3517.667776,0.6,8.541100355e-09
+Coverage-first,Baseline,1,12,0.55,Hengzhou|Nayang|Pingnan,0.9999998028,8.963596837e-11,88.38426424,5525.427721,1,1.776356839e-15
+Coverage-first,Higher demand,1.15,12,0.55,Hengzhou|Nayang|Pingnan,0,0.03929892072,97.08761188,6576.466234,0.8876988899,3.552713679e-15
+Coverage-first,Two depots,1,12,0.55,Hengzhou|Nayang,0,0.1679169749,72,4719.653704,0.6805691489,3.552713679e-15
+Coverage-first,"Two depots, low stock",1,12,0.3,Hengzhou|Nayang,0,0.3751567557,53.03055855,3576.684967,0.6,8.881784197e-16
+Luancheng replaces Hengzhou,Baseline,1,12,0.55,Luancheng|Nayang|Pingnan,0.9999999935,8.963581877e-11,88.38426424,6631.147311,1,8.210133018e-09
+Luancheng replaces Hengzhou,Higher demand,1.15,12,0.55,Luancheng|Nayang|Pingnan,0.8876988373,0.04480722858,97.08761187,7710.8415,0.8876988899,7.530986168e-08
+Luancheng replaces Hengzhou,Two depots,1,12,0.55,Nayang,0.3402845745,0.5878113714,36,2508.377862,0.3402845745,4.97379915e-14
+Luancheng replaces Hengzhou,"Two depots, low stock",1,12,0.3,Nayang,0.3,0.7,26.51527928,1939.452457,0.3,7.105427358e-15

@@ -1,0 +1,11 @@
+{
+  "best_epoch": 49,
+  "cutoff": 0.47499999999999987,
+  "val_iou_floor": 0.8787025333213941,
+  "epochs": 55,
+  "area_loss_weight": 0.0,
+  "seed": 42,
+  "batch_size": 12,
+  "torch_version": "2.11.0+cu130",
+  "bfloat16": true
+}

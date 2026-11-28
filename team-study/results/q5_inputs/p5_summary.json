@@ -1,0 +1,212 @@
+{
+  "days": 3,
+  "trucks_per_warehouse_day": 12,
+  "open_cost": 40000.0,
+  "travel_cost_per_truck_km": 3.2,
+  "penalty": {
+    "water": 40.0,
+    "food": 60.0,
+    "tent": 150.0,
+    "medkit": 500.0
+  },
+  "service_floor": 0.0,
+  "commodities": [
+    {
+      "name": "water",
+      "truck_units": 0.000125,
+      "per_day": 15.0,
+      "once": 0.0,
+      "unit": "L"
+    },
+    {
+      "name": "food",
+      "truck_units": 0.000125,
+      "per_day": 0.5,
+      "once": 0.0,
+      "unit": "kg"
+    },
+    {
+      "name": "tent",
+      "truck_units": 0.0025,
+      "per_day": 0.0,
+      "once": 0.25,
+      "unit": "set"
+    },
+    {
+      "name": "medkit",
+      "truck_units": 0.0005,
+      "per_day": 0.0,
+      "once": 0.02,
+      "unit": "kit"
+    }
+  ],
+  "warehouses": [
+    {
+      "name": "Hengzhou",
+      "lon": 109.2576,
+      "lat": 22.6833
+    },
+    {
+      "name": "Luancheng",
+      "lon": 108.9153,
+      "lat": 22.8004
+    },
+    {
+      "name": "Nayang",
+      "lon": 109.325,
+      "lat": 22.7067
+    },
+    {
+      "name": "Pingnan",
+      "lon": 109.2091,
+      "lat": 22.5146
+    }
+  ],
+  "stock_share": 0.55,
+  "excluded_townships": [
+    "云表",
+    "云表镇",
+    "五里",
+    "五里镇"
+  ],
+  "bridges": [
+    {
+      "metric": "road_segments_crossing_waterway",
+      "value": 215
+    },
+    {
+      "metric": "flooded_waterway_crossings",
+      "value": 1
+    },
+    {
+      "metric": "flooded_road_segments_radius150m",
+      "value": 4811
+    },
+    {
+      "metric": "flooded_road_segments_radius25m",
+      "value": 588
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario": "S1",
+      "extent_km2": 38.881,
+      "demand_multiplier": 1.0,
+      "population_exposed": 13708.3,
+      "total_demand_units": 641137.2,
+      "unmet_units": 0.0,
+      "unmet_share": 0.0,
+      "unmet_by_commodity": "{\"water\": 0.0, \"food\": 0.0, \"tent\": 0.0, \"medkit\": 0.0}",
+      "warehouses_open": "Hengzhou|Nayang|Pingnan",
+      "open_cost": 120000.0,
+      "transport_cost": 3820.0,
+      "truck_loads": 88.4,
+      "objective": 123820.0,
+      "mean_service": 1.0,
+      "min_service": 1.0,
+      "isolated": "",
+      "n_isolated": 0
+    },
+    {
+      "scenario": "S2",
+      "extent_km2": 38.881,
+      "demand_multiplier": 1.0,
+      "population_exposed": 13708.3,
+      "total_demand_units": 641137.2,
+      "unmet_units": 0.0,
+      "unmet_share": 0.0,
+      "unmet_by_commodity": "{\"water\": 0.0, \"food\": 0.0, \"tent\": 0.0, \"medkit\": 0.0}",
+      "warehouses_open": "Hengzhou|Nayang|Pingnan",
+      "open_cost": 120000.0,
+      "transport_cost": 5667.0,
+      "truck_loads": 88.4,
+      "objective": 125667.0,
+      "mean_service": 1.0,
+      "min_service": 1.0,
+      "isolated": "",
+      "n_isolated": 0
+    },
+    {
+      "scenario": "S3",
+      "extent_km2": 38.881,
+      "demand_multiplier": 1.0,
+      "population_exposed": 13708.3,
+      "total_demand_units": 641137.2,
+      "unmet_units": 65959.7,
+      "unmet_share": 0.1029,
+      "unmet_by_commodity": "{\"water\": 62532.6, \"food\": 0.0, \"tent\": 3427.1, \"medkit\": 0.0}",
+      "warehouses_open": "Hengzhou|Nayang",
+      "open_cost": 80000.0,
+      "transport_cost": 4414.0,
+      "truck_loads": 72.0,
+      "objective": 3099779.0,
+      "mean_service": 0.8527,
+      "min_service": 0.0325,
+      "isolated": "",
+      "n_isolated": 0
+    },
+    {
+      "scenario": "S4",
+      "extent_km2": 38.881,
+      "demand_multiplier": 1.0,
+      "population_exposed": 13708.3,
+      "total_demand_units": 641137.2,
+      "unmet_units": 256454.9,
+      "unmet_share": 0.4,
+      "unmet_by_commodity": "{\"water\": 246749.4, \"food\": 8225.0, \"tent\": 1370.8, \"medkit\": 109.7}",
+      "warehouses_open": "Hengzhou|Nayang",
+      "open_cost": 80000.0,
+      "transport_cost": 2500.0,
+      "truck_loads": 53.0,
+      "objective": 10706432.0,
+      "mean_service": 0.3529,
+      "min_service": 0.0,
+      "isolated": "",
+      "n_isolated": 0
+    }
+  ],
+  "fleet_sensitivity": [
+    {
+      "fleet_per_warehouse_day": 4,
+      "unmet_share": 0.4023,
+      "objective": 10857140.0,
+      "warehouses_open": "Hengzhou|Luancheng|Nayang|Pingnan",
+      "truck_loads": 48.0
+    },
+    {
+      "fleet_per_warehouse_day": 6,
+      "unmet_share": 0.1029,
+      "objective": 3178537.0,
+      "warehouses_open": "Hengzhou|Luancheng|Nayang|Pingnan",
+      "truck_loads": 72.0
+    },
+    {
+      "fleet_per_warehouse_day": 9,
+      "unmet_share": 0.0,
+      "objective": 163964.0,
+      "warehouses_open": "Hengzhou|Luancheng|Nayang|Pingnan",
+      "truck_loads": 88.4
+    },
+    {
+      "fleet_per_warehouse_day": 12,
+      "unmet_share": 0.0,
+      "objective": 123820.0,
+      "warehouses_open": "Hengzhou|Nayang|Pingnan",
+      "truck_loads": 88.4
+    },
+    {
+      "fleet_per_warehouse_day": 18,
+      "unmet_share": 0.0,
+      "objective": 84074.0,
+      "warehouses_open": "Hengzhou|Nayang",
+      "truck_loads": 88.4
+    },
+    {
+      "fleet_per_warehouse_day": 24,
+      "unmet_share": 0.0,
+      "objective": 84072.0,
+      "warehouses_open": "Hengzhou|Nayang",
+      "truck_loads": 88.4
+    }
+  ]
+}

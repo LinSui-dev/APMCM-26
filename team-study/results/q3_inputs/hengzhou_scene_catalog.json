@@ -1,0 +1,1960 @@
+{
+  "requested_at_utc": "2026-11-27T16:40:19.319812+00:00",
+  "bbox_wgs84": [
+    108.993402,
+    22.444138,
+    109.55471,
+    22.90603
+  ],
+  "windows_utc": {
+    "event": "2026-07-05T00:00:00Z/2026-07-10T23:59:59Z",
+    "extended": "2026-07-04T00:00:00Z/2026-07-16T23:59:59Z"
+  },
+  "notes": [
+    "Bounding-box search returns intersecting products, as defined by each catalogue.",
+    "Cloud percentages are supplied by the catalogues for the tile footprints."
+  ],
+  "queries": [
+    {
+      "source": "cdse_s1_grd",
+      "collection": "sentinel-1-grd",
+      "window": "event",
+      "query": "https://stac.dataspace.copernicus.eu/v1/search?bbox=108.993402%2C22.444138%2C109.55471%2C22.90603&datetime=2026-07-05T00%3A00%3A00Z%2F2026-07-10T23%3A59%3A59Z&collections=sentinel-1-grd&limit=100",
+      "products": []
+    },
+    {
+      "source": "cdse_s1_grd",
+      "collection": "sentinel-1-grd",
+      "window": "extended",
+      "query": "https://stac.dataspace.copernicus.eu/v1/search?bbox=108.993402%2C22.444138%2C109.55471%2C22.90603&datetime=2026-07-04T00%3A00%3A00Z%2F2026-07-16T23%3A59%3A59Z&collections=sentinel-1-grd&limit=100",
+      "products": [
+        {
+          "id": "S1D_IW_GRDH_1SDV_20260716T104923_20260716T104948_003698_0069DD_7450_COG",
+          "datetime": "2026-07-16T10:49:23.880705Z",
+          "platform": "sentinel-1d",
+          "relative_orbit": 157,
+          "orbit_state": "ascending",
+          "polarizations": [
+            "VV",
+            "VH"
+          ],
+          "tile_cloud_percent": null,
+          "bbox": [
+            107.838173,
+            21.26358,
+            110.573662,
+            23.196732
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  107.838173,
+                  22.773909
+                ],
+                [
+                  108.154503,
+                  21.26358
+                ],
+                [
+                  110.573662,
+                  21.689678
+                ],
+                [
+                  110.283943,
+                  23.196732
+                ],
+                [
+                  107.838173,
+                  22.773909
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20260716T104923_20260716T104948_003698_0069DD_7450_COG"
+        },
+        {
+          "id": "S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_6EFD_COG",
+          "datetime": "2026-07-04T10:49:23.009215Z",
+          "platform": "sentinel-1d",
+          "relative_orbit": 157,
+          "orbit_state": "ascending",
+          "polarizations": [
+            "VV",
+            "VH"
+          ],
+          "tile_cloud_percent": null,
+          "bbox": [
+            107.837486,
+            21.263527,
+            110.573151,
+            23.196648
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  107.837486,
+                  22.773762
+                ],
+                [
+                  108.153816,
+                  21.263527
+                ],
+                [
+                  110.573151,
+                  21.689686
+                ],
+                [
+                  110.283432,
+                  23.196648
+                ],
+                [
+                  107.837486,
+                  22.773762
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-1-grd/items/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_6EFD_COG"
+        }
+      ]
+    },
+    {
+      "source": "cdse_s2_l2a",
+      "collection": "sentinel-2-l2a",
+      "window": "event",
+      "query": "https://stac.dataspace.copernicus.eu/v1/search?bbox=108.993402%2C22.444138%2C109.55471%2C22.90603&datetime=2026-07-05T00%3A00%3A00Z%2F2026-07-10T23%3A59%3A59Z&collections=sentinel-2-l2a&limit=100",
+      "products": [
+        {
+          "id": "S2C_MSIL2A_20260710T030521_N0512_R075_T49QCF_20260710T081800",
+          "datetime": "2026-07-10T03:05:21.025000Z",
+          "platform": "sentinel-2c",
+          "relative_orbit": 75,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 67.68,
+          "bbox": [
+            109.16941960289533,
+            22.50794360576661,
+            110.12295965758204,
+            23.508050282732817
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.16941960289532,
+                  22.50794360576661
+                ],
+                [
+                  110.12295965758204,
+                  22.51629709080676
+                ],
+                [
+                  110.11652430189423,
+                  23.508050282732817
+                ],
+                [
+                  109.4044638717707,
+                  23.501553545081208
+                ],
+                [
+                  109.16941960289532,
+                  22.50794360576661
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20260710T030521_N0512_R075_T49QCF_20260710T081800"
+        },
+        {
+          "id": "S2C_MSIL2A_20260710T030521_N0512_R075_T49QCE_20260710T081800",
+          "datetime": "2026-07-10T03:05:21.025000Z",
+          "platform": "sentinel-2c",
+          "relative_orbit": 75,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 81.02,
+          "bbox": [
+            109.0618892035609,
+            21.603835506172878,
+            110.12851629352538,
+            22.60463866037775
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.0618892035609,
+                  22.050707865619742
+                ],
+                [
+                  109.0679963861181,
+                  21.603835506172878
+                ],
+                [
+                  110.12851629352538,
+                  21.61277258045447
+                ],
+                [
+                  110.12240084614325,
+                  22.60463866037775
+                ],
+                [
+                  109.19031878637857,
+                  22.59644288422155
+                ],
+                [
+                  109.16248924838365,
+                  22.47859646049595
+                ],
+                [
+                  109.12750632206289,
+                  22.33041305232616
+                ],
+                [
+                  109.09274332086112,
+                  22.182146846248827
+                ],
+                [
+                  109.0618892035609,
+                  22.050707865619742
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20260710T030521_N0512_R075_T49QCE_20260710T081800"
+        },
+        {
+          "id": "S2B_MSIL2A_20260708T031539_N0512_R118_T49QCF_20260708T070659",
+          "datetime": "2026-07-08T03:15:39.024000Z",
+          "platform": "sentinel-2b",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 100.0,
+          "bbox": [
+            109.04142756505367,
+            22.50694723685017,
+            109.84479874825206,
+            23.505571097595475
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.84479874825207,
+                  23.505571097595475
+                ],
+                [
+                  109.04142756505367,
+                  23.498241253675907
+                ],
+                [
+                  109.05568531516938,
+                  22.506947236850166
+                ],
+                [
+                  109.587818894706,
+                  22.511608991617752
+                ],
+                [
+                  109.84479874825207,
+                  23.505571097595475
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260708T031539_N0512_R118_T49QCF_20260708T070659"
+        },
+        {
+          "id": "S2B_MSIL2A_20260708T031539_N0512_R118_T49QCE_20260708T070659",
+          "datetime": "2026-07-08T03:15:39.024000Z",
+          "platform": "sentinel-2b",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 100.0,
+          "bbox": [
+            109.0544472417316,
+            21.603835506172878,
+            109.61063020434482,
+            22.60013867287176
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.61063020434483,
+                  22.600138672871758
+                ],
+                [
+                  109.0544472417316,
+                  22.595248168848308
+                ],
+                [
+                  109.0679963861181,
+                  21.603835506172874
+                ],
+                [
+                  109.3563465980293,
+                  21.606265453262942
+                ],
+                [
+                  109.61063020434483,
+                  22.600138672871758
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260708T031539_N0512_R118_T49QCE_20260708T070659"
+        },
+        {
+          "id": "S2B_MSIL2A_20260708T031539_N0512_R118_T49QBF_20260708T070659",
+          "datetime": "2026-07-08T03:15:39.024000Z",
+          "platform": "sentinel-2b",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 99.94,
+          "bbox": [
+            108.06277765081033,
+            22.492285747429843,
+            109.15072331054475,
+            23.499415707380248
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  108.06277765081033,
+                  23.48285986333203
+                ],
+                [
+                  108.08413906563153,
+                  22.492285747429843
+                ],
+                [
+                  109.15072331054475,
+                  22.50806671590913
+                ],
+                [
+                  109.13716147434413,
+                  23.499415707380248
+                ],
+                [
+                  108.06277765081033,
+                  23.48285986333203
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260708T031539_N0512_R118_T49QBF_20260708T070659"
+        },
+        {
+          "id": "S2B_MSIL2A_20260708T031539_N0512_R118_T49QBE_20260708T070659",
+          "datetime": "2026-07-08T03:15:39.024000Z",
+          "platform": "sentinel-2b",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 100.0,
+          "bbox": [
+            108.08228412671352,
+            21.58982119373105,
+            109.16243346646976,
+            22.596372513251808
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  108.08228412671352,
+                  22.580522966551186
+                ],
+                [
+                  108.1025842662889,
+                  21.58982119373105
+                ],
+                [
+                  109.16243346646976,
+                  21.60490556486528
+                ],
+                [
+                  109.1495456677435,
+                  22.596372513251808
+                ],
+                [
+                  108.08228412671352,
+                  22.580522966551186
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260708T031539_N0512_R118_T49QBE_20260708T070659"
+        },
+        {
+          "id": "S2B_MSIL2A_20260708T031539_N0512_R118_T48QZL_20260708T070659",
+          "datetime": "2026-07-08T03:15:39.024000Z",
+          "platform": "sentinel-2b",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 99.94,
+          "bbox": [
+            107.91547256514937,
+            22.46947930559413,
+            109.01001413703264,
+            23.482867240428334
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  107.93683114473977,
+                  23.482867240428334
+                ],
+                [
+                  107.91547256514937,
+                  22.492292779289627
+                ],
+                [
+                  108.98089434418233,
+                  22.46947930559413
+                ],
+                [
+                  109.01001413703264,
+                  23.458933908311867
+                ],
+                [
+                  107.93683114473977,
+                  23.482867240428334
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260708T031539_N0512_R118_T48QZL_20260708T070659"
+        },
+        {
+          "id": "S2A_MSIL2A_20260705T032151_N0512_R118_T49QCF_20260705T075409",
+          "datetime": "2026-07-05T03:21:51.024000Z",
+          "platform": "sentinel-2a",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 100.0,
+          "bbox": [
+            109.04142756505367,
+            22.50694723685017,
+            109.84606723499743,
+            23.505582671087346
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.84606723499743,
+                  23.505582671087346
+                ],
+                [
+                  109.04142756505367,
+                  23.498241253675907
+                ],
+                [
+                  109.05568531516938,
+                  22.506947236850166
+                ],
+                [
+                  109.58874588335986,
+                  22.51161711249932
+                ],
+                [
+                  109.84606723499743,
+                  23.505582671087346
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260705T032151_N0512_R118_T49QCF_20260705T075409"
+        },
+        {
+          "id": "S2A_MSIL2A_20260705T032151_N0512_R118_T49QCE_20260705T075409",
+          "datetime": "2026-07-05T03:21:51.024000Z",
+          "platform": "sentinel-2a",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 100.0,
+          "bbox": [
+            109.0544472417316,
+            21.603835506172878,
+            109.61110492273166,
+            22.60014284705964
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.61110492273166,
+                  22.60014284705964
+                ],
+                [
+                  109.0544472417316,
+                  22.595248168848308
+                ],
+                [
+                  109.0679963861181,
+                  21.603835506172874
+                ],
+                [
+                  109.3578185488009,
+                  21.60627785749345
+                ],
+                [
+                  109.61110492273166,
+                  22.60014284705964
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260705T032151_N0512_R118_T49QCE_20260705T075409"
+        },
+        {
+          "id": "S2A_MSIL2A_20260705T032151_N0512_R118_T49QBF_20260705T075409",
+          "datetime": "2026-07-05T03:21:51.024000Z",
+          "platform": "sentinel-2a",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 99.98,
+          "bbox": [
+            108.06277765081033,
+            22.492285747429843,
+            109.15072331054475,
+            23.499415707380248
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  108.06277765081033,
+                  23.48285986333203
+                ],
+                [
+                  108.08413906563153,
+                  22.492285747429843
+                ],
+                [
+                  109.15072331054475,
+                  22.50806671590913
+                ],
+                [
+                  109.13716147434413,
+                  23.499415707380248
+                ],
+                [
+                  108.06277765081033,
+                  23.48285986333203
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260705T032151_N0512_R118_T49QBF_20260705T075409"
+        },
+        {
+          "id": "S2A_MSIL2A_20260705T032151_N0512_R118_T49QBE_20260705T075409",
+          "datetime": "2026-07-05T03:21:51.024000Z",
+          "platform": "sentinel-2a",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 100.0,
+          "bbox": [
+            108.08228412671352,
+            21.58982119373105,
+            109.16243346646976,
+            22.596372513251808
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  108.08228412671352,
+                  22.580522966551186
+                ],
+                [
+                  108.1025842662889,
+                  21.58982119373105
+                ],
+                [
+                  109.16243346646976,
+                  21.60490556486528
+                ],
+                [
+                  109.1495456677435,
+                  22.596372513251808
+                ],
+                [
+                  108.08228412671352,
+                  22.580522966551186
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260705T032151_N0512_R118_T49QBE_20260705T075409"
+        },
+        {
+          "id": "S2A_MSIL2A_20260705T032151_N0512_R118_T48QZL_20260705T075409",
+          "datetime": "2026-07-05T03:21:51.024000Z",
+          "platform": "sentinel-2a",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 99.98,
+          "bbox": [
+            107.91547256514937,
+            22.46947930559413,
+            109.01001413703264,
+            23.482867240428334
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  107.93683114473977,
+                  23.482867240428334
+                ],
+                [
+                  107.91547256514937,
+                  22.492292779289627
+                ],
+                [
+                  108.98089434418233,
+                  22.46947930559413
+                ],
+                [
+                  109.01001413703264,
+                  23.458933908311867
+                ],
+                [
+                  107.93683114473977,
+                  23.482867240428334
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260705T032151_N0512_R118_T48QZL_20260705T075409"
+        },
+        {
+          "id": "S2B_MSIL2A_20260705T030519_N0512_R075_T49QCF_20260705T065828",
+          "datetime": "2026-07-05T03:05:19.024000Z",
+          "platform": "sentinel-2b",
+          "relative_orbit": 75,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 100.0,
+          "bbox": [
+            109.17940155769296,
+            22.508031052654303,
+            110.12295965758204,
+            23.508050282732817
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.17940155769296,
+                  22.5080310526543
+                ],
+                [
+                  110.12295965758204,
+                  22.51629709080676
+                ],
+                [
+                  110.11652430189423,
+                  23.508050282732817
+                ],
+                [
+                  109.41449913114586,
+                  23.501645105354275
+                ],
+                [
+                  109.17940155769296,
+                  22.5080310526543
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260705T030519_N0512_R075_T49QCF_20260705T065828"
+        },
+        {
+          "id": "S2B_MSIL2A_20260705T030519_N0512_R075_T49QCE_20260705T065828",
+          "datetime": "2026-07-05T03:05:19.024000Z",
+          "platform": "sentinel-2b",
+          "relative_orbit": 75,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 100.0,
+          "bbox": [
+            109.0624441460874,
+            21.603835506172878,
+            110.12851629352538,
+            22.60463866037775
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.0624441460874,
+                  22.010101829390173
+                ],
+                [
+                  109.0679963861181,
+                  21.603835506172878
+                ],
+                [
+                  110.12851629352538,
+                  21.61277258045447
+                ],
+                [
+                  110.12240084614325,
+                  22.60463866037775
+                ],
+                [
+                  109.20024152623574,
+                  22.596530134645345
+                ],
+                [
+                  109.17552829196704,
+                  22.49158282911948
+                ],
+                [
+                  109.14052495234418,
+                  22.34322763969193
+                ],
+                [
+                  109.10581137699648,
+                  22.19479395645256
+                ],
+                [
+                  109.07096183077043,
+                  22.046433568587897
+                ],
+                [
+                  109.0624441460874,
+                  22.010101829390173
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260705T030519_N0512_R075_T49QCE_20260705T065828"
+        }
+      ]
+    },
+    {
+      "source": "cdse_s2_l2a",
+      "collection": "sentinel-2-l2a",
+      "window": "extended",
+      "query": "https://stac.dataspace.copernicus.eu/v1/search?bbox=108.993402%2C22.444138%2C109.55471%2C22.90603&datetime=2026-07-04T00%3A00%3A00Z%2F2026-07-16T23%3A59%3A59Z&collections=sentinel-2-l2a&limit=100",
+      "products": [
+        {
+          "id": "S2B_MSIL2A_20260715T030519_N0512_R075_T49QCF_20260715T065520",
+          "datetime": "2026-07-15T03:05:19.024000Z",
+          "platform": "sentinel-2b",
+          "relative_orbit": 75,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 99.92,
+          "bbox": [
+            109.17236958971476,
+            22.50796944911807,
+            110.12295965758204,
+            23.508050282732817
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.17236958971476,
+                  22.507969449118068
+                ],
+                [
+                  110.12295965758204,
+                  22.51629709080676
+                ],
+                [
+                  110.11652430189423,
+                  23.508050282732817
+                ],
+                [
+                  109.40742490356402,
+                  23.501580561112323
+                ],
+                [
+                  109.17236958971476,
+                  22.507969449118068
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260715T030519_N0512_R075_T49QCF_20260715T065520"
+        },
+        {
+          "id": "S2B_MSIL2A_20260715T030519_N0512_R075_T49QCE_20260715T065520",
+          "datetime": "2026-07-15T03:05:19.024000Z",
+          "platform": "sentinel-2b",
+          "relative_orbit": 75,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 99.92,
+          "bbox": [
+            109.06204627126613,
+            21.603835506172878,
+            110.12851629352538,
+            22.60463866037775
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.06204627126613,
+                  22.039214969284078
+                ],
+                [
+                  109.0679963861181,
+                  21.603835506172878
+                ],
+                [
+                  110.12851629352538,
+                  21.61277258045447
+                ],
+                [
+                  110.12240084614325,
+                  22.60463866037775
+                ],
+                [
+                  109.19317712536929,
+                  22.596468017530682
+                ],
+                [
+                  109.17033941581448,
+                  22.49933471760605
+                ],
+                [
+                  109.13532607511424,
+                  22.35111402883632
+                ],
+                [
+                  109.10053030132865,
+                  22.202864641767707
+                ],
+                [
+                  109.06566984330857,
+                  22.054646444526504
+                ],
+                [
+                  109.06204627126613,
+                  22.039214969284078
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260715T030519_N0512_R075_T49QCE_20260715T065520"
+        },
+        {
+          "id": "S2C_MSIL2A_20260713T031521_N0512_R118_T49QCF_20260713T082817",
+          "datetime": "2026-07-13T03:15:21.025000Z",
+          "platform": "sentinel-2c",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 24.1,
+          "bbox": [
+            109.04142756505367,
+            22.50694723685017,
+            109.83574694956134,
+            23.505488510277207
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.83574694956133,
+                  23.505488510277207
+                ],
+                [
+                  109.04142756505367,
+                  23.498241253675907
+                ],
+                [
+                  109.05568531516938,
+                  22.506947236850166
+                ],
+                [
+                  109.57844178642354,
+                  22.5115268434863
+                ],
+                [
+                  109.83574694956133,
+                  23.505488510277207
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20260713T031521_N0512_R118_T49QCF_20260713T082817"
+        },
+        {
+          "id": "S2C_MSIL2A_20260713T031521_N0512_R118_T49QCE_20260713T082817",
+          "datetime": "2026-07-13T03:15:21.025000Z",
+          "platform": "sentinel-2c",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 42.58,
+          "bbox": [
+            109.0544472417316,
+            21.603835506172878,
+            109.60120696054432,
+            22.60005581450533
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.60120696054432,
+                  22.60005581450533
+                ],
+                [
+                  109.0544472417316,
+                  22.595248168848308
+                ],
+                [
+                  109.0679963861181,
+                  21.603835506172874
+                ],
+                [
+                  109.34718026259672,
+                  21.60618820792311
+                ],
+                [
+                  109.60120696054432,
+                  22.60005581450533
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20260713T031521_N0512_R118_T49QCE_20260713T082817"
+        },
+        {
+          "id": "S2C_MSIL2A_20260713T031521_N0512_R118_T49QBF_20260713T082817",
+          "datetime": "2026-07-13T03:15:21.025000Z",
+          "platform": "sentinel-2c",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 10.98,
+          "bbox": [
+            108.06277765081033,
+            22.492285747429843,
+            109.15072331054475,
+            23.499415707380248
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  108.06277765081033,
+                  23.48285986333203
+                ],
+                [
+                  108.08413906563153,
+                  22.492285747429843
+                ],
+                [
+                  109.15072331054475,
+                  22.50806671590913
+                ],
+                [
+                  109.13716147434413,
+                  23.499415707380248
+                ],
+                [
+                  108.06277765081033,
+                  23.48285986333203
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20260713T031521_N0512_R118_T49QBF_20260713T082817"
+        },
+        {
+          "id": "S2C_MSIL2A_20260713T031521_N0512_R118_T49QBE_20260713T082817",
+          "datetime": "2026-07-13T03:15:21.025000Z",
+          "platform": "sentinel-2c",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 48.89,
+          "bbox": [
+            108.08228412671352,
+            21.58982119373105,
+            109.16243346646976,
+            22.596372513251808
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  108.08228412671352,
+                  22.580522966551186
+                ],
+                [
+                  108.1025842662889,
+                  21.58982119373105
+                ],
+                [
+                  109.16243346646976,
+                  21.60490556486528
+                ],
+                [
+                  109.1495456677435,
+                  22.596372513251808
+                ],
+                [
+                  108.08228412671352,
+                  22.580522966551186
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20260713T031521_N0512_R118_T49QBE_20260713T082817"
+        },
+        {
+          "id": "S2C_MSIL2A_20260713T031521_N0512_R118_T48QZL_20260713T082817",
+          "datetime": "2026-07-13T03:15:21.025000Z",
+          "platform": "sentinel-2c",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 11.37,
+          "bbox": [
+            107.91547256514937,
+            22.46947930559413,
+            109.01001413703264,
+            23.482867240428334
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  107.93683114473977,
+                  23.482867240428334
+                ],
+                [
+                  107.91547256514937,
+                  22.492292779289627
+                ],
+                [
+                  108.98089434418233,
+                  22.46947930559413
+                ],
+                [
+                  109.01001413703264,
+                  23.458933908311867
+                ],
+                [
+                  107.93683114473977,
+                  23.482867240428334
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20260713T031521_N0512_R118_T48QZL_20260713T082817"
+        },
+        {
+          "id": "S2A_MSIL2A_20260712T031151_N0512_R075_T49QCF_20260712T063916",
+          "datetime": "2026-07-12T03:11:51.024000Z",
+          "platform": "sentinel-2a",
+          "relative_orbit": 75,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 21.95,
+          "bbox": [
+            109.18007063458012,
+            22.508036914100543,
+            110.12295965758204,
+            23.508050282732817
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.1800706345801,
+                  22.50803691410054
+                ],
+                [
+                  110.12295965758204,
+                  22.51629709080676
+                ],
+                [
+                  110.11652430189423,
+                  23.508050282732817
+                ],
+                [
+                  109.41527634130911,
+                  23.501652196508786
+                ],
+                [
+                  109.1800706345801,
+                  22.50803691410054
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260712T031151_N0512_R075_T49QCF_20260712T063916"
+        },
+        {
+          "id": "S2A_MSIL2A_20260712T031151_N0512_R075_T49QCE_20260712T063916",
+          "datetime": "2026-07-12T03:11:51.024000Z",
+          "platform": "sentinel-2a",
+          "relative_orbit": 75,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 24.18,
+          "bbox": [
+            109.06248909690522,
+            21.603835506172878,
+            110.12851629352538,
+            22.60463866037775
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.06248909690522,
+                  22.006812705832225
+                ],
+                [
+                  109.0679963861181,
+                  21.603835506172878
+                ],
+                [
+                  110.12851629352538,
+                  21.61277258045447
+                ],
+                [
+                  110.12240084614325,
+                  22.60463866037775
+                ],
+                [
+                  109.20090594268426,
+                  22.596535976843924
+                ],
+                [
+                  109.18606015575982,
+                  22.53353247718009
+                ],
+                [
+                  109.15119413974956,
+                  22.385118491512287
+                ],
+                [
+                  109.11637425138076,
+                  22.23664709693556
+                ],
+                [
+                  109.08158671290676,
+                  22.0881891015806
+                ],
+                [
+                  109.06248909690522,
+                  22.006812705832225
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260712T031151_N0512_R075_T49QCE_20260712T063916"
+        },
+        {
+          "id": "S2C_MSIL2A_20260710T030521_N0512_R075_T49QCF_20260710T081800",
+          "datetime": "2026-07-10T03:05:21.025000Z",
+          "platform": "sentinel-2c",
+          "relative_orbit": 75,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 67.68,
+          "bbox": [
+            109.16941960289533,
+            22.50794360576661,
+            110.12295965758204,
+            23.508050282732817
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.16941960289532,
+                  22.50794360576661
+                ],
+                [
+                  110.12295965758204,
+                  22.51629709080676
+                ],
+                [
+                  110.11652430189423,
+                  23.508050282732817
+                ],
+                [
+                  109.4044638717707,
+                  23.501553545081208
+                ],
+                [
+                  109.16941960289532,
+                  22.50794360576661
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20260710T030521_N0512_R075_T49QCF_20260710T081800"
+        },
+        {
+          "id": "S2C_MSIL2A_20260710T030521_N0512_R075_T49QCE_20260710T081800",
+          "datetime": "2026-07-10T03:05:21.025000Z",
+          "platform": "sentinel-2c",
+          "relative_orbit": 75,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 81.02,
+          "bbox": [
+            109.0618892035609,
+            21.603835506172878,
+            110.12851629352538,
+            22.60463866037775
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.0618892035609,
+                  22.050707865619742
+                ],
+                [
+                  109.0679963861181,
+                  21.603835506172878
+                ],
+                [
+                  110.12851629352538,
+                  21.61277258045447
+                ],
+                [
+                  110.12240084614325,
+                  22.60463866037775
+                ],
+                [
+                  109.19031878637857,
+                  22.59644288422155
+                ],
+                [
+                  109.16248924838365,
+                  22.47859646049595
+                ],
+                [
+                  109.12750632206289,
+                  22.33041305232616
+                ],
+                [
+                  109.09274332086112,
+                  22.182146846248827
+                ],
+                [
+                  109.0618892035609,
+                  22.050707865619742
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20260710T030521_N0512_R075_T49QCE_20260710T081800"
+        },
+        {
+          "id": "S2B_MSIL2A_20260708T031539_N0512_R118_T49QCF_20260708T070659",
+          "datetime": "2026-07-08T03:15:39.024000Z",
+          "platform": "sentinel-2b",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 100.0,
+          "bbox": [
+            109.04142756505367,
+            22.50694723685017,
+            109.84479874825206,
+            23.505571097595475
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.84479874825207,
+                  23.505571097595475
+                ],
+                [
+                  109.04142756505367,
+                  23.498241253675907
+                ],
+                [
+                  109.05568531516938,
+                  22.506947236850166
+                ],
+                [
+                  109.587818894706,
+                  22.511608991617752
+                ],
+                [
+                  109.84479874825207,
+                  23.505571097595475
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260708T031539_N0512_R118_T49QCF_20260708T070659"
+        },
+        {
+          "id": "S2B_MSIL2A_20260708T031539_N0512_R118_T49QCE_20260708T070659",
+          "datetime": "2026-07-08T03:15:39.024000Z",
+          "platform": "sentinel-2b",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 100.0,
+          "bbox": [
+            109.0544472417316,
+            21.603835506172878,
+            109.61063020434482,
+            22.60013867287176
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.61063020434483,
+                  22.600138672871758
+                ],
+                [
+                  109.0544472417316,
+                  22.595248168848308
+                ],
+                [
+                  109.0679963861181,
+                  21.603835506172874
+                ],
+                [
+                  109.3563465980293,
+                  21.606265453262942
+                ],
+                [
+                  109.61063020434483,
+                  22.600138672871758
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260708T031539_N0512_R118_T49QCE_20260708T070659"
+        },
+        {
+          "id": "S2B_MSIL2A_20260708T031539_N0512_R118_T49QBF_20260708T070659",
+          "datetime": "2026-07-08T03:15:39.024000Z",
+          "platform": "sentinel-2b",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 99.94,
+          "bbox": [
+            108.06277765081033,
+            22.492285747429843,
+            109.15072331054475,
+            23.499415707380248
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  108.06277765081033,
+                  23.48285986333203
+                ],
+                [
+                  108.08413906563153,
+                  22.492285747429843
+                ],
+                [
+                  109.15072331054475,
+                  22.50806671590913
+                ],
+                [
+                  109.13716147434413,
+                  23.499415707380248
+                ],
+                [
+                  108.06277765081033,
+                  23.48285986333203
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260708T031539_N0512_R118_T49QBF_20260708T070659"
+        },
+        {
+          "id": "S2B_MSIL2A_20260708T031539_N0512_R118_T49QBE_20260708T070659",
+          "datetime": "2026-07-08T03:15:39.024000Z",
+          "platform": "sentinel-2b",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 100.0,
+          "bbox": [
+            108.08228412671352,
+            21.58982119373105,
+            109.16243346646976,
+            22.596372513251808
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  108.08228412671352,
+                  22.580522966551186
+                ],
+                [
+                  108.1025842662889,
+                  21.58982119373105
+                ],
+                [
+                  109.16243346646976,
+                  21.60490556486528
+                ],
+                [
+                  109.1495456677435,
+                  22.596372513251808
+                ],
+                [
+                  108.08228412671352,
+                  22.580522966551186
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260708T031539_N0512_R118_T49QBE_20260708T070659"
+        },
+        {
+          "id": "S2B_MSIL2A_20260708T031539_N0512_R118_T48QZL_20260708T070659",
+          "datetime": "2026-07-08T03:15:39.024000Z",
+          "platform": "sentinel-2b",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 99.94,
+          "bbox": [
+            107.91547256514937,
+            22.46947930559413,
+            109.01001413703264,
+            23.482867240428334
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  107.93683114473977,
+                  23.482867240428334
+                ],
+                [
+                  107.91547256514937,
+                  22.492292779289627
+                ],
+                [
+                  108.98089434418233,
+                  22.46947930559413
+                ],
+                [
+                  109.01001413703264,
+                  23.458933908311867
+                ],
+                [
+                  107.93683114473977,
+                  23.482867240428334
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260708T031539_N0512_R118_T48QZL_20260708T070659"
+        },
+        {
+          "id": "S2A_MSIL2A_20260705T032151_N0512_R118_T49QCF_20260705T075409",
+          "datetime": "2026-07-05T03:21:51.024000Z",
+          "platform": "sentinel-2a",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 100.0,
+          "bbox": [
+            109.04142756505367,
+            22.50694723685017,
+            109.84606723499743,
+            23.505582671087346
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.84606723499743,
+                  23.505582671087346
+                ],
+                [
+                  109.04142756505367,
+                  23.498241253675907
+                ],
+                [
+                  109.05568531516938,
+                  22.506947236850166
+                ],
+                [
+                  109.58874588335986,
+                  22.51161711249932
+                ],
+                [
+                  109.84606723499743,
+                  23.505582671087346
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260705T032151_N0512_R118_T49QCF_20260705T075409"
+        },
+        {
+          "id": "S2A_MSIL2A_20260705T032151_N0512_R118_T49QCE_20260705T075409",
+          "datetime": "2026-07-05T03:21:51.024000Z",
+          "platform": "sentinel-2a",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 100.0,
+          "bbox": [
+            109.0544472417316,
+            21.603835506172878,
+            109.61110492273166,
+            22.60014284705964
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.61110492273166,
+                  22.60014284705964
+                ],
+                [
+                  109.0544472417316,
+                  22.595248168848308
+                ],
+                [
+                  109.0679963861181,
+                  21.603835506172874
+                ],
+                [
+                  109.3578185488009,
+                  21.60627785749345
+                ],
+                [
+                  109.61110492273166,
+                  22.60014284705964
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260705T032151_N0512_R118_T49QCE_20260705T075409"
+        },
+        {
+          "id": "S2A_MSIL2A_20260705T032151_N0512_R118_T49QBF_20260705T075409",
+          "datetime": "2026-07-05T03:21:51.024000Z",
+          "platform": "sentinel-2a",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 99.98,
+          "bbox": [
+            108.06277765081033,
+            22.492285747429843,
+            109.15072331054475,
+            23.499415707380248
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  108.06277765081033,
+                  23.48285986333203
+                ],
+                [
+                  108.08413906563153,
+                  22.492285747429843
+                ],
+                [
+                  109.15072331054475,
+                  22.50806671590913
+                ],
+                [
+                  109.13716147434413,
+                  23.499415707380248
+                ],
+                [
+                  108.06277765081033,
+                  23.48285986333203
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260705T032151_N0512_R118_T49QBF_20260705T075409"
+        },
+        {
+          "id": "S2A_MSIL2A_20260705T032151_N0512_R118_T49QBE_20260705T075409",
+          "datetime": "2026-07-05T03:21:51.024000Z",
+          "platform": "sentinel-2a",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 100.0,
+          "bbox": [
+            108.08228412671352,
+            21.58982119373105,
+            109.16243346646976,
+            22.596372513251808
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  108.08228412671352,
+                  22.580522966551186
+                ],
+                [
+                  108.1025842662889,
+                  21.58982119373105
+                ],
+                [
+                  109.16243346646976,
+                  21.60490556486528
+                ],
+                [
+                  109.1495456677435,
+                  22.596372513251808
+                ],
+                [
+                  108.08228412671352,
+                  22.580522966551186
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260705T032151_N0512_R118_T49QBE_20260705T075409"
+        },
+        {
+          "id": "S2A_MSIL2A_20260705T032151_N0512_R118_T48QZL_20260705T075409",
+          "datetime": "2026-07-05T03:21:51.024000Z",
+          "platform": "sentinel-2a",
+          "relative_orbit": 118,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 99.98,
+          "bbox": [
+            107.91547256514937,
+            22.46947930559413,
+            109.01001413703264,
+            23.482867240428334
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  107.93683114473977,
+                  23.482867240428334
+                ],
+                [
+                  107.91547256514937,
+                  22.492292779289627
+                ],
+                [
+                  108.98089434418233,
+                  22.46947930559413
+                ],
+                [
+                  109.01001413703264,
+                  23.458933908311867
+                ],
+                [
+                  107.93683114473977,
+                  23.482867240428334
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260705T032151_N0512_R118_T48QZL_20260705T075409"
+        },
+        {
+          "id": "S2B_MSIL2A_20260705T030519_N0512_R075_T49QCF_20260705T065828",
+          "datetime": "2026-07-05T03:05:19.024000Z",
+          "platform": "sentinel-2b",
+          "relative_orbit": 75,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 100.0,
+          "bbox": [
+            109.17940155769296,
+            22.508031052654303,
+            110.12295965758204,
+            23.508050282732817
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.17940155769296,
+                  22.5080310526543
+                ],
+                [
+                  110.12295965758204,
+                  22.51629709080676
+                ],
+                [
+                  110.11652430189423,
+                  23.508050282732817
+                ],
+                [
+                  109.41449913114586,
+                  23.501645105354275
+                ],
+                [
+                  109.17940155769296,
+                  22.5080310526543
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260705T030519_N0512_R075_T49QCF_20260705T065828"
+        },
+        {
+          "id": "S2B_MSIL2A_20260705T030519_N0512_R075_T49QCE_20260705T065828",
+          "datetime": "2026-07-05T03:05:19.024000Z",
+          "platform": "sentinel-2b",
+          "relative_orbit": 75,
+          "orbit_state": "descending",
+          "polarizations": null,
+          "tile_cloud_percent": 100.0,
+          "bbox": [
+            109.0624441460874,
+            21.603835506172878,
+            110.12851629352538,
+            22.60463866037775
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.0624441460874,
+                  22.010101829390173
+                ],
+                [
+                  109.0679963861181,
+                  21.603835506172878
+                ],
+                [
+                  110.12851629352538,
+                  21.61277258045447
+                ],
+                [
+                  110.12240084614325,
+                  22.60463866037775
+                ],
+                [
+                  109.20024152623574,
+                  22.596530134645345
+                ],
+                [
+                  109.17552829196704,
+                  22.49158282911948
+                ],
+                [
+                  109.14052495234418,
+                  22.34322763969193
+                ],
+                [
+                  109.10581137699648,
+                  22.19479395645256
+                ],
+                [
+                  109.07096183077043,
+                  22.046433568587897
+                ],
+                [
+                  109.0624441460874,
+                  22.010101829390173
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20260705T030519_N0512_R075_T49QCE_20260705T065828"
+        }
+      ]
+    },
+    {
+      "source": "mpc_s1_rtc",
+      "collection": "sentinel-1-rtc",
+      "window": "event",
+      "query": "https://planetarycomputer.microsoft.com/api/stac/v1/search?bbox=108.993402%2C22.444138%2C109.55471%2C22.90603&datetime=2026-07-05T00%3A00%3A00Z%2F2026-07-10T23%3A59%3A59Z&collections=sentinel-1-rtc&limit=100",
+      "products": []
+    },
+    {
+      "source": "mpc_s1_rtc",
+      "collection": "sentinel-1-rtc",
+      "window": "extended",
+      "query": "https://planetarycomputer.microsoft.com/api/stac/v1/search?bbox=108.993402%2C22.444138%2C109.55471%2C22.90603&datetime=2026-07-04T00%3A00%3A00Z%2F2026-07-16T23%3A59%3A59Z&collections=sentinel-1-rtc&limit=100",
+      "products": [
+        {
+          "id": "S1D_IW_GRDH_1SDV_20260716T104923_20260716T104948_003698_0069DD_rtc",
+          "datetime": "2026-07-16T10:49:36.380203Z",
+          "platform": "sentinel-1d",
+          "relative_orbit": 157,
+          "orbit_state": "ascending",
+          "polarizations": [
+            "VV",
+            "VH"
+          ],
+          "tile_cloud_percent": null,
+          "bbox": [
+            107.83993639022763,
+            21.263914852210004,
+            110.54122121918968,
+            23.19158539584698
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.24876441181523,
+                  21.46096401697454
+                ],
+                [
+                  110.54122121918968,
+                  21.684306581238893
+                ],
+                [
+                  110.2524795724138,
+                  23.19158539584698
+                ],
+                [
+                  107.83993639022763,
+                  22.774330307572505
+                ],
+                [
+                  108.15562235906661,
+                  21.263914852210004
+                ],
+                [
+                  109.24876441181523,
+                  21.46096401697454
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1D_IW_GRDH_1SDV_20260716T104923_20260716T104948_003698_0069DD_rtc"
+        },
+        {
+          "id": "S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_rtc",
+          "datetime": "2026-07-04T10:49:35.508034Z",
+          "platform": "sentinel-1d",
+          "relative_orbit": 157,
+          "orbit_state": "ascending",
+          "polarizations": [
+            "VV",
+            "VH"
+          ],
+          "tile_cloud_percent": null,
+          "bbox": [
+            107.8393548585039,
+            21.263813226624567,
+            110.54073789895125,
+            23.19158353894877
+          ],
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  109.24780075336461,
+                  21.460863602934204
+                ],
+                [
+                  110.54073789895125,
+                  21.684305244014965
+                ],
+                [
+                  110.25208873780265,
+                  23.19158353894877
+                ],
+                [
+                  107.8393548585039,
+                  22.774228541126597
+                ],
+                [
+                  108.15495019875753,
+                  21.263813226624567
+                ],
+                [
+                  109.24780075336461,
+                  21.460863602934204
+                ]
+              ]
+            ]
+          },
+          "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_rtc"
+        }
+      ]
+    }
+  ]
+}

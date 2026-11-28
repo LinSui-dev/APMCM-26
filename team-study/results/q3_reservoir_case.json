@@ -1,0 +1,256 @@
+{
+  "status": "candidate spatial estimates",
+  "grid_km2": 3573.4272,
+  "pixel_m": 80,
+  "optical_2026-07-10": {
+    "valid_cells": 87854,
+    "valid_area_km2": 562.2656000000001,
+    "pre_water_km2": 32.7552,
+    "candidate_new_km2": 50.2464,
+    "candidate_receded_km2": 22.3104,
+    "net_water_change_km2": 27.936,
+    "water_km2": 60.6912,
+    "candidate_new_pct_of_valid": 8.936417237689804,
+    "clear_support_pct_of_grid": 15.734631448487324,
+    "new_north_of_archive_km2": 2.9632
+  },
+  "radar": {
+    "2026-07-04": {
+      "2.5": {
+        "valid_cells": 426403,
+        "valid_area_km2": 2728.9792,
+        "pre_water_km2": 266.8416,
+        "candidate_new_km2": 1.0112,
+        "candidate_receded_km2": 3.0912,
+        "net_water_change_km2": -2.08,
+        "water_km2": 264.7616,
+        "candidate_new_pct_of_valid": 0.03705414830571079,
+        "valid_pct_of_grid": 76.36868046451318,
+        "north_candidate_km2": 0.5312,
+        "north_valid_km2": 430.34880000000004,
+        "candidate_within_archive_km2": 0.48000000000000004
+      },
+      "3.0": {
+        "valid_cells": 426403,
+        "valid_area_km2": 2728.9792,
+        "pre_water_km2": 266.8416,
+        "candidate_new_km2": 0.7424000000000001,
+        "candidate_receded_km2": 2.112,
+        "net_water_change_km2": -1.3696000000000002,
+        "water_km2": 265.47200000000004,
+        "candidate_new_pct_of_valid": 0.027204311414319317,
+        "valid_pct_of_grid": 76.36868046451318,
+        "north_candidate_km2": 0.43520000000000003,
+        "north_valid_km2": 430.34880000000004,
+        "candidate_within_archive_km2": 0.30720000000000003,
+        "optical_radar_common_support_km2": 559.8592,
+        "optical_radar_candidate_overlap_km2": 0.0128,
+        "optical_radar_candidate_jaccard": 0.0002550369803621525
+      },
+      "3.5": {
+        "valid_cells": 426403,
+        "valid_area_km2": 2728.9792,
+        "pre_water_km2": 266.8416,
+        "candidate_new_km2": 0.6272,
+        "candidate_receded_km2": 1.2928000000000002,
+        "net_water_change_km2": -0.6656000000000001,
+        "water_km2": 266.176,
+        "candidate_new_pct_of_valid": 0.022982952746580115,
+        "valid_pct_of_grid": 76.36868046451318,
+        "north_candidate_km2": 0.3392,
+        "north_valid_km2": 430.34880000000004,
+        "candidate_within_archive_km2": 0.28800000000000003
+      }
+    },
+    "2026-07-16": {
+      "2.5": {
+        "valid_cells": 426403,
+        "valid_area_km2": 2728.9792,
+        "pre_water_km2": 266.8416,
+        "candidate_new_km2": 6.227200000000001,
+        "candidate_receded_km2": 1.5424,
+        "net_water_change_km2": 4.6848,
+        "water_km2": 271.5264,
+        "candidate_new_pct_of_valid": 0.22818788798390255,
+        "valid_pct_of_grid": 76.36868046451318,
+        "north_candidate_km2": 3.9872,
+        "north_valid_km2": 430.34880000000004,
+        "candidate_within_archive_km2": 2.24
+      },
+      "3.0": {
+        "valid_cells": 426403,
+        "valid_area_km2": 2728.9792,
+        "pre_water_km2": 266.8416,
+        "candidate_new_km2": 3.7504000000000004,
+        "candidate_receded_km2": 1.4592,
+        "net_water_change_km2": 2.2912,
+        "water_km2": 269.13280000000003,
+        "candidate_new_pct_of_valid": 0.13742867662750965,
+        "valid_pct_of_grid": 76.36868046451318,
+        "north_candidate_km2": 2.5024,
+        "north_valid_km2": 430.34880000000004,
+        "candidate_within_archive_km2": 1.248,
+        "optical_radar_common_support_km2": 559.8592,
+        "optical_radar_candidate_overlap_km2": 0.032,
+        "optical_radar_candidate_jaccard": 0.0006377551020408163
+      },
+      "3.5": {
+        "valid_cells": 426403,
+        "valid_area_km2": 2728.9792,
+        "pre_water_km2": 266.8416,
+        "candidate_new_km2": 2.3104,
+        "candidate_receded_km2": 1.2736,
+        "net_water_change_km2": 1.0368,
+        "water_km2": 267.8784,
+        "candidate_new_pct_of_valid": 0.0846616932807696,
+        "valid_pct_of_grid": 76.36868046451318,
+        "north_candidate_km2": 1.7024000000000001,
+        "north_valid_km2": 430.34880000000004,
+        "candidate_within_archive_km2": 0.608
+      }
+    }
+  },
+  "before_optical_2026-05-31_clear_pct": 43.54452778553877,
+  "before_optical_composite_clear_pct": 77.88529734144298,
+  "time_transfer": "SAR 2026-06-27 baseline; SAR follow-up 2026-07-16; optical comparator 2026-07-10.",
+  "provenance": {
+    "utc_retrieved": "2026-11-28T03:01:23.866355+00:00",
+    "crs": "EPSG:32649",
+    "transform": [
+      80.0,
+      0.0,
+      294180.0,
+      0.0,
+      -80.0,
+      2545850.0
+    ],
+    "shape": [
+      782,
+      714
+    ],
+    "sar": {
+      "2026-06-27": {
+        "id": "S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_rtc",
+        "item": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_rtc",
+        "asset": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2026/6/27/IW/DV/S1A_IW_GRDH_1SDV_20260627T105002_20260627T105027_065154_08368F_DD86/measurement/iw-vv.rtc.tiff",
+        "utc": "2026-06-27T10:50:15.128886Z",
+        "relative_orbit": 157,
+        "processed": null
+      },
+      "2026-07-04": {
+        "id": "S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_rtc",
+        "item": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_rtc",
+        "asset": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2026/7/4/IW/DV/S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9_6EFD/measurement/iw-vv.rtc.tiff",
+        "utc": "2026-07-04T10:49:35.508034Z",
+        "relative_orbit": 157,
+        "processed": null
+      },
+      "2026-07-16": {
+        "id": "S1D_IW_GRDH_1SDV_20260716T104923_20260716T104948_003698_0069DD_rtc",
+        "item": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1D_IW_GRDH_1SDV_20260716T104923_20260716T104948_003698_0069DD_rtc",
+        "asset": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2026/7/16/IW/DV/S1D_IW_GRDH_1SDV_20260716T104923_20260716T104948_003698_0069DD_7450/measurement/iw-vv.rtc.tiff",
+        "utc": "2026-07-16T10:49:36.380203Z",
+        "relative_orbit": 157,
+        "processed": null
+      }
+    },
+    "optical": {
+      "2026-04-09": {
+        "catalogue_query": "https://planetarycomputer.microsoft.com/api/stac/v1/search?collections=sentinel-2-l2a&bbox=108.99%2C22.443%2C109.556%2C23.025&datetime=2026-04-09T00%3A00%3A00Z%2F2026-04-09T23%3A59%3A59Z&limit=100",
+        "products": [
+          {
+            "id": "S2B_MSIL2A_20260409T031539_R118_T49QBE_20260409T071452",
+            "utc": "2026-04-09T03:15:39.024000Z",
+            "assets": {
+              "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/BE/2026/04/09/S2B_MSIL2A_20260409T031539_N0512_R118_T49QBE_20260409T071452.SAFE/GRANULE/L2A_T49QBE_A047477_20260409T032416/IMG_DATA/R20m/T49QBE_20260409T031539_SCL_20m.tif",
+              "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/BE/2026/04/09/S2B_MSIL2A_20260409T031539_N0512_R118_T49QBE_20260409T071452.SAFE/GRANULE/L2A_T49QBE_A047477_20260409T032416/IMG_DATA/R10m/T49QBE_20260409T031539_B03_10m.tif",
+              "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/BE/2026/04/09/S2B_MSIL2A_20260409T031539_N0512_R118_T49QBE_20260409T071452.SAFE/GRANULE/L2A_T49QBE_A047477_20260409T032416/IMG_DATA/R10m/T49QBE_20260409T031539_B08_10m.tif"
+            }
+          },
+          {
+            "id": "S2B_MSIL2A_20260409T031539_R118_T49QBF_20260409T071452",
+            "utc": "2026-04-09T03:15:39.024000Z",
+            "assets": {
+              "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/BF/2026/04/09/S2B_MSIL2A_20260409T031539_N0512_R118_T49QBF_20260409T071452.SAFE/GRANULE/L2A_T49QBF_A047477_20260409T032416/IMG_DATA/R20m/T49QBF_20260409T031539_SCL_20m.tif",
+              "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/BF/2026/04/09/S2B_MSIL2A_20260409T031539_N0512_R118_T49QBF_20260409T071452.SAFE/GRANULE/L2A_T49QBF_A047477_20260409T032416/IMG_DATA/R10m/T49QBF_20260409T031539_B03_10m.tif",
+              "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/BF/2026/04/09/S2B_MSIL2A_20260409T031539_N0512_R118_T49QBF_20260409T071452.SAFE/GRANULE/L2A_T49QBF_A047477_20260409T032416/IMG_DATA/R10m/T49QBF_20260409T031539_B08_10m.tif"
+            }
+          },
+          {
+            "id": "S2B_MSIL2A_20260409T031539_R118_T49QCE_20260409T071452",
+            "utc": "2026-04-09T03:15:39.024000Z",
+            "assets": {
+              "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CE/2026/04/09/S2B_MSIL2A_20260409T031539_N0512_R118_T49QCE_20260409T071452.SAFE/GRANULE/L2A_T49QCE_A047477_20260409T032416/IMG_DATA/R20m/T49QCE_20260409T031539_SCL_20m.tif",
+              "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CE/2026/04/09/S2B_MSIL2A_20260409T031539_N0512_R118_T49QCE_20260409T071452.SAFE/GRANULE/L2A_T49QCE_A047477_20260409T032416/IMG_DATA/R10m/T49QCE_20260409T031539_B03_10m.tif",
+              "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CE/2026/04/09/S2B_MSIL2A_20260409T031539_N0512_R118_T49QCE_20260409T071452.SAFE/GRANULE/L2A_T49QCE_A047477_20260409T032416/IMG_DATA/R10m/T49QCE_20260409T031539_B08_10m.tif"
+            }
+          },
+          {
+            "id": "S2B_MSIL2A_20260409T031539_R118_T49QCF_20260409T071452",
+            "utc": "2026-04-09T03:15:39.024000Z",
+            "assets": {
+              "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CF/2026/04/09/S2B_MSIL2A_20260409T031539_N0512_R118_T49QCF_20260409T071452.SAFE/GRANULE/L2A_T49QCF_A047477_20260409T032416/IMG_DATA/R20m/T49QCF_20260409T031539_SCL_20m.tif",
+              "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CF/2026/04/09/S2B_MSIL2A_20260409T031539_N0512_R118_T49QCF_20260409T071452.SAFE/GRANULE/L2A_T49QCF_A047477_20260409T032416/IMG_DATA/R10m/T49QCF_20260409T031539_B03_10m.tif",
+              "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CF/2026/04/09/S2B_MSIL2A_20260409T031539_N0512_R118_T49QCF_20260409T071452.SAFE/GRANULE/L2A_T49QCF_A047477_20260409T032416/IMG_DATA/R10m/T49QCF_20260409T031539_B08_10m.tif"
+            }
+          },
+          {
+            "id": "S2B_MSIL2A_20260409T031539_R118_T48QZL_20260409T071452",
+            "utc": "2026-04-09T03:15:39.024000Z",
+            "assets": {
+              "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/48/Q/ZL/2026/04/09/S2B_MSIL2A_20260409T031539_N0512_R118_T48QZL_20260409T071452.SAFE/GRANULE/L2A_T48QZL_A047477_20260409T032416/IMG_DATA/R20m/T48QZL_20260409T031539_SCL_20m.tif",
+              "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/48/Q/ZL/2026/04/09/S2B_MSIL2A_20260409T031539_N0512_R118_T48QZL_20260409T071452.SAFE/GRANULE/L2A_T48QZL_A047477_20260409T032416/IMG_DATA/R10m/T48QZL_20260409T031539_B03_10m.tif",
+              "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/48/Q/ZL/2026/04/09/S2B_MSIL2A_20260409T031539_N0512_R118_T48QZL_20260409T071452.SAFE/GRANULE/L2A_T48QZL_A047477_20260409T032416/IMG_DATA/R10m/T48QZL_20260409T031539_B08_10m.tif"
+            }
+          }
+        ]
+      },
+      "2026-05-31": {
+        "catalogue_query": "https://planetarycomputer.microsoft.com/api/stac/v1/search?collections=sentinel-2-l2a&bbox=108.99%2C22.443%2C109.556%2C23.025&datetime=2026-05-31T00%3A00%3A00Z%2F2026-05-31T23%3A59%3A59Z&limit=100",
+        "products": [
+          {
+            "id": "S2C_MSIL2A_20260531T030521_R075_T49QCE_20260531T082316",
+            "utc": "2026-05-31T03:05:21.025000Z",
+            "assets": {
+              "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CE/2026/05/31/S2C_MSIL2A_20260531T030521_N0512_R075_T49QCE_20260531T082316.SAFE/GRANULE/L2A_T49QCE_A009054_20260531T031431/IMG_DATA/R20m/T49QCE_20260531T030521_SCL_20m.tif",
+              "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CE/2026/05/31/S2C_MSIL2A_20260531T030521_N0512_R075_T49QCE_20260531T082316.SAFE/GRANULE/L2A_T49QCE_A009054_20260531T031431/IMG_DATA/R10m/T49QCE_20260531T030521_B03_10m.tif",
+              "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CE/2026/05/31/S2C_MSIL2A_20260531T030521_N0512_R075_T49QCE_20260531T082316.SAFE/GRANULE/L2A_T49QCE_A009054_20260531T031431/IMG_DATA/R10m/T49QCE_20260531T030521_B08_10m.tif"
+            }
+          },
+          {
+            "id": "S2C_MSIL2A_20260531T030521_R075_T49QCF_20260531T082316",
+            "utc": "2026-05-31T03:05:21.025000Z",
+            "assets": {
+              "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CF/2026/05/31/S2C_MSIL2A_20260531T030521_N0512_R075_T49QCF_20260531T082316.SAFE/GRANULE/L2A_T49QCF_A009054_20260531T031431/IMG_DATA/R20m/T49QCF_20260531T030521_SCL_20m.tif",
+              "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CF/2026/05/31/S2C_MSIL2A_20260531T030521_N0512_R075_T49QCF_20260531T082316.SAFE/GRANULE/L2A_T49QCF_A009054_20260531T031431/IMG_DATA/R10m/T49QCF_20260531T030521_B03_10m.tif",
+              "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CF/2026/05/31/S2C_MSIL2A_20260531T030521_N0512_R075_T49QCF_20260531T082316.SAFE/GRANULE/L2A_T49QCF_A009054_20260531T031431/IMG_DATA/R10m/T49QCF_20260531T030521_B08_10m.tif"
+            }
+          }
+        ]
+      },
+      "2026-07-10": {
+        "catalogue_query": "https://planetarycomputer.microsoft.com/api/stac/v1/search?collections=sentinel-2-l2a&bbox=108.99%2C22.443%2C109.556%2C23.025&datetime=2026-07-10T00%3A00%3A00Z%2F2026-07-10T23%3A59%3A59Z&limit=100",
+        "products": [
+          {
+            "id": "S2C_MSIL2A_20260710T030521_R075_T49QCE_20260710T081800",
+            "utc": "2026-07-10T03:05:21.025000Z",
+            "assets": {
+              "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CE/2026/07/10/S2C_MSIL2A_20260710T030521_N0512_R075_T49QCE_20260710T081800.SAFE/GRANULE/L2A_T49QCE_A009626_20260710T031459/IMG_DATA/R20m/T49QCE_20260710T030521_SCL_20m.tif",
+              "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CE/2026/07/10/S2C_MSIL2A_20260710T030521_N0512_R075_T49QCE_20260710T081800.SAFE/GRANULE/L2A_T49QCE_A009626_20260710T031459/IMG_DATA/R10m/T49QCE_20260710T030521_B03_10m.tif",
+              "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CE/2026/07/10/S2C_MSIL2A_20260710T030521_N0512_R075_T49QCE_20260710T081800.SAFE/GRANULE/L2A_T49QCE_A009626_20260710T031459/IMG_DATA/R10m/T49QCE_20260710T030521_B08_10m.tif"
+            }
+          },
+          {
+            "id": "S2C_MSIL2A_20260710T030521_R075_T49QCF_20260710T081800",
+            "utc": "2026-07-10T03:05:21.025000Z",
+            "assets": {
+              "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CF/2026/07/10/S2C_MSIL2A_20260710T030521_N0512_R075_T49QCF_20260710T081800.SAFE/GRANULE/L2A_T49QCF_A009626_20260710T031459/IMG_DATA/R20m/T49QCF_20260710T030521_SCL_20m.tif",
+              "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CF/2026/07/10/S2C_MSIL2A_20260710T030521_N0512_R075_T49QCF_20260710T081800.SAFE/GRANULE/L2A_T49QCF_A009626_20260710T031459/IMG_DATA/R10m/T49QCF_20260710T030521_B03_10m.tif",
+              "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CF/2026/07/10/S2C_MSIL2A_20260710T030521_N0512_R075_T49QCF_20260710T081800.SAFE/GRANULE/L2A_T49QCF_A009626_20260710T031459/IMG_DATA/R10m/T49QCF_20260710T030521_B08_10m.tif"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

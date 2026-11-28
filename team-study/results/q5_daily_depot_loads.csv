@@ -1,0 +1,85 @@
+policy,scenario,depot,day,truck_equivalents
+Coverage-first,Baseline,Hengzhou,1,12
+Coverage-first,Baseline,Hengzhou,2,10.32174375
+Coverage-first,Baseline,Hengzhou,3,10.32174375
+Coverage-first,Baseline,Nayang,1,12
+Coverage-first,Baseline,Nayang,2,12
+Coverage-first,Baseline,Nayang,3,12
+Coverage-first,Baseline,Pingnan,1,11.26460174
+Coverage-first,Baseline,Pingnan,2,4.2380875
+Coverage-first,Baseline,Pingnan,3,4.2380875
+Coverage-first,Higher demand,Hengzhou,1,12
+Coverage-first,Higher demand,Hengzhou,2,12
+Coverage-first,Higher demand,Hengzhou,3,12
+Coverage-first,Higher demand,Nayang,1,12
+Coverage-first,Higher demand,Nayang,2,12
+Coverage-first,Higher demand,Nayang,3,12
+Coverage-first,Higher demand,Pingnan,1,12
+Coverage-first,Higher demand,Pingnan,2,6.543805937
+Coverage-first,Higher demand,Pingnan,3,6.543805937
+Coverage-first,Two depots,Hengzhou,1,12
+Coverage-first,Two depots,Hengzhou,2,12
+Coverage-first,Two depots,Hengzhou,3,12
+Coverage-first,Two depots,Nayang,1,12
+Coverage-first,Two depots,Nayang,2,12
+Coverage-first,Two depots,Nayang,3,12
+Coverage-first,"Two depots, low stock",Hengzhou,1,10.53627115
+Coverage-first,"Two depots, low stock",Hengzhou,2,7.174508125
+Coverage-first,"Two depots, low stock",Hengzhou,3,8.8045
+Coverage-first,"Two depots, low stock",Nayang,1,10.8731249
+Coverage-first,"Two depots, low stock",Nayang,2,8.233266875
+Coverage-first,"Two depots, low stock",Nayang,3,7.4088875
+Luancheng replaces Hengzhou,Baseline,Luancheng,1,11.26460174
+Luancheng replaces Hengzhou,Baseline,Luancheng,2,6.5887625
+Luancheng replaces Hengzhou,Baseline,Luancheng,3,6.5887625
+Luancheng replaces Hengzhou,Baseline,Nayang,1,12
+Luancheng replaces Hengzhou,Baseline,Nayang,2,12
+Luancheng replaces Hengzhou,Baseline,Nayang,3,12
+Luancheng replaces Hengzhou,Baseline,Pingnan,1,12
+Luancheng replaces Hengzhou,Baseline,Pingnan,2,7.97106875
+Luancheng replaces Hengzhou,Baseline,Pingnan,3,7.97106875
+Luancheng replaces Hengzhou,Higher demand,Luancheng,1,12
+Luancheng replaces Hengzhou,Higher demand,Luancheng,2,8.066926562
+Luancheng replaces Hengzhou,Higher demand,Luancheng,3,8.066926562
+Luancheng replaces Hengzhou,Higher demand,Nayang,1,12
+Luancheng replaces Hengzhou,Higher demand,Nayang,2,12
+Luancheng replaces Hengzhou,Higher demand,Nayang,3,12
+Luancheng replaces Hengzhou,Higher demand,Pingnan,1,12
+Luancheng replaces Hengzhou,Higher demand,Pingnan,2,10.47687937
+Luancheng replaces Hengzhou,Higher demand,Pingnan,3,10.47687937
+Luancheng replaces Hengzhou,Two depots,Nayang,1,12
+Luancheng replaces Hengzhou,Two depots,Nayang,2,12
+Luancheng replaces Hengzhou,Two depots,Nayang,3,12
+Luancheng replaces Hengzhou,"Two depots, low stock",Nayang,1,10.57938052
+Luancheng replaces Hengzhou,"Two depots, low stock",Nayang,2,7.967949375
+Luancheng replaces Hengzhou,"Two depots, low stock",Nayang,3,7.967949375
+Service-first,Baseline,Hengzhou,1,12
+Service-first,Baseline,Hengzhou,2,10.32174375
+Service-first,Baseline,Hengzhou,3,10.32174375
+Service-first,Baseline,Nayang,1,12
+Service-first,Baseline,Nayang,2,12
+Service-first,Baseline,Nayang,3,12
+Service-first,Baseline,Pingnan,1,11.26460175
+Service-first,Baseline,Pingnan,2,4.2380875
+Service-first,Baseline,Pingnan,3,4.238087491
+Service-first,Higher demand,Hengzhou,1,12
+Service-first,Higher demand,Hengzhou,2,12
+Service-first,Higher demand,Hengzhou,3,12
+Service-first,Higher demand,Nayang,1,12
+Service-first,Higher demand,Nayang,2,12
+Service-first,Higher demand,Nayang,3,12
+Service-first,Higher demand,Pingnan,1,12
+Service-first,Higher demand,Pingnan,2,6.543805937
+Service-first,Higher demand,Pingnan,3,6.54380593
+Service-first,Two depots,Hengzhou,1,12
+Service-first,Two depots,Hengzhou,2,12
+Service-first,Two depots,Hengzhou,3,12
+Service-first,Two depots,Nayang,1,12
+Service-first,Two depots,Nayang,2,12
+Service-first,Two depots,Nayang,3,12
+Service-first,"Two depots, low stock",Hengzhou,1,10.31729489
+Service-first,"Two depots, low stock",Hengzhou,2,7.731226875
+Service-first,"Two depots, low stock",Hengzhou,3,8.4667575
+Service-first,"Two depots, low stock",Nayang,1,10.84146615
+Service-first,"Two depots, low stock",Nayang,2,8.204671875
+Service-first,"Two depots, low stock",Nayang,3,7.46914125

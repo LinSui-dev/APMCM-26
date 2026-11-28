@@ -1,0 +1,33 @@
+{
+  "decision_time": "2026-07-16 22:00 UTC+08:00 (retrospective exercise)",
+  "opened": [
+    "Hengzhou",
+    "Nayang",
+    "Pingnan"
+  ],
+  "nominal_opened": [
+    "Hengzhou",
+    "Nayang",
+    "Pingnan"
+  ],
+  "portfolios_evaluated": 14,
+  "settlements": 23,
+  "population_proxy": 13708.300000000001,
+  "nominal_truck_equivalents_per_day": {
+    "1": 35.264601750000004,
+    "2": 26.559831250000002,
+    "3": 26.559831250000002
+  },
+  "max_constraint_residual": 7.530986168013953e-08,
+  "exported_allocation_checks": {
+    "max_balance_residual_equivalents": 6.249997568374966e-10,
+    "max_fleet_overrun_equivalents": 1.0470007083540622e-09,
+    "max_stock_overrun_equivalents": 9.998946115530316e-14
+  },
+  "input_sha256": {
+    "p3_threshold_sensitivity.csv": "0f240bde02d9616a3c6011ce94ecea9f195f0d9750341bfb60984bbb1cfbd854",
+    "p5_plan.csv": "c197c3d444bf13382fa50f54fad6d6ea2c921de5bfe35014a8d9d2187c30bede",
+    "p5_summary.json": "245b4604b26e96328e6e92db25014e9a330416574128082ac084d4422f49ea79",
+    "q4_ranked_grid.csv": "ed0d26d7b88af82a0a2c29fd468ac240ff2256dc48ab8a19e9de957a27d6ae52"
+  }
+}

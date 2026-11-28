@@ -1,0 +1,99 @@
+{
+  "inputs_sha256": {
+    "hengzhou_optical_coverage.json": "84ef3f9bd0f15d5e51878babd979728e96a23a47e8c7fa0062d7ab14be758f0a",
+    "hengzhou_scene_catalog.json": "d7e422708fb137986952317d5ea25ef08bab30f5203cec788fc71c0c66df3699",
+    "hengzhou_scope_sources.json": "6efc26aa01355335c02637606eef933fbb0a64d455d9dcfb9cf717ad0fbf0452",
+    "p3_clusters_20260704.csv": "117be236539b9dc71f81ca2c0a9fec1f7812b83aa8e525004b6102192c23c7c4",
+    "p3_clusters_20260716.csv": "18405df79ed7904964f044958b1e3957201f2bdf14a1dddff5295cfff48cdb67",
+    "p3_definitions.csv": "c354056b98f6532f6acbd1809fa9430f38bbfc0325d52159ffe2ce81cf6dd390",
+    "p3_distance_decay_20260704.csv": "3776126c123b75b9d1e7a85c2fffdfcc546ebe7be3f08066435cf0a22a8ee55a",
+    "p3_distance_decay_20260716.csv": "cb68e2f000c7d76e7af3d97f8f6f3e5304fd811c56963595c32c8fe5dacdbacb",
+    "p3_final_stats.csv": "73b4cdc32992335e9d366969745ffc761dac7c0629bb7cfc1f2cd0c009610db5",
+    "p3_grid_final_20260704.csv": "a4407e4dd64d5eceda61e4e33cb8dc52bc22a160ab7fe04f4bd4a8061a629288",
+    "p3_grid_final_20260716.csv": "4b094103b237e9aa5f6c080cf33a2395b6ef7254243601ec2953808749ea6471",
+    "p3_raster_extent.json": "4625c1ead091ffa247c28199e7befc9ab5ebd939841dd2114468d1345a76929b",
+    "p3_threshold_sensitivity.csv": "0f240bde02d9616a3c6011ce94ecea9f195f0d9750341bfb60984bbb1cfbd854"
+  },
+  "dates": {
+    "20260704": {
+      "date": "20260704",
+      "new_inundation_km2": "8.55",
+      "new_fraction_of_aoi": "0.00297",
+      "receded_km2": "9.607",
+      "net_increase_km2": "-1.058",
+      "pre_water_km2": "131.019",
+      "post_water_km2": "129.961",
+      "aoi_km2": "2882.961",
+      "grid_area_km2": 8.5496,
+      "positive_cells": 2080,
+      "within_500_m_share_pct": 26.865497076023384,
+      "largest_cluster": {
+        "cluster": "612",
+        "area_ha": "10.18",
+        "centroid_lon": "109.28589",
+        "centroid_lat": "22.73401",
+        "n_pixels": "1018"
+      }
+    },
+    "20260716": {
+      "date": "20260716",
+      "new_inundation_km2": "38.881",
+      "new_fraction_of_aoi": "0.01349",
+      "receded_km2": "1.691",
+      "net_increase_km2": "37.189",
+      "pre_water_km2": "131.019",
+      "post_water_km2": "168.208",
+      "aoi_km2": "2882.961",
+      "grid_area_km2": 38.8808,
+      "positive_cells": 4744,
+      "within_500_m_share_pct": 36.39052493505826,
+      "largest_cluster": {
+        "cluster": "3242",
+        "area_ha": "72.3",
+        "centroid_lon": "109.16103",
+        "centroid_lat": "22.69401",
+        "n_pixels": "7230"
+      }
+    }
+  },
+  "grid_transition": {
+    "cell_size_m": 500,
+    "shared_positive_cells": 1213,
+    "early_only_positive_cells": 867,
+    "followup_only_positive_cells": 3531,
+    "cell_occupancy_jaccard": 0.21618249866333986,
+    "followup_candidate_km2_in_early_positive_cells": 13.0736
+  },
+  "threshold_sensitivity": [
+    {
+      "date": "20260716",
+      "dthr_db": "-2.5",
+      "new_inundation_km2": "87.825",
+      "change_including_preflood_km2": "113.836",
+      "new_fraction_of_aoi": "0.03046",
+      "aoi_km2": "2882.961",
+      "new_pct_at_unrounded_area": 3.0463471410123137,
+      "arithmetic_q2_patch_grade": 1
+    },
+    {
+      "date": "20260716",
+      "dthr_db": "-3.0",
+      "new_inundation_km2": "38.881",
+      "change_including_preflood_km2": "54.585",
+      "new_fraction_of_aoi": "0.01349",
+      "aoi_km2": "2882.961",
+      "new_pct_at_unrounded_area": 1.3486481433498407,
+      "arithmetic_q2_patch_grade": 1
+    },
+    {
+      "date": "20260716",
+      "dthr_db": "-3.5",
+      "new_inundation_km2": "21.522",
+      "change_including_preflood_km2": "31.18",
+      "new_fraction_of_aoi": "0.00747",
+      "aoi_km2": "2882.961",
+      "new_pct_at_unrounded_area": 0.7465241465285171,
+      "arithmetic_q2_patch_grade": 1
+    }
+  ]
+}

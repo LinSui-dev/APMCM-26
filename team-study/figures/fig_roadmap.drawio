@@ -1,0 +1,66 @@
+<mxfile>
+  <diagram id="flood-workflow" name="Flood assessment workflow">
+    <mxGraphModel dx="920" dy="365" grid="1" page="1" pageScale="1" pageWidth="920" pageHeight="365">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="attachment" value="Attachment 1 images and reference masks" vertex="1" parent="1" style="text;align=left;fontSize=19;fontStyle=1;fontColor=#274863;">
+          <mxGeometry x="24" y="13" width="567" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="hengzhou" value="Hengzhou observations" vertex="1" parent="1" style="text;align=left;fontSize=19;fontStyle=1;fontColor=#11655f;">
+          <mxGeometry x="627" y="13" width="267" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="q1" value="Q1  Flood identification&#10;Registration and holdout tests&#10;Area, overlap and land cover" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;arcSize=8;fillColor=#eaf2f9;strokeColor=#6090b1;fontColor=#172d44;fontSize=16;">
+          <mxGeometry x="24" y="65" width="267" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="q2" value="Q2  Fusion and grading&#10;Validation-only model selection&#10;Area loss and grade stability" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;arcSize=8;fillColor=#eaf2f9;strokeColor=#6090b1;fontColor=#172d44;fontSize=16;">
+          <mxGeometry x="325" y="65" width="267" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="q3" value="Q3  Hengzhou water change&#10;Scope and sensor compatibility&#10;New inundation and net change" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;arcSize=8;fillColor=#e3f2ed;strokeColor=#459285;fontColor=#173c38;fontSize=16;">
+          <mxGeometry x="627" y="65" width="267" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="q4" value="Q4  Exposure and severity&#10;Population and asset overlays&#10;Priority and facility screening" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;arcSize=8;fillColor=#e3f2ed;strokeColor=#459285;fontColor=#173c38;fontSize=16;">
+          <mxGeometry x="325" y="234" width="267" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="q5" value="Q5  Relief supplies&#10;Exposure-derived demand&#10;Depots, dispatch and shortfalls" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;arcSize=8;fillColor=#fcf2df;strokeColor=#b08338;fontColor=#523610;fontSize=16;">
+          <mxGeometry x="627" y="234" width="267" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="edge12" edge="1" parent="1" source="q1" target="q2" style="endArrow=block;strokeColor=#45617a;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge23" edge="1" parent="1" source="q2" target="q3" style="endArrow=block;strokeColor=#45617a;strokeWidth=2;dashed=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge34" edge="1" parent="1" source="q3" target="q4" style="endArrow=block;strokeColor=#45617a;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="760.5" y="201" />
+              <mxPoint x="458.5" y="201" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge45" edge="1" parent="1" source="q4" target="q5" style="endArrow=block;strokeColor=#45617a;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend1" value="Derived inputs" vertex="1" parent="1" style="text;align=left;fontSize=15;fontColor=#45617a;">
+          <mxGeometry x="70" y="253" width="215" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="legend2" value="Cross-sensor transfer check" vertex="1" parent="1" style="text;align=left;fontSize=15;fontColor=#45617a;">
+          <mxGeometry x="70" y="291" width="215" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-solid" edge="1" parent="1" style="endArrow=block;strokeColor=#45617a;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="25" y="267" as="sourcePoint" />
+            <mxPoint x="58" y="267" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-dashed" edge="1" parent="1" style="endArrow=block;strokeColor=#45617a;strokeWidth=2;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="25" y="305" as="sourcePoint" />
+            <mxPoint x="58" y="305" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

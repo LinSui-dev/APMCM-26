@@ -1,0 +1,35 @@
+{
+  "note": "Copernicus DEM GLO-30 resampled bilinearly to the 10 m UTM49N flood grid",
+  "units": "metres above EGM2008 geoid, slope in degrees",
+  "new_inundation": {
+    "cells": 388807,
+    "z_median": 80.23065948486328,
+    "z_p10": 56.31447982788086,
+    "z_p90": 131.0942840576172,
+    "slope_median": 1.5931710004806519
+  },
+  "pre_event_water": {
+    "cells": 1310186,
+    "z_median": 60.5,
+    "z_p10": 43.5,
+    "z_p90": 87.5,
+    "slope_median": 0.0
+  },
+  "dry_land": {
+    "cells": 27130615,
+    "z_median": 97.65567779541016,
+    "z_p10": 61.02018356323242,
+    "z_p90": 209.69309997558594,
+    "slope_median": 11.12466812133789
+  },
+  "inundation_elevation": {
+    "share_below_20m": 0.0,
+    "share_below_30m": 0.0,
+    "share_below_40m": 0.0,
+    "share_below_50m": 0.01171789602553452,
+    "share_below_60m": 0.17899369095721013,
+    "share_below_80m": 0.49382855761341743,
+    "share_below_100m": 0.7859683596231549
+  },
+  "median_elevation_gap_m": -17.425018310546875
+}

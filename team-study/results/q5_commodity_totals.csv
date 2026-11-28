@@ -1,0 +1,49 @@
+policy,scenario,supply,unit,amount_needed,amount_delivered,amount_short
+Coverage-first,Baseline,food,kg,20562.45,20562.44994,6.302115702e-05
+Coverage-first,Baseline,medkit,kit,274.166,274.166,5.08759701e-14
+Coverage-first,Baseline,tent,set,3427.075,3427.075,0
+Coverage-first,Baseline,water,L,616873.5,616873.5,0
+Coverage-first,Higher demand,food,kg,23646.8175,22682.83,963.9875
+Coverage-first,Higher demand,medkit,kit,315.2909,276.732166,38.55873399
+Coverage-first,Higher demand,tent,set,3941.13625,3621.311817,319.8244332
+Coverage-first,Higher demand,water,L,709404.525,680484.9,28919.625
+Coverage-first,Two depots,food,kg,20562.45,16884.5,3677.95
+Coverage-first,Two depots,medkit,kit,274.166,181.25,92.916
+Coverage-first,Two depots,tent,set,3427.075,2425.45,1001.625
+Coverage-first,Two depots,water,L,616873.5,509881.5,106992
+Coverage-first,"Two depots, low stock",food,kg,20562.45,12337.47,8224.98
+Coverage-first,"Two depots, low stock",medkit,kit,274.166,164.4996,109.6664
+Coverage-first,"Two depots, low stock",tent,set,3427.075,2056.245,1370.83
+Coverage-first,"Two depots, low stock",water,L,616873.5,370124.1,246749.4
+Luancheng replaces Hengzhou,Baseline,food,kg,20562.45,20562.45,0
+Luancheng replaces Hengzhou,Baseline,medkit,kit,274.166,274.166,0
+Luancheng replaces Hengzhou,Baseline,tent,set,3427.075,3427.075,0
+Luancheng replaces Hengzhou,Baseline,water,L,616873.5,616873.4999,6.568106437e-05
+Luancheng replaces Hengzhou,Higher demand,food,kg,23646.8175,22761.63015,885.1873494
+Luancheng replaces Hengzhou,Higher demand,medkit,kit,315.2909,279.8833819,35.40751808
+Luancheng replaces Hengzhou,Higher demand,tent,set,3941.13625,3498.542244,442.5940061
+Luancheng replaces Hengzhou,Higher demand,water,L,709404.525,682848.8864,26555.63856
+Luancheng replaces Hengzhou,Two depots,food,kg,20562.45,6997.085136,13565.36486
+Luancheng replaces Hengzhou,Two depots,medkit,kit,274.166,93.29446064,180.8715394
+Luancheng replaces Hengzhou,Two depots,tent,set,3427.075,1166.180758,2260.894242
+Luancheng replaces Hengzhou,Two depots,water,L,616873.5,257306.1219,359567.3781
+Luancheng replaces Hengzhou,"Two depots, low stock",food,kg,20562.45,6168.735,14393.715
+Luancheng replaces Hengzhou,"Two depots, low stock",medkit,kit,274.166,82.2498,191.9162
+Luancheng replaces Hengzhou,"Two depots, low stock",tent,set,3427.075,1028.1225,2398.9525
+Luancheng replaces Hengzhou,"Two depots, low stock",water,L,616873.5,185062.05,431811.45
+Service-first,Baseline,food,kg,20562.45,20562.45,0
+Service-first,Baseline,medkit,kit,274.166,274.166,0
+Service-first,Baseline,tent,set,3427.075,3427.075,0
+Service-first,Baseline,water,L,616873.5,616873.4999,7.249871283e-05
+Service-first,Higher demand,food,kg,23646.8175,22761.62949,885.1880149
+Service-first,Higher demand,medkit,kit,315.2909,279.8833819,35.40751808
+Service-first,Higher demand,tent,set,3941.13625,3498.542274,442.5939759
+Service-first,Higher demand,water,L,709404.525,682848.8864,26555.63856
+Service-first,Two depots,food,kg,20562.45,16889.01118,3673.438816
+Service-first,Two depots,medkit,kit,274.166,186.5889213,87.57707872
+Service-first,Two depots,tent,set,3427.075,2332.361516,1094.713484
+Service-first,Two depots,water,L,616873.5,511717.4028,105156.0972
+Service-first,"Two depots, low stock",food,kg,20562.45,12337.47,8224.98
+Service-first,"Two depots, low stock",medkit,kit,274.166,164.4996,109.6664
+Service-first,"Two depots, low stock",tent,set,3427.075,2056.244997,1370.830003
+Service-first,"Two depots, low stock",water,L,616873.5,370124.1,246749.4

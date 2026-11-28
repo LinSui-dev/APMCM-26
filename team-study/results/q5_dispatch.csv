@@ -1,0 +1,2007 @@
+day,town,supply,unit,depot,truck_equivalents,amount,scenario,policy
+1,校椅镇,water,L,Hengzhou,2.4688125,19750.5,Baseline,Service-first
+1,校椅镇,food,kg,Hengzhou,0.08229375,658.35,Baseline,Service-first
+1,校椅镇,tent,set,Hengzhou,0.8229375,329.175,Baseline,Service-first
+1,校椅镇,medkit,kit,Hengzhou,0.013167,26.334,Baseline,Service-first
+1,横州市,water,L,Hengzhou,0.701625,5613,Baseline,Service-first
+1,横州市,food,kg,Hengzhou,0.0233875,187.1,Baseline,Service-first
+1,横州市,tent,set,Hengzhou,0.233875,93.55,Baseline,Service-first
+1,横州市,medkit,kit,Hengzhou,0.003742,7.484,Baseline,Service-first
+1,横州镇,water,L,Hengzhou,1.1203125,8962.5,Baseline,Service-first
+1,横州镇,food,kg,Hengzhou,0.03734375,298.75,Baseline,Service-first
+1,横州镇,tent,set,Hengzhou,0.3734375,149.375,Baseline,Service-first
+1,横州镇,medkit,kit,Hengzhou,0.005975,11.95,Baseline,Service-first
+1,陶圩镇,water,L,Hengzhou,3.73875,29910,Baseline,Service-first
+1,陶圩镇,food,kg,Hengzhou,0.124625,997,Baseline,Service-first
+1,陶圩镇,tent,set,Hengzhou,1.24625,498.5,Baseline,Service-first
+1,陶圩镇,medkit,kit,Hengzhou,0.01994,39.88,Baseline,Service-first
+1,马岭镇,water,L,Hengzhou,0.95095435,7607.6348,Baseline,Service-first
+1,马岭镇,medkit,kit,Hengzhou,0.03257165,65.1433,Baseline,Service-first
+2,平马镇,water,L,Hengzhou,0.580875,4647,Baseline,Service-first
+2,平马镇,food,kg,Hengzhou,0.0193625,154.9,Baseline,Service-first
+2,校椅镇,water,L,Hengzhou,2.4688125,19750.5,Baseline,Service-first
+2,校椅镇,food,kg,Hengzhou,0.08229375,658.35,Baseline,Service-first
+2,横州市,water,L,Hengzhou,0.701625,5613,Baseline,Service-first
+2,横州市,food,kg,Hengzhou,0.0233875,187.1,Baseline,Service-first
+2,横州镇,water,L,Hengzhou,1.1203125,8962.5,Baseline,Service-first
+2,横州镇,food,kg,Hengzhou,0.03734375,298.75,Baseline,Service-first
+2,莲塘镇,water,L,Hengzhou,1.3018125,10414.5,Baseline,Service-first
+2,莲塘镇,food,kg,Hengzhou,0.04339375,347.15,Baseline,Service-first
+2,陶圩镇,water,L,Hengzhou,3.73875,29910,Baseline,Service-first
+2,陶圩镇,food,kg,Hengzhou,0.124625,997,Baseline,Service-first
+2,马岭镇,water,L,Hengzhou,0.07915,633.2,Baseline,Service-first
+3,平马镇,water,L,Hengzhou,0.580875,4647,Baseline,Service-first
+3,平马镇,food,kg,Hengzhou,0.0193625,154.9,Baseline,Service-first
+3,校椅镇,water,L,Hengzhou,2.4688125,19750.5,Baseline,Service-first
+3,校椅镇,food,kg,Hengzhou,0.08229375,658.35,Baseline,Service-first
+3,横州市,water,L,Hengzhou,0.701625,5613,Baseline,Service-first
+3,横州市,food,kg,Hengzhou,0.0233875,187.1,Baseline,Service-first
+3,横州镇,water,L,Hengzhou,1.1203125,8962.5,Baseline,Service-first
+3,横州镇,food,kg,Hengzhou,0.03734375,298.75,Baseline,Service-first
+3,莲塘镇,water,L,Hengzhou,1.3018125,10414.5,Baseline,Service-first
+3,莲塘镇,food,kg,Hengzhou,0.04339375,347.15,Baseline,Service-first
+3,陶圩镇,water,L,Hengzhou,3.73875,29910,Baseline,Service-first
+3,陶圩镇,food,kg,Hengzhou,0.124625,997,Baseline,Service-first
+3,马岭镇,food,kg,Hengzhou,0.07915,633.2,Baseline,Service-first
+1,大岭乡,water,L,Nayang,1.1986875,9589.5,Baseline,Service-first
+1,大岭乡,food,kg,Nayang,0.03995625,319.65,Baseline,Service-first
+1,大岭乡,tent,set,Nayang,0.3995625,159.825,Baseline,Service-first
+1,大岭乡,medkit,kit,Nayang,0.006393,12.786,Baseline,Service-first
+1,百合镇,water,L,Nayang,0.80711175,6456.894,Baseline,Service-first
+1,那阳镇,water,L,Nayang,1.2658125,10126.5,Baseline,Service-first
+1,那阳镇,food,kg,Nayang,0.04219375,337.55,Baseline,Service-first
+1,那阳镇,tent,set,Nayang,0.4219375,168.775,Baseline,Service-first
+1,那阳镇,medkit,kit,Nayang,0.006751,13.502,Baseline,Service-first
+1,马岭镇,water,L,Nayang,5.45948315,43675.8652,Baseline,Service-first
+1,马岭镇,food,kg,Nayang,0.21368125,1709.45,Baseline,Service-first
+1,马岭镇,tent,set,Nayang,2.1368125,854.725,Baseline,Service-first
+1,马岭镇,medkit,kit,Nayang,0.00161735,3.2347,Baseline,Service-first
+2,乐民镇,water,L,Nayang,0.4974375,3979.5,Baseline,Service-first
+2,乐民镇,food,kg,Nayang,0.01658125,132.65,Baseline,Service-first
+2,大岭乡,water,L,Nayang,1.1986875,9589.5,Baseline,Service-first
+2,大岭乡,food,kg,Nayang,0.03995625,319.65,Baseline,Service-first
+2,百合镇,water,L,Nayang,1.2054375,9643.5,Baseline,Service-first
+2,百合镇,food,kg,Nayang,0.04018125,321.45,Baseline,Service-first
+2,石塘镇,water,L,Nayang,0.565125,4521,Baseline,Service-first
+2,石塘镇,food,kg,Nayang,0.0188375,150.7,Baseline,Service-first
+2,那阳镇,water,L,Nayang,1.2658125,10126.5,Baseline,Service-first
+2,那阳镇,food,kg,Nayang,0.04219375,337.55,Baseline,Service-first
+2,马山镇,water,L,Nayang,0.5465625,4372.5,Baseline,Service-first
+2,马山镇,food,kg,Nayang,0.01821875,145.75,Baseline,Service-first
+2,马岭镇,water,L,Nayang,6.3312875,50650.3,Baseline,Service-first
+2,马岭镇,food,kg,Nayang,0.21368125,1709.45,Baseline,Service-first
+3,乐民镇,water,L,Nayang,0.4974375,3979.5,Baseline,Service-first
+3,乐民镇,food,kg,Nayang,0.01658125,132.65,Baseline,Service-first
+3,大岭乡,water,L,Nayang,1.1986875,9589.5,Baseline,Service-first
+3,大岭乡,food,kg,Nayang,0.03995625,319.65,Baseline,Service-first
+3,百合镇,water,L,Nayang,1.2054375,9643.5,Baseline,Service-first
+3,百合镇,food,kg,Nayang,0.04018125,321.45,Baseline,Service-first
+3,石塘镇,water,L,Nayang,0.565125,4521,Baseline,Service-first
+3,石塘镇,food,kg,Nayang,0.0188375,150.7,Baseline,Service-first
+3,那阳镇,water,L,Nayang,1.2658125,10126.5,Baseline,Service-first
+3,那阳镇,food,kg,Nayang,0.04219375,337.55,Baseline,Service-first
+3,马山镇,water,L,Nayang,0.5465625,4372.5,Baseline,Service-first
+3,马山镇,food,kg,Nayang,0.01821875,145.75,Baseline,Service-first
+3,马岭镇,water,L,Nayang,6.4104375,51283.5,Baseline,Service-first
+3,马岭镇,food,kg,Nayang,0.13453125,1076.25,Baseline,Service-first
+1,丰塘镇,water,L,Pingnan,0.5075625,4060.5,Baseline,Service-first
+1,丰塘镇,food,kg,Pingnan,0.01691875,135.35,Baseline,Service-first
+1,丰塘镇,tent,set,Pingnan,0.1691875,67.675,Baseline,Service-first
+1,丰塘镇,medkit,kit,Pingnan,0.002707,5.414,Baseline,Service-first
+1,乐民镇,water,L,Pingnan,0.4974375,3979.5,Baseline,Service-first
+1,乐民镇,food,kg,Pingnan,0.01658125,132.65,Baseline,Service-first
+1,乐民镇,tent,set,Pingnan,0.1658125,66.325,Baseline,Service-first
+1,乐民镇,medkit,kit,Pingnan,0.002653,5.306,Baseline,Service-first
+1,佛子镇,water,L,Pingnan,0.18825,1506,Baseline,Service-first
+1,佛子镇,food,kg,Pingnan,0.006275,50.2,Baseline,Service-first
+1,佛子镇,tent,set,Pingnan,0.06275,25.1,Baseline,Service-first
+1,佛子镇,medkit,kit,Pingnan,0.001004,2.008,Baseline,Service-first
+1,南乡镇,water,L,Pingnan,0.460875,3687,Baseline,Service-first
+1,南乡镇,food,kg,Pingnan,0.0153625,122.9,Baseline,Service-first
+1,南乡镇,tent,set,Pingnan,0.153625,61.45,Baseline,Service-first
+1,南乡镇,medkit,kit,Pingnan,0.002458,4.916,Baseline,Service-first
+1,平南镇,water,L,Pingnan,0.2964375,2371.5,Baseline,Service-first
+1,平南镇,food,kg,Pingnan,0.00988125,79.05,Baseline,Service-first
+1,平南镇,tent,set,Pingnan,0.0988125,39.525,Baseline,Service-first
+1,平南镇,medkit,kit,Pingnan,0.001581,3.162,Baseline,Service-first
+1,平山镇,water,L,Pingnan,1.58475,12678,Baseline,Service-first
+1,平山镇,food,kg,Pingnan,0.052825,422.6,Baseline,Service-first
+1,平山镇,tent,set,Pingnan,0.52825,211.3,Baseline,Service-first
+1,平山镇,medkit,kit,Pingnan,0.008452,16.904,Baseline,Service-first
+1,平马镇,water,L,Pingnan,0.580875,4647,Baseline,Service-first
+1,平马镇,food,kg,Pingnan,0.0193625,154.9,Baseline,Service-first
+1,平马镇,tent,set,Pingnan,0.193625,77.45,Baseline,Service-first
+1,平马镇,medkit,kit,Pingnan,0.003098,6.196,Baseline,Service-first
+1,新福镇,water,L,Pingnan,0.0230625,184.5,Baseline,Service-first
+1,新福镇,food,kg,Pingnan,0.00076875,6.15,Baseline,Service-first
+1,新福镇,tent,set,Pingnan,0.0076875,3.075,Baseline,Service-first
+1,新福镇,medkit,kit,Pingnan,0.000123,0.246,Baseline,Service-first
+1,沙坪镇,water,L,Pingnan,0.0718125,574.5,Baseline,Service-first
+1,沙坪镇,food,kg,Pingnan,0.00239375,19.15,Baseline,Service-first
+1,沙坪镇,tent,set,Pingnan,0.0239375,9.575,Baseline,Service-first
+1,沙坪镇,medkit,kit,Pingnan,0.000383,0.766,Baseline,Service-first
+1,灵城街道,water,L,Pingnan,0.3673125,2938.5,Baseline,Service-first
+1,灵城街道,food,kg,Pingnan,0.01224375,97.95,Baseline,Service-first
+1,灵城街道,tent,set,Pingnan,0.1224375,48.975,Baseline,Service-first
+1,灵城街道,medkit,kit,Pingnan,0.001959,3.918,Baseline,Service-first
+1,灵山县,water,L,Pingnan,0.009,72,Baseline,Service-first
+1,灵山县,food,kg,Pingnan,0.0003,2.4,Baseline,Service-first
+1,灵山县,tent,set,Pingnan,0.003,1.2,Baseline,Service-first
+1,灵山县,medkit,kit,Pingnan,4.8e-05,0.096,Baseline,Service-first
+1,烟墩镇,water,L,Pingnan,0.5923125,4738.5,Baseline,Service-first
+1,烟墩镇,food,kg,Pingnan,0.01974375,157.95,Baseline,Service-first
+1,烟墩镇,tent,set,Pingnan,0.1974375,78.975,Baseline,Service-first
+1,烟墩镇,medkit,kit,Pingnan,0.003159,6.318,Baseline,Service-first
+1,百合镇,water,L,Pingnan,0.39832575,3186.606,Baseline,Service-first
+1,百合镇,food,kg,Pingnan,0.04018125,321.45,Baseline,Service-first
+1,百合镇,tent,set,Pingnan,0.4018125,160.725,Baseline,Service-first
+1,百合镇,medkit,kit,Pingnan,0.006429,12.858,Baseline,Service-first
+1,石塘镇,water,L,Pingnan,0.565125,4521,Baseline,Service-first
+1,石塘镇,food,kg,Pingnan,0.0188375,150.7,Baseline,Service-first
+1,石塘镇,tent,set,Pingnan,0.188375,75.35,Baseline,Service-first
+1,石塘镇,medkit,kit,Pingnan,0.003014,6.028,Baseline,Service-first
+1,莲塘镇,water,L,Pingnan,1.3018125,10414.5,Baseline,Service-first
+1,莲塘镇,food,kg,Pingnan,0.04339375,347.15,Baseline,Service-first
+1,莲塘镇,tent,set,Pingnan,0.4339375,173.575,Baseline,Service-first
+1,莲塘镇,medkit,kit,Pingnan,0.006943,13.886,Baseline,Service-first
+1,马山镇,water,L,Pingnan,0.5465625,4372.5,Baseline,Service-first
+1,马山镇,food,kg,Pingnan,0.01821875,145.75,Baseline,Service-first
+1,马山镇,tent,set,Pingnan,0.1821875,72.875,Baseline,Service-first
+1,马山镇,medkit,kit,Pingnan,0.002915,5.83,Baseline,Service-first
+2,丰塘镇,water,L,Pingnan,0.5075625,4060.5,Baseline,Service-first
+2,丰塘镇,food,kg,Pingnan,0.01691875,135.35,Baseline,Service-first
+2,佛子镇,water,L,Pingnan,0.18825,1506,Baseline,Service-first
+2,佛子镇,food,kg,Pingnan,0.006275,50.2,Baseline,Service-first
+2,南乡镇,water,L,Pingnan,0.460875,3687,Baseline,Service-first
+2,南乡镇,food,kg,Pingnan,0.0153625,122.9,Baseline,Service-first
+2,平南镇,water,L,Pingnan,0.2964375,2371.5,Baseline,Service-first
+2,平南镇,food,kg,Pingnan,0.00988125,79.05,Baseline,Service-first
+2,平山镇,water,L,Pingnan,1.58475,12678,Baseline,Service-first
+2,平山镇,food,kg,Pingnan,0.052825,422.6,Baseline,Service-first
+2,新福镇,water,L,Pingnan,0.0230625,184.5,Baseline,Service-first
+2,新福镇,food,kg,Pingnan,0.00076875,6.15,Baseline,Service-first
+2,沙坪镇,water,L,Pingnan,0.0718125,574.5,Baseline,Service-first
+2,沙坪镇,food,kg,Pingnan,0.00239375,19.15,Baseline,Service-first
+2,灵城街道,water,L,Pingnan,0.3673125,2938.5,Baseline,Service-first
+2,灵城街道,food,kg,Pingnan,0.01224375,97.95,Baseline,Service-first
+2,灵山县,water,L,Pingnan,0.009,72,Baseline,Service-first
+2,灵山县,food,kg,Pingnan,0.0003,2.4,Baseline,Service-first
+2,烟墩镇,water,L,Pingnan,0.5923125,4738.5,Baseline,Service-first
+2,烟墩镇,food,kg,Pingnan,0.01974375,157.95,Baseline,Service-first
+3,丰塘镇,water,L,Pingnan,0.5075625,4060.5,Baseline,Service-first
+3,丰塘镇,food,kg,Pingnan,0.01691875,135.35,Baseline,Service-first
+3,佛子镇,water,L,Pingnan,0.18825,1506,Baseline,Service-first
+3,佛子镇,food,kg,Pingnan,0.006275,50.2,Baseline,Service-first
+3,南乡镇,water,L,Pingnan,0.460875,3687,Baseline,Service-first
+3,南乡镇,food,kg,Pingnan,0.0153625,122.9,Baseline,Service-first
+3,平南镇,water,L,Pingnan,0.2964375,2371.5,Baseline,Service-first
+3,平南镇,food,kg,Pingnan,0.00988125,79.05,Baseline,Service-first
+3,平山镇,water,L,Pingnan,1.58475,12678,Baseline,Service-first
+3,平山镇,food,kg,Pingnan,0.052825,422.6,Baseline,Service-first
+3,新福镇,water,L,Pingnan,0.0230625,184.5,Baseline,Service-first
+3,新福镇,food,kg,Pingnan,0.00076875,6.15,Baseline,Service-first
+3,沙坪镇,water,L,Pingnan,0.07181249094,574.4999275,Baseline,Service-first
+3,沙坪镇,food,kg,Pingnan,0.00239375,19.15,Baseline,Service-first
+3,灵城街道,water,L,Pingnan,0.3673125,2938.5,Baseline,Service-first
+3,灵城街道,food,kg,Pingnan,0.01224375,97.95,Baseline,Service-first
+3,灵山县,water,L,Pingnan,0.009,72,Baseline,Service-first
+3,灵山县,food,kg,Pingnan,0.0003,2.4,Baseline,Service-first
+3,烟墩镇,water,L,Pingnan,0.5923125,4738.5,Baseline,Service-first
+3,烟墩镇,food,kg,Pingnan,0.01974375,157.95,Baseline,Service-first
+1,校椅镇,water,L,Hengzhou,2.520296433,20162.37146,Higher demand,Service-first
+1,校椅镇,food,kg,Hengzhou,0.0840098811,672.0790488,Higher demand,Service-first
+1,校椅镇,tent,set,Hengzhou,0.840098811,336.0395244,Higher demand,Service-first
+1,校椅镇,medkit,kit,Hengzhou,0.01344158098,26.88316195,Higher demand,Service-first
+1,横州市,water,L,Hengzhou,0.7162564937,5730.051949,Higher demand,Service-first
+1,横州市,food,kg,Hengzhou,0.02387521646,191.0017316,Higher demand,Service-first
+1,横州市,tent,set,Hengzhou,0.2387521646,95.50086582,Higher demand,Service-first
+1,横州市,medkit,kit,Hengzhou,0.003820034633,7.640069266,Higher demand,Service-first
+1,横州镇,water,L,Hengzhou,1.143675187,9149.401496,Higher demand,Service-first
+1,横州镇,food,kg,Hengzhou,0.03812250623,304.9800499,Higher demand,Service-first
+1,横州镇,tent,set,Hengzhou,0.3812250623,152.4900249,Higher demand,Service-first
+1,横州镇,medkit,kit,Hengzhou,0.006099600997,12.19920199,Higher demand,Service-first
+1,陶圩镇,water,L,Hengzhou,3.816716858,30533.73487,Higher demand,Service-first
+1,陶圩镇,food,kg,Hengzhou,0.1272238953,1017.791162,Higher demand,Service-first
+1,陶圩镇,tent,set,Hengzhou,1.272238953,508.8955811,Higher demand,Service-first
+1,陶圩镇,medkit,kit,Hengzhou,0.02035582324,40.71164649,Higher demand,Service-first
+1,马岭镇,water,L,Hengzhou,0.7221128884,5776.903107,Higher demand,Service-first
+1,马岭镇,medkit,kit,Hengzhou,0.03167861015,63.3572203,Higher demand,Service-first
+2,平马镇,water,L,Hengzhou,0.260679375,2085.435,Higher demand,Service-first
+2,平马镇,food,kg,Hengzhou,0.022266875,178.135,Higher demand,Service-first
+2,校椅镇,water,L,Hengzhou,2.839134375,22713.075,Higher demand,Service-first
+2,校椅镇,food,kg,Hengzhou,0.0946378125,757.1025,Higher demand,Service-first
+2,横州市,water,L,Hengzhou,0.80686875,6454.95,Higher demand,Service-first
+2,横州市,food,kg,Hengzhou,0.026895625,215.165,Higher demand,Service-first
+2,横州镇,water,L,Hengzhou,1.288359375,10306.875,Higher demand,Service-first
+2,横州镇,food,kg,Hengzhou,0.0429453125,343.5625,Higher demand,Service-first
+2,莲塘镇,water,L,Hengzhou,1.497084375,11976.675,Higher demand,Service-first
+2,莲塘镇,food,kg,Hengzhou,0.0499028125,399.2225,Higher demand,Service-first
+2,陶圩镇,water,L,Hengzhou,4.2995625,34396.5,Higher demand,Service-first
+2,陶圩镇,food,kg,Hengzhou,0.14331875,1146.55,Higher demand,Service-first
+2,马岭镇,water,L,Hengzhou,0.6283440625,5026.7525,Higher demand,Service-first
+3,平马镇,water,L,Hengzhou,0.2606793829,2085.435063,Higher demand,Service-first
+3,平马镇,food,kg,Hengzhou,0.022266875,178.135,Higher demand,Service-first
+3,校椅镇,water,L,Hengzhou,2.839134375,22713.075,Higher demand,Service-first
+3,校椅镇,food,kg,Hengzhou,0.0946378125,757.1025,Higher demand,Service-first
+3,横州市,water,L,Hengzhou,0.80686875,6454.95,Higher demand,Service-first
+3,横州市,food,kg,Hengzhou,0.026895625,215.165,Higher demand,Service-first
+3,横州镇,water,L,Hengzhou,1.288359375,10306.875,Higher demand,Service-first
+3,横州镇,food,kg,Hengzhou,0.0429453125,343.5625,Higher demand,Service-first
+3,莲塘镇,water,L,Hengzhou,1.497084375,11976.675,Higher demand,Service-first
+3,莲塘镇,food,kg,Hengzhou,0.0499028125,399.2225,Higher demand,Service-first
+3,陶圩镇,water,L,Hengzhou,4.2995625,34396.5,Higher demand,Service-first
+3,陶圩镇,food,kg,Hengzhou,0.14331875,1146.55,Higher demand,Service-first
+3,马岭镇,water,L,Hengzhou,0.3826106171,3060.884937,Higher demand,Service-first
+3,马岭镇,food,kg,Hengzhou,0.2457334375,1965.8675,Higher demand,Service-first
+1,大岭乡,water,L,Nayang,1.223684598,9789.47678,Higher demand,Service-first
+1,大岭乡,food,kg,Nayang,0.04078948658,326.3158927,Higher demand,Service-first
+1,大岭乡,tent,set,Nayang,0.4078948658,163.1579463,Higher demand,Service-first
+1,大岭乡,medkit,kit,Nayang,0.006526317854,13.05263571,Higher demand,Service-first
+1,百合镇,water,L,Nayang,0.3234536741,2587.629392,Higher demand,Service-first
+1,那阳镇,water,L,Nayang,1.292209404,10337.67523,Higher demand,Service-first
+1,那阳镇,food,kg,Nayang,0.04307364679,344.5891743,Higher demand,Service-first
+1,那阳镇,tent,set,Nayang,0.4307364679,172.2945872,Higher demand,Service-first
+1,那阳镇,medkit,kit,Nayang,0.006891783487,13.78356697,Higher demand,Service-first
+1,马岭镇,water,L,Nayang,5.822006102,46576.04882,Higher demand,Service-first
+1,马岭镇,food,kg,Nayang,0.2181372997,1745.098397,Higher demand,Service-first
+1,马岭镇,tent,set,Nayang,2.181372997,872.5491987,Higher demand,Service-first
+1,马岭镇,medkit,kit,Nayang,0.003223357799,6.446715597,Higher demand,Service-first
+2,大岭乡,water,L,Nayang,1.378490625,11027.925,Higher demand,Service-first
+2,大岭乡,food,kg,Nayang,0.0459496875,367.5975,Higher demand,Service-first
+2,百合镇,water,L,Nayang,1.386253125,11090.025,Higher demand,Service-first
+2,百合镇,food,kg,Nayang,0.0462084375,369.6675,Higher demand,Service-first
+2,那阳镇,water,L,Nayang,1.455684375,11645.475,Higher demand,Service-first
+2,那阳镇,food,kg,Nayang,0.0485228125,388.1825,Higher demand,Service-first
+2,马山镇,water,L,Nayang,0.628546875,5028.375,Higher demand,Service-first
+2,马山镇,food,kg,Nayang,0.0209515625,167.6125,Higher demand,Service-first
+2,马岭镇,water,L,Nayang,6.743659062,53949.2725,Higher demand,Service-first
+2,马岭镇,food,kg,Nayang,0.2457334375,1965.8675,Higher demand,Service-first
+3,大岭乡,water,L,Nayang,1.378490625,11027.925,Higher demand,Service-first
+3,大岭乡,food,kg,Nayang,0.04594967962,367.597437,Higher demand,Service-first
+3,百合镇,water,L,Nayang,1.386253125,11090.025,Higher demand,Service-first
+3,百合镇,food,kg,Nayang,0.0462084375,369.6675,Higher demand,Service-first
+3,那阳镇,water,L,Nayang,1.455684375,11645.475,Higher demand,Service-first
+3,那阳镇,food,kg,Nayang,0.0485228125,388.1825,Higher demand,Service-first
+3,马山镇,water,L,Nayang,0.628546875,5028.375,Higher demand,Service-first
+3,马山镇,food,kg,Nayang,0.0209515625,167.6125,Higher demand,Service-first
+3,马岭镇,water,L,Nayang,6.989392508,55915.14006,Higher demand,Service-first
+1,丰塘镇,water,L,Pingnan,0.518147068,4145.176544,Higher demand,Service-first
+1,丰塘镇,food,kg,Pingnan,0.01727156893,138.1725515,Higher demand,Service-first
+1,丰塘镇,tent,set,Pingnan,0.1727156893,69.08627573,Higher demand,Service-first
+1,丰塘镇,medkit,kit,Pingnan,0.002763451029,5.526902058,Higher demand,Service-first
+1,乐民镇,water,L,Pingnan,0.507810924,4062.487392,Higher demand,Service-first
+1,乐民镇,food,kg,Pingnan,0.0169270308,135.4162464,Higher demand,Service-first
+1,乐民镇,tent,set,Pingnan,0.169270308,67.7081232,Higher demand,Service-first
+1,乐民镇,medkit,kit,Pingnan,0.002708324928,5.416649856,Higher demand,Service-first
+1,佛子镇,water,L,Pingnan,0.1921757134,1537.405707,Higher demand,Service-first
+1,佛子镇,food,kg,Pingnan,0.006405857114,51.24685691,Higher demand,Service-first
+1,佛子镇,tent,set,Pingnan,0.06405857114,25.62342846,Higher demand,Service-first
+1,佛子镇,medkit,kit,Pingnan,0.001024937138,2.049874277,Higher demand,Service-first
+1,南乡镇,water,L,Pingnan,0.4704859598,3763.887678,Higher demand,Service-first
+1,南乡镇,food,kg,Pingnan,0.01568286533,125.4629226,Higher demand,Service-first
+1,南乡镇,tent,set,Pingnan,0.1568286533,62.7314613,Higher demand,Service-first
+1,南乡镇,medkit,kit,Pingnan,0.002509258452,5.018516904,Higher demand,Service-first
+1,平南镇,water,L,Pingnan,0.3026193256,2420.954605,Higher demand,Service-first
+1,平南镇,food,kg,Pingnan,0.01008731085,80.69848683,Higher demand,Service-first
+1,平南镇,tent,set,Pingnan,0.1008731085,40.34924342,Higher demand,Service-first
+1,平南镇,medkit,kit,Pingnan,0.001613969737,3.227939473,Higher demand,Service-first
+1,平山镇,water,L,Pingnan,1.617797938,12942.38351,Higher demand,Service-first
+1,平山镇,food,kg,Pingnan,0.05392659794,431.4127835,Higher demand,Service-first
+1,平山镇,tent,set,Pingnan,0.5392659794,215.7063918,Higher demand,Service-first
+1,平山镇,medkit,kit,Pingnan,0.00862825567,17.25651134,Higher demand,Service-first
+1,平马镇,water,L,Pingnan,0.5929884066,4743.907253,Higher demand,Service-first
+1,平马镇,food,kg,Pingnan,0.01976628022,158.1302418,Higher demand,Service-first
+1,平马镇,tent,set,Pingnan,0.1976628022,79.06512088,Higher demand,Service-first
+1,平马镇,medkit,kit,Pingnan,0.003162604835,6.32520967,Higher demand,Service-first
+1,新福镇,water,L,Pingnan,0.023543439,188.347512,Higher demand,Service-first
+1,新福镇,food,kg,Pingnan,0.0007847812998,6.278250399,Higher demand,Service-first
+1,新福镇,tent,set,Pingnan,0.007847812998,3.139125199,Higher demand,Service-first
+1,新福镇,medkit,kit,Pingnan,0.000125565008,0.251130016,Higher demand,Service-first
+1,沙坪镇,water,L,Pingnan,0.07331005801,586.4804641,Higher demand,Service-first
+1,沙坪镇,food,kg,Pingnan,0.0024436686,19.5493488,Higher demand,Service-first
+1,沙坪镇,tent,set,Pingnan,0.024436686,9.774674401,Higher demand,Service-first
+1,沙坪镇,medkit,kit,Pingnan,0.0003909869761,0.7819739521,Higher demand,Service-first
+1,灵城街道,water,L,Pingnan,0.3749723333,2999.778666,Higher demand,Service-first
+1,灵城街道,food,kg,Pingnan,0.01249907778,99.99262221,Higher demand,Service-first
+1,灵城街道,tent,set,Pingnan,0.1249907778,49.9963111,Higher demand,Service-first
+1,灵城街道,medkit,kit,Pingnan,0.001999852444,3.999704888,Higher demand,Service-first
+1,灵山县,water,L,Pingnan,0.00918768351,73.50146808,Higher demand,Service-first
+1,灵山县,food,kg,Pingnan,0.000306256117,2.450048936,Higher demand,Service-first
+1,灵山县,tent,set,Pingnan,0.00306256117,1.225024468,Higher demand,Service-first
+1,灵山县,medkit,kit,Pingnan,4.900097872e-05,0.09800195744,Higher demand,Service-first
+1,烟墩镇,water,L,Pingnan,0.604664421,4837.315368,Higher demand,Service-first
+1,烟墩镇,food,kg,Pingnan,0.0201554807,161.2438456,Higher demand,Service-first
+1,烟墩镇,tent,set,Pingnan,0.201554807,80.6219228,Higher demand,Service-first
+1,烟墩镇,medkit,kit,Pingnan,0.003224876912,6.449753824,Higher demand,Service-first
+1,百合镇,water,L,Pingnan,0.9071216861,7256.973489,Higher demand,Service-first
+1,百合镇,food,kg,Pingnan,0.04101917867,328.1534294,Higher demand,Service-first
+1,百合镇,tent,set,Pingnan,0.4101917867,164.0767147,Higher demand,Service-first
+1,百合镇,medkit,kit,Pingnan,0.006563068588,13.12613718,Higher demand,Service-first
+1,石塘镇,water,L,Pingnan,0.5769099604,4615.279683,Higher demand,Service-first
+1,石塘镇,food,kg,Pingnan,0.01923033201,153.8426561,Higher demand,Service-first
+1,石塘镇,tent,set,Pingnan,0.1923033201,76.92132806,Higher demand,Service-first
+1,石塘镇,medkit,kit,Pingnan,0.003076853122,6.153706245,Higher demand,Service-first
+1,莲塘镇,water,L,Pingnan,1.328960138,10631.6811,Higher demand,Service-first
+1,莲塘镇,food,kg,Pingnan,0.04429867126,354.3893701,Higher demand,Service-first
+1,莲塘镇,tent,set,Pingnan,0.4429867126,177.194685,Higher demand,Service-first
+1,莲塘镇,medkit,kit,Pingnan,0.007087787401,14.1755748,Higher demand,Service-first
+1,马山镇,water,L,Pingnan,0.5579603632,4463.682905,Higher demand,Service-first
+1,马山镇,food,kg,Pingnan,0.01859867877,148.7894302,Higher demand,Service-first
+1,马山镇,tent,set,Pingnan,0.1859867877,74.39471509,Higher demand,Service-first
+1,马山镇,medkit,kit,Pingnan,0.002975788604,5.951577207,Higher demand,Service-first
+2,丰塘镇,water,L,Pingnan,0.583696875,4669.575,Higher demand,Service-first
+2,丰塘镇,food,kg,Pingnan,0.0194565625,155.6525,Higher demand,Service-first
+2,乐民镇,water,L,Pingnan,0.572053125,4576.425,Higher demand,Service-first
+2,乐民镇,food,kg,Pingnan,0.0190684375,152.5475,Higher demand,Service-first
+2,佛子镇,water,L,Pingnan,0.2164875,1731.9,Higher demand,Service-first
+2,佛子镇,food,kg,Pingnan,0.00721625,57.73,Higher demand,Service-first
+2,南乡镇,water,L,Pingnan,0.53000625,4240.05,Higher demand,Service-first
+2,南乡镇,food,kg,Pingnan,0.017666875,141.335,Higher demand,Service-first
+2,平南镇,water,L,Pingnan,0.340903125,2727.225,Higher demand,Service-first
+2,平南镇,food,kg,Pingnan,0.0113634375,90.9075,Higher demand,Service-first
+2,平山镇,water,L,Pingnan,1.8224625,14579.7,Higher demand,Service-first
+2,平山镇,food,kg,Pingnan,0.06074875,485.99,Higher demand,Service-first
+2,平马镇,water,L,Pingnan,0.407326875,3258.615,Higher demand,Service-first
+2,新福镇,water,L,Pingnan,0.026521875,212.175,Higher demand,Service-first
+2,新福镇,food,kg,Pingnan,0.0008840625,7.0725,Higher demand,Service-first
+2,沙坪镇,water,L,Pingnan,0.082584375,660.675,Higher demand,Service-first
+2,沙坪镇,food,kg,Pingnan,0.0027528125,22.0225,Higher demand,Service-first
+2,灵城街道,water,L,Pingnan,0.422409375,3379.275,Higher demand,Service-first
+2,灵城街道,food,kg,Pingnan,0.0140803125,112.6425,Higher demand,Service-first
+2,灵山县,water,L,Pingnan,0.01035,82.8,Higher demand,Service-first
+2,灵山县,food,kg,Pingnan,0.000345,2.76,Higher demand,Service-first
+2,烟墩镇,water,L,Pingnan,0.681159375,5449.275,Higher demand,Service-first
+2,烟墩镇,food,kg,Pingnan,0.0227053125,181.6425,Higher demand,Service-first
+2,石塘镇,water,L,Pingnan,0.64989375,5199.15,Higher demand,Service-first
+2,石塘镇,food,kg,Pingnan,0.021663125,173.305,Higher demand,Service-first
+3,丰塘镇,water,L,Pingnan,0.583696875,4669.575,Higher demand,Service-first
+3,丰塘镇,food,kg,Pingnan,0.0194565625,155.6525,Higher demand,Service-first
+3,乐民镇,water,L,Pingnan,0.572053125,4576.425,Higher demand,Service-first
+3,乐民镇,food,kg,Pingnan,0.0190684375,152.5475,Higher demand,Service-first
+3,佛子镇,water,L,Pingnan,0.2164875,1731.9,Higher demand,Service-first
+3,佛子镇,food,kg,Pingnan,0.00721625,57.73,Higher demand,Service-first
+3,南乡镇,water,L,Pingnan,0.53000625,4240.05,Higher demand,Service-first
+3,南乡镇,food,kg,Pingnan,0.017666875,141.335,Higher demand,Service-first
+3,平南镇,water,L,Pingnan,0.340903125,2727.225,Higher demand,Service-first
+3,平南镇,food,kg,Pingnan,0.0113634375,90.9075,Higher demand,Service-first
+3,平山镇,water,L,Pingnan,1.8224625,14579.7,Higher demand,Service-first
+3,平山镇,food,kg,Pingnan,0.06074875,485.99,Higher demand,Service-first
+3,平马镇,water,L,Pingnan,0.4073268671,3258.614937,Higher demand,Service-first
+3,新福镇,water,L,Pingnan,0.026521875,212.175,Higher demand,Service-first
+3,新福镇,food,kg,Pingnan,0.0008840625,7.0725,Higher demand,Service-first
+3,沙坪镇,water,L,Pingnan,0.082584375,660.675,Higher demand,Service-first
+3,沙坪镇,food,kg,Pingnan,0.0027528125,22.0225,Higher demand,Service-first
+3,灵城街道,water,L,Pingnan,0.422409375,3379.275,Higher demand,Service-first
+3,灵城街道,food,kg,Pingnan,0.0140803125,112.6425,Higher demand,Service-first
+3,灵山县,water,L,Pingnan,0.01035,82.8,Higher demand,Service-first
+3,灵山县,food,kg,Pingnan,0.000345,2.76,Higher demand,Service-first
+3,烟墩镇,water,L,Pingnan,0.681159375,5449.275,Higher demand,Service-first
+3,烟墩镇,food,kg,Pingnan,0.0227053125,181.6425,Higher demand,Service-first
+3,石塘镇,water,L,Pingnan,0.64989375,5199.15,Higher demand,Service-first
+3,石塘镇,food,kg,Pingnan,0.021663125,173.305,Higher demand,Service-first
+1,丰塘镇,water,L,Hengzhou,0.3454313786,2763.451029,Two depots,Service-first
+1,丰塘镇,food,kg,Hengzhou,0.01151437929,92.11503431,Two depots,Service-first
+1,丰塘镇,tent,set,Hengzhou,0.1151437929,46.05751715,Two depots,Service-first
+1,丰塘镇,medkit,kit,Hengzhou,0.001842300686,3.684601372,Two depots,Service-first
+1,佛子镇,water,L,Hengzhou,0.1281171423,1024.937138,Two depots,Service-first
+1,佛子镇,food,kg,Hengzhou,0.004270571409,34.16457128,Two depots,Service-first
+1,佛子镇,tent,set,Hengzhou,0.04270571409,17.08228564,Two depots,Service-first
+1,佛子镇,medkit,kit,Hengzhou,0.0006832914255,1.366582851,Two depots,Service-first
+1,南乡镇,water,L,Hengzhou,0.3136573065,2509.258452,Two depots,Service-first
+1,南乡镇,food,kg,Hengzhou,0.01045524355,83.6419484,Two depots,Service-first
+1,南乡镇,tent,set,Hengzhou,0.1045524355,41.8209742,Two depots,Service-first
+1,南乡镇,medkit,kit,Hengzhou,0.001672838968,3.345677936,Two depots,Service-first
+1,平南镇,water,L,Hengzhou,0.2017462171,1613.969737,Two depots,Service-first
+1,平南镇,food,kg,Hengzhou,0.006724873903,53.79899122,Two depots,Service-first
+1,平南镇,tent,set,Hengzhou,0.06724873903,26.89949561,Two depots,Service-first
+1,平南镇,medkit,kit,Hengzhou,0.001075979824,2.151959649,Two depots,Service-first
+1,平山镇,water,L,Hengzhou,0.3530065386,2824.052309,Two depots,Service-first
+1,平山镇,food,kg,Hengzhou,0.03595106529,287.6085223,Two depots,Service-first
+1,平山镇,medkit,kit,Hengzhou,0.005752170447,11.50434089,Two depots,Service-first
+1,平马镇,water,L,Hengzhou,0.3953256044,3162.604835,Two depots,Service-first
+1,平马镇,food,kg,Hengzhou,0.01317752015,105.4201612,Two depots,Service-first
+1,平马镇,tent,set,Hengzhou,0.1317752015,52.71008058,Two depots,Service-first
+1,平马镇,medkit,kit,Hengzhou,0.002108403223,4.216806447,Two depots,Service-first
+1,新福镇,water,L,Hengzhou,0.015695626,125.565008,Two depots,Service-first
+1,新福镇,food,kg,Hengzhou,0.0005231875332,4.185500266,Two depots,Service-first
+1,新福镇,tent,set,Hengzhou,0.005231875332,2.092750133,Two depots,Service-first
+1,新福镇,medkit,kit,Hengzhou,8.371000532e-05,0.1674200106,Two depots,Service-first
+1,校椅镇,water,L,Hengzhou,1.680197622,13441.58098,Two depots,Service-first
+1,校椅镇,food,kg,Hengzhou,0.0560065874,448.0526992,Two depots,Service-first
+1,校椅镇,tent,set,Hengzhou,0.560065874,224.0263496,Two depots,Service-first
+1,校椅镇,medkit,kit,Hengzhou,0.008961053984,17.92210797,Two depots,Service-first
+1,横州市,water,L,Hengzhou,0.4775043291,3820.034633,Two depots,Service-first
+1,横州市,food,kg,Hengzhou,0.01591681097,127.3344878,Two depots,Service-first
+1,横州市,tent,set,Hengzhou,0.1591681097,63.66724388,Two depots,Service-first
+1,横州市,medkit,kit,Hengzhou,0.002546689755,5.093379511,Two depots,Service-first
+1,横州镇,water,L,Hengzhou,0.7624501246,6099.600997,Two depots,Service-first
+1,横州镇,food,kg,Hengzhou,0.02541500415,203.3200332,Two depots,Service-first
+1,横州镇,tent,set,Hengzhou,0.2541500415,101.6600166,Two depots,Service-first
+1,横州镇,medkit,kit,Hengzhou,0.004066400665,8.13280133,Two depots,Service-first
+1,沙坪镇,water,L,Hengzhou,0.04887337201,390.9869761,Two depots,Service-first
+1,沙坪镇,food,kg,Hengzhou,0.0016291124,13.0328992,Two depots,Service-first
+1,沙坪镇,tent,set,Hengzhou,0.016291124,6.516449601,Two depots,Service-first
+1,沙坪镇,medkit,kit,Hengzhou,0.000260657984,0.5213159681,Two depots,Service-first
+1,灵城街道,water,L,Hengzhou,0.2499815555,1999.852444,Two depots,Service-first
+1,灵城街道,food,kg,Hengzhou,0.008332718517,66.66174814,Two depots,Service-first
+1,灵城街道,tent,set,Hengzhou,0.08332718517,33.33087407,Two depots,Service-first
+1,灵城街道,medkit,kit,Hengzhou,0.001333234963,2.666469925,Two depots,Service-first
+1,灵山县,water,L,Hengzhou,0.00612512234,49.00097872,Two depots,Service-first
+1,灵山县,food,kg,Hengzhou,0.0002041707447,1.633365957,Two depots,Service-first
+1,灵山县,tent,set,Hengzhou,0.002041707447,0.8166829787,Two depots,Service-first
+1,灵山县,medkit,kit,Hengzhou,3.266731915e-05,0.0653346383,Two depots,Service-first
+1,烟墩镇,water,L,Hengzhou,0.403109614,3224.876912,Two depots,Service-first
+1,烟墩镇,food,kg,Hengzhou,0.01343698713,107.4958971,Two depots,Service-first
+1,烟墩镇,tent,set,Hengzhou,0.1343698713,53.74794854,Two depots,Service-first
+1,烟墩镇,medkit,kit,Hengzhou,0.002149917941,4.299835883,Two depots,Service-first
+1,莲塘镇,water,L,Hengzhou,0.8859734252,7087.787401,Two depots,Service-first
+1,莲塘镇,food,kg,Hengzhou,0.02953244751,236.25958,Two depots,Service-first
+1,莲塘镇,tent,set,Hengzhou,0.2953244751,118.12979,Two depots,Service-first
+1,莲塘镇,medkit,kit,Hengzhou,0.004725191601,9.450383202,Two depots,Service-first
+1,陶圩镇,water,L,Hengzhou,2.544477906,20355.82324,Two depots,Service-first
+1,陶圩镇,food,kg,Hengzhou,0.08481593018,678.5274415,Two depots,Service-first
+1,陶圩镇,tent,set,Hengzhou,0.8481593018,339.2637207,Two depots,Service-first
+1,陶圩镇,medkit,kit,Hengzhou,0.01357054883,27.14109766,Two depots,Service-first
+2,丰塘镇,water,L,Hengzhou,0.3454313786,2763.451029,Two depots,Service-first
+2,丰塘镇,food,kg,Hengzhou,0.01151437929,92.11503431,Two depots,Service-first
+2,佛子镇,water,L,Hengzhou,0.1281171423,1024.937138,Two depots,Service-first
+2,佛子镇,food,kg,Hengzhou,0.004270571409,34.16457128,Two depots,Service-first
+2,南乡镇,water,L,Hengzhou,0.3136573065,2509.258452,Two depots,Service-first
+2,南乡镇,food,kg,Hengzhou,0.01045524355,83.6419484,Two depots,Service-first
+2,平南镇,water,L,Hengzhou,0.2017462171,1613.969737,Two depots,Service-first
+2,平南镇,food,kg,Hengzhou,0.006724873903,53.79899122,Two depots,Service-first
+2,平山镇,water,L,Hengzhou,0.2368364305,1894.691444,Two depots,Service-first
+2,平山镇,food,kg,Hengzhou,0.052825,422.6,Two depots,Service-first
+2,平马镇,water,L,Hengzhou,0.3953256044,3162.604835,Two depots,Service-first
+2,平马镇,food,kg,Hengzhou,0.01317752015,105.4201612,Two depots,Service-first
+2,新福镇,water,L,Hengzhou,0.015695626,125.565008,Two depots,Service-first
+2,新福镇,food,kg,Hengzhou,0.0005231875332,4.185500266,Two depots,Service-first
+2,校椅镇,water,L,Hengzhou,2.4688125,19750.5,Two depots,Service-first
+2,校椅镇,food,kg,Hengzhou,0.08229375,658.35,Two depots,Service-first
+2,横州市,water,L,Hengzhou,0.4775043291,3820.034633,Two depots,Service-first
+2,横州市,food,kg,Hengzhou,0.01591681097,127.3344878,Two depots,Service-first
+2,横州镇,water,L,Hengzhou,1.1203125,8962.5,Two depots,Service-first
+2,横州镇,food,kg,Hengzhou,0.03734375,298.75,Two depots,Service-first
+2,沙坪镇,water,L,Hengzhou,0.04887337201,390.9869761,Two depots,Service-first
+2,沙坪镇,food,kg,Hengzhou,0.0016291124,13.0328992,Two depots,Service-first
+2,灵城街道,water,L,Hengzhou,0.3673125,2938.5,Two depots,Service-first
+2,灵城街道,food,kg,Hengzhou,0.01224375,97.95,Two depots,Service-first
+2,灵山县,water,L,Hengzhou,0.00612512234,49.00097872,Two depots,Service-first
+2,灵山县,food,kg,Hengzhou,0.0002041707447,1.633365957,Two depots,Service-first
+2,烟墩镇,water,L,Hengzhou,0.403109614,3224.876912,Two depots,Service-first
+2,烟墩镇,food,kg,Hengzhou,0.01343698713,107.4958971,Two depots,Service-first
+2,莲塘镇,water,L,Hengzhou,1.3018125,10414.5,Two depots,Service-first
+2,莲塘镇,food,kg,Hengzhou,0.04339375,347.15,Two depots,Service-first
+2,陶圩镇,water,L,Hengzhou,3.73875,29910,Two depots,Service-first
+2,陶圩镇,food,kg,Hengzhou,0.124625,997,Two depots,Service-first
+3,丰塘镇,water,L,Hengzhou,0.3454313786,2763.451029,Two depots,Service-first
+3,丰塘镇,food,kg,Hengzhou,0.01151437929,92.11503431,Two depots,Service-first
+3,佛子镇,water,L,Hengzhou,0.1281171423,1024.937138,Two depots,Service-first
+3,佛子镇,food,kg,Hengzhou,0.004270571409,34.16457128,Two depots,Service-first
+3,南乡镇,water,L,Hengzhou,0.3136573065,2509.258452,Two depots,Service-first
+3,南乡镇,food,kg,Hengzhou,0.01045524355,83.6419484,Two depots,Service-first
+3,平南镇,water,L,Hengzhou,0.2017462171,1613.969737,Two depots,Service-first
+3,平南镇,food,kg,Hengzhou,0.006724873903,53.79899122,Two depots,Service-first
+3,平山镇,water,L,Hengzhou,0.2896614305,2317.291444,Two depots,Service-first
+3,平马镇,water,L,Hengzhou,0.3953256044,3162.604835,Two depots,Service-first
+3,平马镇,food,kg,Hengzhou,0.01317752015,105.4201612,Two depots,Service-first
+3,新福镇,water,L,Hengzhou,0.015695626,125.565008,Two depots,Service-first
+3,新福镇,food,kg,Hengzhou,0.0005231875332,4.185500266,Two depots,Service-first
+3,校椅镇,water,L,Hengzhou,2.4688125,19750.5,Two depots,Service-first
+3,校椅镇,food,kg,Hengzhou,0.08229375,658.35,Two depots,Service-first
+3,横州市,water,L,Hengzhou,0.4775043291,3820.034633,Two depots,Service-first
+3,横州市,food,kg,Hengzhou,0.01591681097,127.3344878,Two depots,Service-first
+3,横州镇,water,L,Hengzhou,1.1203125,8962.5,Two depots,Service-first
+3,横州镇,food,kg,Hengzhou,0.03734375,298.75,Two depots,Service-first
+3,沙坪镇,water,L,Hengzhou,0.04887337201,390.9869761,Two depots,Service-first
+3,沙坪镇,food,kg,Hengzhou,0.0016291124,13.0328992,Two depots,Service-first
+3,灵城街道,water,L,Hengzhou,0.3673125,2938.5,Two depots,Service-first
+3,灵城街道,food,kg,Hengzhou,0.01224375,97.95,Two depots,Service-first
+3,灵山县,water,L,Hengzhou,0.00612512234,49.00097872,Two depots,Service-first
+3,灵山县,food,kg,Hengzhou,0.0002041707447,1.633365957,Two depots,Service-first
+3,烟墩镇,water,L,Hengzhou,0.403109614,3224.876912,Two depots,Service-first
+3,烟墩镇,food,kg,Hengzhou,0.01343698713,107.4958971,Two depots,Service-first
+3,莲塘镇,water,L,Hengzhou,1.3018125,10414.5,Two depots,Service-first
+3,莲塘镇,food,kg,Hengzhou,0.04339375,347.15,Two depots,Service-first
+3,陶圩镇,water,L,Hengzhou,3.73875,29910,Two depots,Service-first
+3,陶圩镇,food,kg,Hengzhou,0.124625,997,Two depots,Service-first
+1,乐民镇,water,L,Nayang,0.338540616,2708.324928,Two depots,Service-first
+1,乐民镇,food,kg,Nayang,0.0112846872,90.2774976,Two depots,Service-first
+1,乐民镇,tent,set,Nayang,0.112846872,45.1387488,Two depots,Service-first
+1,乐民镇,medkit,kit,Nayang,0.001805549952,3.611099904,Two depots,Service-first
+1,大岭乡,water,L,Nayang,0.8157897317,6526.317854,Two depots,Service-first
+1,大岭乡,food,kg,Nayang,0.02719299106,217.5439285,Two depots,Service-first
+1,大岭乡,tent,set,Nayang,0.2719299106,108.7719642,Two depots,Service-first
+1,大岭乡,medkit,kit,Nayang,0.004350878569,8.701757138,Two depots,Service-first
+1,平山镇,water,L,Nayang,0.7255254201,5804.203361,Two depots,Service-first
+1,平山镇,tent,set,Nayang,0.3595106529,143.8042612,Two depots,Service-first
+1,百合镇,water,L,Nayang,0.8203835735,6563.068588,Two depots,Service-first
+1,百合镇,food,kg,Nayang,0.02734611912,218.7689529,Two depots,Service-first
+1,百合镇,tent,set,Nayang,0.2734611912,109.3844765,Two depots,Service-first
+1,百合镇,medkit,kit,Nayang,0.004375379058,8.750758117,Two depots,Service-first
+1,石塘镇,water,L,Nayang,0.3846066403,3076.853122,Two depots,Service-first
+1,石塘镇,food,kg,Nayang,0.01282022134,102.5617707,Two depots,Service-first
+1,石塘镇,tent,set,Nayang,0.1282022134,51.28088537,Two depots,Service-first
+1,石塘镇,medkit,kit,Nayang,0.002051235415,4.10247083,Two depots,Service-first
+1,那阳镇,water,L,Nayang,0.8614729358,6891.783487,Two depots,Service-first
+1,那阳镇,food,kg,Nayang,0.02871576453,229.7261162,Two depots,Service-first
+1,那阳镇,tent,set,Nayang,0.2871576453,114.8630581,Two depots,Service-first
+1,那阳镇,medkit,kit,Nayang,0.004594522324,9.189044649,Two depots,Service-first
+1,马山镇,water,L,Nayang,0.3719735755,2975.788604,Two depots,Service-first
+1,马山镇,food,kg,Nayang,0.01239911918,99.19295346,Two depots,Service-first
+1,马山镇,tent,set,Nayang,0.1239911918,49.59647673,Two depots,Service-first
+1,马山镇,medkit,kit,Nayang,0.001983859069,3.967718138,Two depots,Service-first
+1,马岭镇,water,L,Nayang,4.362745994,34901.96795,Two depots,Service-first
+1,马岭镇,food,kg,Nayang,0.1454248665,1163.398932,Two depots,Service-first
+1,马岭镇,tent,set,Nayang,1.454248665,581.6994658,Two depots,Service-first
+1,马岭镇,medkit,kit,Nayang,0.02326797863,46.53595726,Two depots,Service-first
+2,乐民镇,water,L,Nayang,0.338540616,2708.324928,Two depots,Service-first
+2,乐民镇,food,kg,Nayang,0.0112846872,90.2774976,Two depots,Service-first
+2,大岭乡,water,L,Nayang,1.131231243,9049.849941,Two depots,Service-first
+2,大岭乡,food,kg,Nayang,0.02719299106,217.5439285,Two depots,Service-first
+2,平山镇,water,L,Nayang,1.347913569,10783.30856,Two depots,Service-first
+2,百合镇,water,L,Nayang,0.8203835735,6563.068588,Two depots,Service-first
+2,百合镇,food,kg,Nayang,0.02734611912,218.7689529,Two depots,Service-first
+2,石塘镇,water,L,Nayang,0.3846066403,3076.853122,Two depots,Service-first
+2,石塘镇,food,kg,Nayang,0.01282022134,102.5617707,Two depots,Service-first
+2,那阳镇,water,L,Nayang,0.8614731303,6891.785043,Two depots,Service-first
+2,那阳镇,food,kg,Nayang,0.02871576453,229.7261162,Two depots,Service-first
+2,马山镇,water,L,Nayang,0.3719735755,2975.788604,Two depots,Service-first
+2,马山镇,food,kg,Nayang,0.01239911918,99.19295346,Two depots,Service-first
+2,马岭镇,water,L,Nayang,6.4104375,51283.5,Two depots,Service-first
+2,马岭镇,food,kg,Nayang,0.21368125,1709.45,Two depots,Service-first
+3,乐民镇,water,L,Nayang,0.338540616,2708.324928,Two depots,Service-first
+3,乐民镇,food,kg,Nayang,0.0112846872,90.2774976,Two depots,Service-first
+3,大岭乡,water,L,Nayang,1.131231437,9049.851497,Two depots,Service-first
+3,大岭乡,food,kg,Nayang,0.02719299106,217.5439285,Two depots,Service-first
+3,平山镇,water,L,Nayang,1.295088569,10360.70856,Two depots,Service-first
+3,平山镇,food,kg,Nayang,0.052825,422.6,Two depots,Service-first
+3,百合镇,water,L,Nayang,0.8203835735,6563.068588,Two depots,Service-first
+3,百合镇,food,kg,Nayang,0.02734611912,218.7689529,Two depots,Service-first
+3,石塘镇,water,L,Nayang,0.3846066403,3076.853122,Two depots,Service-first
+3,石塘镇,food,kg,Nayang,0.01282022134,102.5617707,Two depots,Service-first
+3,那阳镇,water,L,Nayang,0.8614729358,6891.783487,Two depots,Service-first
+3,那阳镇,food,kg,Nayang,0.02871576453,229.7261162,Two depots,Service-first
+3,马山镇,water,L,Nayang,0.3719735755,2975.788604,Two depots,Service-first
+3,马山镇,food,kg,Nayang,0.01239911918,99.19295346,Two depots,Service-first
+3,马岭镇,water,L,Nayang,6.4104375,51283.5,Two depots,Service-first
+3,马岭镇,food,kg,Nayang,0.21368125,1709.45,Two depots,Service-first
+1,丰塘镇,water,L,Hengzhou,0.3045375,2436.3,"Two depots, low stock",Service-first
+1,丰塘镇,food,kg,Hengzhou,0.01015125,81.21,"Two depots, low stock",Service-first
+1,丰塘镇,tent,set,Hengzhou,0.1015125,40.605,"Two depots, low stock",Service-first
+1,丰塘镇,medkit,kit,Hengzhou,0.0016242,3.2484,"Two depots, low stock",Service-first
+1,佛子镇,water,L,Hengzhou,0.11295,903.6,"Two depots, low stock",Service-first
+1,佛子镇,food,kg,Hengzhou,0.003765,30.12,"Two depots, low stock",Service-first
+1,佛子镇,tent,set,Hengzhou,0.03765,15.06,"Two depots, low stock",Service-first
+1,佛子镇,medkit,kit,Hengzhou,0.0006024,1.2048,"Two depots, low stock",Service-first
+1,南乡镇,water,L,Hengzhou,0.276525,2212.2,"Two depots, low stock",Service-first
+1,南乡镇,food,kg,Hengzhou,0.0092175,73.74,"Two depots, low stock",Service-first
+1,南乡镇,tent,set,Hengzhou,0.092175,36.87,"Two depots, low stock",Service-first
+1,南乡镇,medkit,kit,Hengzhou,0.0014748,2.9496,"Two depots, low stock",Service-first
+1,平南镇,water,L,Hengzhou,0.1778625,1422.9,"Two depots, low stock",Service-first
+1,平南镇,food,kg,Hengzhou,0.00592875,47.43,"Two depots, low stock",Service-first
+1,平南镇,tent,set,Hengzhou,0.0592875,23.715,"Two depots, low stock",Service-first
+1,平南镇,medkit,kit,Hengzhou,0.0009486,1.8972,"Two depots, low stock",Service-first
+1,平山镇,tent,set,Hengzhou,0.08454375,33.8175,"Two depots, low stock",Service-first
+1,平山镇,medkit,kit,Hengzhou,0.0013527,2.7054,"Two depots, low stock",Service-first
+1,平马镇,water,L,Hengzhou,0.348525,2788.2,"Two depots, low stock",Service-first
+1,平马镇,food,kg,Hengzhou,0.0116175,92.94,"Two depots, low stock",Service-first
+1,平马镇,tent,set,Hengzhou,0.116175,46.47,"Two depots, low stock",Service-first
+1,平马镇,medkit,kit,Hengzhou,0.0018588,3.7176,"Two depots, low stock",Service-first
+1,新福镇,water,L,Hengzhou,0.0138375,110.7,"Two depots, low stock",Service-first
+1,新福镇,food,kg,Hengzhou,0.00046125,3.69,"Two depots, low stock",Service-first
+1,新福镇,tent,set,Hengzhou,0.0046125,1.845,"Two depots, low stock",Service-first
+1,新福镇,medkit,kit,Hengzhou,7.38e-05,0.1476,"Two depots, low stock",Service-first
+1,校椅镇,water,L,Hengzhou,1.4812875,11850.3,"Two depots, low stock",Service-first
+1,校椅镇,food,kg,Hengzhou,0.04937625,395.01,"Two depots, low stock",Service-first
+1,校椅镇,tent,set,Hengzhou,0.4937625,197.505,"Two depots, low stock",Service-first
+1,校椅镇,medkit,kit,Hengzhou,0.0079002,15.8004,"Two depots, low stock",Service-first
+1,横州市,water,L,Hengzhou,0.420975,3367.8,"Two depots, low stock",Service-first
+1,横州市,food,kg,Hengzhou,0.0140325,112.26,"Two depots, low stock",Service-first
+1,横州市,tent,set,Hengzhou,0.1403249915,56.12999658,"Two depots, low stock",Service-first
+1,横州市,medkit,kit,Hengzhou,0.0022452,4.4904,"Two depots, low stock",Service-first
+1,横州镇,water,L,Hengzhou,0.6721875,5377.5,"Two depots, low stock",Service-first
+1,横州镇,food,kg,Hengzhou,0.02240625,179.25,"Two depots, low stock",Service-first
+1,横州镇,tent,set,Hengzhou,0.2240625,89.625,"Two depots, low stock",Service-first
+1,横州镇,medkit,kit,Hengzhou,0.003585,7.17,"Two depots, low stock",Service-first
+1,沙坪镇,water,L,Hengzhou,0.0430875,344.7,"Two depots, low stock",Service-first
+1,沙坪镇,food,kg,Hengzhou,0.00143625,11.49,"Two depots, low stock",Service-first
+1,沙坪镇,tent,set,Hengzhou,0.0143625,5.745,"Two depots, low stock",Service-first
+1,沙坪镇,medkit,kit,Hengzhou,0.0002298,0.4596,"Two depots, low stock",Service-first
+1,灵城街道,water,L,Hengzhou,0.2203875,1763.1,"Two depots, low stock",Service-first
+1,灵城街道,food,kg,Hengzhou,0.00734625,58.77,"Two depots, low stock",Service-first
+1,灵城街道,tent,set,Hengzhou,0.0734625,29.385,"Two depots, low stock",Service-first
+1,灵城街道,medkit,kit,Hengzhou,0.0011754,2.3508,"Two depots, low stock",Service-first
+1,灵山县,water,L,Hengzhou,0.0054,43.2,"Two depots, low stock",Service-first
+1,灵山县,food,kg,Hengzhou,0.00018,1.44,"Two depots, low stock",Service-first
+1,灵山县,tent,set,Hengzhou,0.0018,0.72,"Two depots, low stock",Service-first
+1,灵山县,medkit,kit,Hengzhou,2.88e-05,0.0576,"Two depots, low stock",Service-first
+1,烟墩镇,water,L,Hengzhou,0.3553875,2843.1,"Two depots, low stock",Service-first
+1,烟墩镇,food,kg,Hengzhou,0.01184625,94.77,"Two depots, low stock",Service-first
+1,烟墩镇,tent,set,Hengzhou,0.1184625,47.385,"Two depots, low stock",Service-first
+1,烟墩镇,medkit,kit,Hengzhou,0.0018954,3.7908,"Two depots, low stock",Service-first
+1,莲塘镇,water,L,Hengzhou,0.7810875,6248.7,"Two depots, low stock",Service-first
+1,莲塘镇,food,kg,Hengzhou,0.02603625,208.29,"Two depots, low stock",Service-first
+1,莲塘镇,tent,set,Hengzhou,0.2603625,104.145,"Two depots, low stock",Service-first
+1,莲塘镇,medkit,kit,Hengzhou,0.0041658,8.3316,"Two depots, low stock",Service-first
+1,陶圩镇,water,L,Hengzhou,2.24325,17946,"Two depots, low stock",Service-first
+1,陶圩镇,food,kg,Hengzhou,0.074775,598.2,"Two depots, low stock",Service-first
+1,陶圩镇,tent,set,Hengzhou,0.74775,299.1,"Two depots, low stock",Service-first
+1,陶圩镇,medkit,kit,Hengzhou,0.011964,23.928,"Two depots, low stock",Service-first
+2,丰塘镇,water,L,Hengzhou,0.3045375,2436.3,"Two depots, low stock",Service-first
+2,丰塘镇,food,kg,Hengzhou,0.01015125,81.21,"Two depots, low stock",Service-first
+2,佛子镇,water,L,Hengzhou,0.11295,903.6,"Two depots, low stock",Service-first
+2,佛子镇,food,kg,Hengzhou,0.003765,30.12,"Two depots, low stock",Service-first
+2,南乡镇,water,L,Hengzhou,0.276525,2212.2,"Two depots, low stock",Service-first
+2,南乡镇,food,kg,Hengzhou,0.0092175,73.74,"Two depots, low stock",Service-first
+2,平南镇,water,L,Hengzhou,0.1778625,1422.9,"Two depots, low stock",Service-first
+2,平南镇,food,kg,Hengzhou,0.00592875,47.43,"Two depots, low stock",Service-first
+2,平山镇,food,kg,Hengzhou,0.025363125,202.905,"Two depots, low stock",Service-first
+2,平马镇,water,L,Hengzhou,0.348525,2788.2,"Two depots, low stock",Service-first
+2,平马镇,food,kg,Hengzhou,0.0116175,92.94,"Two depots, low stock",Service-first
+2,新福镇,water,L,Hengzhou,0.0138375,110.7,"Two depots, low stock",Service-first
+2,新福镇,food,kg,Hengzhou,0.00046125,3.69,"Two depots, low stock",Service-first
+2,校椅镇,water,L,Hengzhou,1.4812875,11850.3,"Two depots, low stock",Service-first
+2,校椅镇,food,kg,Hengzhou,0.04937625,395.01,"Two depots, low stock",Service-first
+2,横州市,water,L,Hengzhou,0.420975,3367.8,"Two depots, low stock",Service-first
+2,横州市,food,kg,Hengzhou,0.0140325,112.26,"Two depots, low stock",Service-first
+2,横州镇,water,L,Hengzhou,0.6721875,5377.5,"Two depots, low stock",Service-first
+2,横州镇,food,kg,Hengzhou,0.02240625,179.25,"Two depots, low stock",Service-first
+2,沙坪镇,water,L,Hengzhou,0.0430875,344.7,"Two depots, low stock",Service-first
+2,沙坪镇,food,kg,Hengzhou,0.00143625,11.49,"Two depots, low stock",Service-first
+2,灵城街道,water,L,Hengzhou,0.2203875,1763.1,"Two depots, low stock",Service-first
+2,灵城街道,food,kg,Hengzhou,0.00734625,58.77,"Two depots, low stock",Service-first
+2,灵山县,water,L,Hengzhou,0.0054,43.2,"Two depots, low stock",Service-first
+2,灵山县,food,kg,Hengzhou,0.00018,1.44,"Two depots, low stock",Service-first
+2,烟墩镇,water,L,Hengzhou,0.3553875,2843.1,"Two depots, low stock",Service-first
+2,烟墩镇,food,kg,Hengzhou,0.01184625,94.77,"Two depots, low stock",Service-first
+2,莲塘镇,water,L,Hengzhou,0.7810875,6248.7,"Two depots, low stock",Service-first
+2,莲塘镇,food,kg,Hengzhou,0.02603625,208.29,"Two depots, low stock",Service-first
+2,陶圩镇,water,L,Hengzhou,2.24325,17946,"Two depots, low stock",Service-first
+2,陶圩镇,food,kg,Hengzhou,0.074775,598.2,"Two depots, low stock",Service-first
+3,丰塘镇,water,L,Hengzhou,0.3045375,2436.3,"Two depots, low stock",Service-first
+3,丰塘镇,food,kg,Hengzhou,0.01015125,81.21,"Two depots, low stock",Service-first
+3,佛子镇,water,L,Hengzhou,0.11295,903.6,"Two depots, low stock",Service-first
+3,佛子镇,food,kg,Hengzhou,0.003765,30.12,"Two depots, low stock",Service-first
+3,南乡镇,water,L,Hengzhou,0.276525,2212.2,"Two depots, low stock",Service-first
+3,南乡镇,food,kg,Hengzhou,0.0092175,73.74,"Two depots, low stock",Service-first
+3,平南镇,water,L,Hengzhou,0.1778625,1422.9,"Two depots, low stock",Service-first
+3,平南镇,food,kg,Hengzhou,0.00592875,47.43,"Two depots, low stock",Service-first
+3,平山镇,water,L,Hengzhou,0.76089375,6087.15,"Two depots, low stock",Service-first
+3,平马镇,water,L,Hengzhou,0.348525,2788.2,"Two depots, low stock",Service-first
+3,平马镇,food,kg,Hengzhou,0.0116175,92.94,"Two depots, low stock",Service-first
+3,新福镇,water,L,Hengzhou,0.0138375,110.7,"Two depots, low stock",Service-first
+3,新福镇,food,kg,Hengzhou,0.00046125,3.69,"Two depots, low stock",Service-first
+3,校椅镇,water,L,Hengzhou,1.4812875,11850.3,"Two depots, low stock",Service-first
+3,校椅镇,food,kg,Hengzhou,0.04937625,395.01,"Two depots, low stock",Service-first
+3,横州市,water,L,Hengzhou,0.420975,3367.8,"Two depots, low stock",Service-first
+3,横州市,food,kg,Hengzhou,0.0140325,112.26,"Two depots, low stock",Service-first
+3,横州镇,water,L,Hengzhou,0.6721875,5377.5,"Two depots, low stock",Service-first
+3,横州镇,food,kg,Hengzhou,0.02240625,179.25,"Two depots, low stock",Service-first
+3,沙坪镇,water,L,Hengzhou,0.0430875,344.7,"Two depots, low stock",Service-first
+3,沙坪镇,food,kg,Hengzhou,0.00143625,11.49,"Two depots, low stock",Service-first
+3,灵城街道,water,L,Hengzhou,0.2203875,1763.1,"Two depots, low stock",Service-first
+3,灵城街道,food,kg,Hengzhou,0.00734625,58.77,"Two depots, low stock",Service-first
+3,灵山县,water,L,Hengzhou,0.0054,43.2,"Two depots, low stock",Service-first
+3,灵山县,food,kg,Hengzhou,0.00018,1.44,"Two depots, low stock",Service-first
+3,烟墩镇,water,L,Hengzhou,0.3553875,2843.1,"Two depots, low stock",Service-first
+3,烟墩镇,food,kg,Hengzhou,0.01184625,94.77,"Two depots, low stock",Service-first
+3,莲塘镇,water,L,Hengzhou,0.7810875,6248.7,"Two depots, low stock",Service-first
+3,莲塘镇,food,kg,Hengzhou,0.02603625,208.29,"Two depots, low stock",Service-first
+3,陶圩镇,water,L,Hengzhou,2.24325,17946,"Two depots, low stock",Service-first
+3,陶圩镇,food,kg,Hengzhou,0.074775,598.2,"Two depots, low stock",Service-first
+1,乐民镇,water,L,Nayang,0.2984625,2387.7,"Two depots, low stock",Service-first
+1,乐民镇,food,kg,Nayang,0.00994875,79.59,"Two depots, low stock",Service-first
+1,乐民镇,tent,set,Nayang,0.0994875,39.795,"Two depots, low stock",Service-first
+1,乐民镇,medkit,kit,Nayang,0.0015918,3.1836,"Two depots, low stock",Service-first
+1,大岭乡,water,L,Nayang,0.7192125,5753.7,"Two depots, low stock",Service-first
+1,大岭乡,food,kg,Nayang,0.02397375,191.79,"Two depots, low stock",Service-first
+1,大岭乡,tent,set,Nayang,0.2397375,95.895,"Two depots, low stock",Service-first
+1,大岭乡,medkit,kit,Nayang,0.0038358,7.6716,"Two depots, low stock",Service-first
+1,平山镇,water,L,Nayang,0.95085,7606.8,"Two depots, low stock",Service-first
+1,平山镇,food,kg,Nayang,0.031695,253.56,"Two depots, low stock",Service-first
+1,平山镇,tent,set,Nayang,0.23240625,92.9625,"Two depots, low stock",Service-first
+1,平山镇,medkit,kit,Nayang,0.0037185,7.437,"Two depots, low stock",Service-first
+1,百合镇,water,L,Nayang,0.7232625,5786.1,"Two depots, low stock",Service-first
+1,百合镇,food,kg,Nayang,0.02410875,192.87,"Two depots, low stock",Service-first
+1,百合镇,tent,set,Nayang,0.2410875,96.435,"Two depots, low stock",Service-first
+1,百合镇,medkit,kit,Nayang,0.0038574,7.7148,"Two depots, low stock",Service-first
+1,石塘镇,water,L,Nayang,0.339075,2712.6,"Two depots, low stock",Service-first
+1,石塘镇,food,kg,Nayang,0.0113025,90.42,"Two depots, low stock",Service-first
+1,石塘镇,tent,set,Nayang,0.113025,45.21,"Two depots, low stock",Service-first
+1,石塘镇,medkit,kit,Nayang,0.0018084,3.6168,"Two depots, low stock",Service-first
+1,那阳镇,water,L,Nayang,0.7594875,6075.9,"Two depots, low stock",Service-first
+1,那阳镇,food,kg,Nayang,0.02531625,202.53,"Two depots, low stock",Service-first
+1,那阳镇,tent,set,Nayang,0.2531625,101.265,"Two depots, low stock",Service-first
+1,那阳镇,medkit,kit,Nayang,0.0040506,8.1012,"Two depots, low stock",Service-first
+1,马山镇,water,L,Nayang,0.3279375,2623.5,"Two depots, low stock",Service-first
+1,马山镇,food,kg,Nayang,0.01093125,87.45,"Two depots, low stock",Service-first
+1,马山镇,tent,set,Nayang,0.1093125,43.725,"Two depots, low stock",Service-first
+1,马山镇,medkit,kit,Nayang,0.001749,3.498,"Two depots, low stock",Service-first
+1,马岭镇,water,L,Nayang,3.8462625,30770.1,"Two depots, low stock",Service-first
+1,马岭镇,food,kg,Nayang,0.12820875,1025.67,"Two depots, low stock",Service-first
+1,马岭镇,tent,set,Nayang,1.2820875,512.835,"Two depots, low stock",Service-first
+1,马岭镇,medkit,kit,Nayang,0.0205134,41.0268,"Two depots, low stock",Service-first
+2,乐民镇,water,L,Nayang,0.2984625,2387.7,"Two depots, low stock",Service-first
+2,乐民镇,food,kg,Nayang,0.00994875,79.59,"Two depots, low stock",Service-first
+2,大岭乡,water,L,Nayang,0.7192125,5753.7,"Two depots, low stock",Service-first
+2,大岭乡,food,kg,Nayang,0.02397375,191.79,"Two depots, low stock",Service-first
+2,平山镇,water,L,Nayang,0.95085,7606.8,"Two depots, low stock",Service-first
+2,平山镇,food,kg,Nayang,0.006331875,50.655,"Two depots, low stock",Service-first
+2,百合镇,water,L,Nayang,0.7232625,5786.1,"Two depots, low stock",Service-first
+2,百合镇,food,kg,Nayang,0.02410875,192.87,"Two depots, low stock",Service-first
+2,石塘镇,water,L,Nayang,0.339075,2712.6,"Two depots, low stock",Service-first
+2,石塘镇,food,kg,Nayang,0.0113025,90.42,"Two depots, low stock",Service-first
+2,那阳镇,water,L,Nayang,0.7594875,6075.9,"Two depots, low stock",Service-first
+2,那阳镇,food,kg,Nayang,0.02531625,202.53,"Two depots, low stock",Service-first
+2,马山镇,water,L,Nayang,0.3279375,2623.5,"Two depots, low stock",Service-first
+2,马山镇,food,kg,Nayang,0.01093125,87.45,"Two depots, low stock",Service-first
+2,马岭镇,water,L,Nayang,3.8462625,30770.1,"Two depots, low stock",Service-first
+2,马岭镇,food,kg,Nayang,0.12820875,1025.67,"Two depots, low stock",Service-first
+3,乐民镇,water,L,Nayang,0.2984625,2387.7,"Two depots, low stock",Service-first
+3,乐民镇,food,kg,Nayang,0.00994875,79.59,"Two depots, low stock",Service-first
+3,大岭乡,water,L,Nayang,0.7192125,5753.7,"Two depots, low stock",Service-first
+3,大岭乡,food,kg,Nayang,0.02397375,191.79,"Two depots, low stock",Service-first
+3,平山镇,water,L,Nayang,0.18995625,1519.65,"Two depots, low stock",Service-first
+3,平山镇,food,kg,Nayang,0.031695,253.56,"Two depots, low stock",Service-first
+3,百合镇,water,L,Nayang,0.7232625,5786.1,"Two depots, low stock",Service-first
+3,百合镇,food,kg,Nayang,0.02410875,192.87,"Two depots, low stock",Service-first
+3,石塘镇,water,L,Nayang,0.339075,2712.6,"Two depots, low stock",Service-first
+3,石塘镇,food,kg,Nayang,0.0113025,90.42,"Two depots, low stock",Service-first
+3,那阳镇,water,L,Nayang,0.7594875,6075.9,"Two depots, low stock",Service-first
+3,那阳镇,food,kg,Nayang,0.02531625,202.53,"Two depots, low stock",Service-first
+3,马山镇,water,L,Nayang,0.3279375,2623.5,"Two depots, low stock",Service-first
+3,马山镇,food,kg,Nayang,0.01093125,87.45,"Two depots, low stock",Service-first
+3,马岭镇,water,L,Nayang,3.8462625,30770.1,"Two depots, low stock",Service-first
+3,马岭镇,food,kg,Nayang,0.12820875,1025.67,"Two depots, low stock",Service-first
+1,校椅镇,water,L,Hengzhou,2.4688125,19750.5,Baseline,Coverage-first
+1,校椅镇,food,kg,Hengzhou,0.08229375,658.35,Baseline,Coverage-first
+1,校椅镇,tent,set,Hengzhou,0.8229375,329.175,Baseline,Coverage-first
+1,校椅镇,medkit,kit,Hengzhou,0.013167,26.334,Baseline,Coverage-first
+1,横州市,water,L,Hengzhou,0.701625,5613,Baseline,Coverage-first
+1,横州市,food,kg,Hengzhou,0.0233875,187.1,Baseline,Coverage-first
+1,横州市,tent,set,Hengzhou,0.233875,93.55,Baseline,Coverage-first
+1,横州市,medkit,kit,Hengzhou,0.003742,7.484,Baseline,Coverage-first
+1,横州镇,water,L,Hengzhou,1.1203125,8962.5,Baseline,Coverage-first
+1,横州镇,food,kg,Hengzhou,0.03734375,298.75,Baseline,Coverage-first
+1,横州镇,tent,set,Hengzhou,0.3734375,149.375,Baseline,Coverage-first
+1,横州镇,medkit,kit,Hengzhou,0.005975,11.95,Baseline,Coverage-first
+1,陶圩镇,water,L,Hengzhou,3.73875,29910,Baseline,Coverage-first
+1,陶圩镇,food,kg,Hengzhou,0.124625,997,Baseline,Coverage-first
+1,陶圩镇,tent,set,Hengzhou,1.24625,498.5,Baseline,Coverage-first
+1,陶圩镇,medkit,kit,Hengzhou,0.01994,39.88,Baseline,Coverage-first
+1,马岭镇,water,L,Hengzhou,0.95095435,7607.6348,Baseline,Coverage-first
+1,马岭镇,medkit,kit,Hengzhou,0.03257165,65.1433,Baseline,Coverage-first
+2,平马镇,water,L,Hengzhou,0.580875,4647,Baseline,Coverage-first
+2,平马镇,food,kg,Hengzhou,0.0193625,154.9,Baseline,Coverage-first
+2,校椅镇,water,L,Hengzhou,2.4688125,19750.5,Baseline,Coverage-first
+2,校椅镇,food,kg,Hengzhou,0.08229375,658.35,Baseline,Coverage-first
+2,横州市,water,L,Hengzhou,0.701625,5613,Baseline,Coverage-first
+2,横州市,food,kg,Hengzhou,0.0233875,187.1,Baseline,Coverage-first
+2,横州镇,water,L,Hengzhou,1.1203125,8962.5,Baseline,Coverage-first
+2,横州镇,food,kg,Hengzhou,0.03734375,298.75,Baseline,Coverage-first
+2,莲塘镇,water,L,Hengzhou,1.3018125,10414.5,Baseline,Coverage-first
+2,莲塘镇,food,kg,Hengzhou,0.04339375,347.15,Baseline,Coverage-first
+2,陶圩镇,water,L,Hengzhou,3.73875,29910,Baseline,Coverage-first
+2,陶圩镇,food,kg,Hengzhou,0.124625,997,Baseline,Coverage-first
+2,马岭镇,water,L,Hengzhou,0.07915,633.2,Baseline,Coverage-first
+3,平马镇,water,L,Hengzhou,0.580875,4647,Baseline,Coverage-first
+3,平马镇,food,kg,Hengzhou,0.0193625,154.9,Baseline,Coverage-first
+3,校椅镇,water,L,Hengzhou,2.4688125,19750.5,Baseline,Coverage-first
+3,校椅镇,food,kg,Hengzhou,0.08229375,658.35,Baseline,Coverage-first
+3,横州市,water,L,Hengzhou,0.701625,5613,Baseline,Coverage-first
+3,横州市,food,kg,Hengzhou,0.0233875,187.1,Baseline,Coverage-first
+3,横州镇,water,L,Hengzhou,1.1203125,8962.5,Baseline,Coverage-first
+3,横州镇,food,kg,Hengzhou,0.03734375,298.75,Baseline,Coverage-first
+3,莲塘镇,water,L,Hengzhou,1.3018125,10414.5,Baseline,Coverage-first
+3,莲塘镇,food,kg,Hengzhou,0.04339375,347.15,Baseline,Coverage-first
+3,陶圩镇,water,L,Hengzhou,3.73875,29910,Baseline,Coverage-first
+3,陶圩镇,food,kg,Hengzhou,0.124625,997,Baseline,Coverage-first
+3,马岭镇,food,kg,Hengzhou,0.07915,633.2,Baseline,Coverage-first
+1,大岭乡,water,L,Nayang,1.1986875,9589.5,Baseline,Coverage-first
+1,大岭乡,food,kg,Nayang,0.03995624212,319.649937,Baseline,Coverage-first
+1,大岭乡,tent,set,Nayang,0.3995625,159.825,Baseline,Coverage-first
+1,大岭乡,medkit,kit,Nayang,0.006393,12.786,Baseline,Coverage-first
+1,百合镇,water,L,Nayang,0.8071117579,6456.894063,Baseline,Coverage-first
+1,那阳镇,water,L,Nayang,1.2658125,10126.5,Baseline,Coverage-first
+1,那阳镇,food,kg,Nayang,0.04219375,337.55,Baseline,Coverage-first
+1,那阳镇,tent,set,Nayang,0.4219375,168.775,Baseline,Coverage-first
+1,那阳镇,medkit,kit,Nayang,0.006751,13.502,Baseline,Coverage-first
+1,马岭镇,water,L,Nayang,5.45948315,43675.8652,Baseline,Coverage-first
+1,马岭镇,food,kg,Nayang,0.21368125,1709.45,Baseline,Coverage-first
+1,马岭镇,tent,set,Nayang,2.1368125,854.725,Baseline,Coverage-first
+1,马岭镇,medkit,kit,Nayang,0.00161735,3.2347,Baseline,Coverage-first
+2,乐民镇,water,L,Nayang,0.4974375,3979.5,Baseline,Coverage-first
+2,乐民镇,food,kg,Nayang,0.01658125,132.65,Baseline,Coverage-first
+2,大岭乡,water,L,Nayang,1.1986875,9589.5,Baseline,Coverage-first
+2,大岭乡,food,kg,Nayang,0.03995625,319.65,Baseline,Coverage-first
+2,百合镇,water,L,Nayang,1.2054375,9643.5,Baseline,Coverage-first
+2,百合镇,food,kg,Nayang,0.04018125,321.45,Baseline,Coverage-first
+2,石塘镇,water,L,Nayang,0.565125,4521,Baseline,Coverage-first
+2,石塘镇,food,kg,Nayang,0.0188375,150.7,Baseline,Coverage-first
+2,那阳镇,water,L,Nayang,1.2658125,10126.5,Baseline,Coverage-first
+2,那阳镇,food,kg,Nayang,0.04219375,337.55,Baseline,Coverage-first
+2,马山镇,water,L,Nayang,0.5465625,4372.5,Baseline,Coverage-first
+2,马山镇,food,kg,Nayang,0.01821875,145.75,Baseline,Coverage-first
+2,马岭镇,water,L,Nayang,6.3312875,50650.3,Baseline,Coverage-first
+2,马岭镇,food,kg,Nayang,0.21368125,1709.45,Baseline,Coverage-first
+3,乐民镇,water,L,Nayang,0.4974375,3979.5,Baseline,Coverage-first
+3,乐民镇,food,kg,Nayang,0.01658125,132.65,Baseline,Coverage-first
+3,大岭乡,water,L,Nayang,1.1986875,9589.5,Baseline,Coverage-first
+3,大岭乡,food,kg,Nayang,0.03995625,319.65,Baseline,Coverage-first
+3,百合镇,water,L,Nayang,1.2054375,9643.5,Baseline,Coverage-first
+3,百合镇,food,kg,Nayang,0.04018125,321.45,Baseline,Coverage-first
+3,石塘镇,water,L,Nayang,0.565125,4521,Baseline,Coverage-first
+3,石塘镇,food,kg,Nayang,0.0188375,150.7,Baseline,Coverage-first
+3,那阳镇,water,L,Nayang,1.2658125,10126.5,Baseline,Coverage-first
+3,那阳镇,food,kg,Nayang,0.04219375,337.55,Baseline,Coverage-first
+3,马山镇,water,L,Nayang,0.5465625,4372.5,Baseline,Coverage-first
+3,马山镇,food,kg,Nayang,0.01821875,145.75,Baseline,Coverage-first
+3,马岭镇,water,L,Nayang,6.4104375,51283.5,Baseline,Coverage-first
+3,马岭镇,food,kg,Nayang,0.13453125,1076.25,Baseline,Coverage-first
+1,丰塘镇,water,L,Pingnan,0.5075625,4060.5,Baseline,Coverage-first
+1,丰塘镇,food,kg,Pingnan,0.01691875,135.35,Baseline,Coverage-first
+1,丰塘镇,tent,set,Pingnan,0.1691875,67.675,Baseline,Coverage-first
+1,丰塘镇,medkit,kit,Pingnan,0.002707,5.414,Baseline,Coverage-first
+1,乐民镇,water,L,Pingnan,0.4974375,3979.5,Baseline,Coverage-first
+1,乐民镇,food,kg,Pingnan,0.01658125,132.65,Baseline,Coverage-first
+1,乐民镇,tent,set,Pingnan,0.1658125,66.325,Baseline,Coverage-first
+1,乐民镇,medkit,kit,Pingnan,0.002653,5.306,Baseline,Coverage-first
+1,佛子镇,water,L,Pingnan,0.18825,1506,Baseline,Coverage-first
+1,佛子镇,food,kg,Pingnan,0.006275,50.2,Baseline,Coverage-first
+1,佛子镇,tent,set,Pingnan,0.06275,25.1,Baseline,Coverage-first
+1,佛子镇,medkit,kit,Pingnan,0.001004,2.008,Baseline,Coverage-first
+1,南乡镇,water,L,Pingnan,0.460875,3687,Baseline,Coverage-first
+1,南乡镇,food,kg,Pingnan,0.0153625,122.9,Baseline,Coverage-first
+1,南乡镇,tent,set,Pingnan,0.153625,61.45,Baseline,Coverage-first
+1,南乡镇,medkit,kit,Pingnan,0.002458,4.916,Baseline,Coverage-first
+1,平南镇,water,L,Pingnan,0.2964375,2371.5,Baseline,Coverage-first
+1,平南镇,food,kg,Pingnan,0.00988125,79.05,Baseline,Coverage-first
+1,平南镇,tent,set,Pingnan,0.0988125,39.525,Baseline,Coverage-first
+1,平南镇,medkit,kit,Pingnan,0.001581,3.162,Baseline,Coverage-first
+1,平山镇,water,L,Pingnan,1.58475,12678,Baseline,Coverage-first
+1,平山镇,food,kg,Pingnan,0.052825,422.6,Baseline,Coverage-first
+1,平山镇,tent,set,Pingnan,0.52825,211.3,Baseline,Coverage-first
+1,平山镇,medkit,kit,Pingnan,0.008452,16.904,Baseline,Coverage-first
+1,平马镇,water,L,Pingnan,0.580875,4647,Baseline,Coverage-first
+1,平马镇,food,kg,Pingnan,0.0193625,154.9,Baseline,Coverage-first
+1,平马镇,tent,set,Pingnan,0.193625,77.45,Baseline,Coverage-first
+1,平马镇,medkit,kit,Pingnan,0.003098,6.196,Baseline,Coverage-first
+1,新福镇,water,L,Pingnan,0.0230625,184.5,Baseline,Coverage-first
+1,新福镇,food,kg,Pingnan,0.00076875,6.15,Baseline,Coverage-first
+1,新福镇,tent,set,Pingnan,0.0076875,3.075,Baseline,Coverage-first
+1,新福镇,medkit,kit,Pingnan,0.000123,0.246,Baseline,Coverage-first
+1,沙坪镇,water,L,Pingnan,0.0718125,574.5,Baseline,Coverage-first
+1,沙坪镇,food,kg,Pingnan,0.00239375,19.15,Baseline,Coverage-first
+1,沙坪镇,tent,set,Pingnan,0.0239375,9.575,Baseline,Coverage-first
+1,沙坪镇,medkit,kit,Pingnan,0.000383,0.766,Baseline,Coverage-first
+1,灵城街道,water,L,Pingnan,0.3673125,2938.5,Baseline,Coverage-first
+1,灵城街道,food,kg,Pingnan,0.01224375,97.95,Baseline,Coverage-first
+1,灵城街道,tent,set,Pingnan,0.1224375,48.975,Baseline,Coverage-first
+1,灵城街道,medkit,kit,Pingnan,0.001959,3.918,Baseline,Coverage-first
+1,灵山县,water,L,Pingnan,0.009,72,Baseline,Coverage-first
+1,灵山县,food,kg,Pingnan,0.0003,2.4,Baseline,Coverage-first
+1,灵山县,tent,set,Pingnan,0.003,1.2,Baseline,Coverage-first
+1,灵山县,medkit,kit,Pingnan,4.8e-05,0.096,Baseline,Coverage-first
+1,烟墩镇,water,L,Pingnan,0.5923125,4738.5,Baseline,Coverage-first
+1,烟墩镇,food,kg,Pingnan,0.01974375,157.95,Baseline,Coverage-first
+1,烟墩镇,tent,set,Pingnan,0.1974375,78.975,Baseline,Coverage-first
+1,烟墩镇,medkit,kit,Pingnan,0.003159,6.318,Baseline,Coverage-first
+1,百合镇,water,L,Pingnan,0.3983257421,3186.605937,Baseline,Coverage-first
+1,百合镇,food,kg,Pingnan,0.04018125,321.45,Baseline,Coverage-first
+1,百合镇,tent,set,Pingnan,0.4018125,160.725,Baseline,Coverage-first
+1,百合镇,medkit,kit,Pingnan,0.006429,12.858,Baseline,Coverage-first
+1,石塘镇,water,L,Pingnan,0.565125,4521,Baseline,Coverage-first
+1,石塘镇,food,kg,Pingnan,0.0188375,150.7,Baseline,Coverage-first
+1,石塘镇,tent,set,Pingnan,0.188375,75.35,Baseline,Coverage-first
+1,石塘镇,medkit,kit,Pingnan,0.003014,6.028,Baseline,Coverage-first
+1,莲塘镇,water,L,Pingnan,1.3018125,10414.5,Baseline,Coverage-first
+1,莲塘镇,food,kg,Pingnan,0.04339375,347.15,Baseline,Coverage-first
+1,莲塘镇,tent,set,Pingnan,0.4339375,173.575,Baseline,Coverage-first
+1,莲塘镇,medkit,kit,Pingnan,0.006943,13.886,Baseline,Coverage-first
+1,马山镇,water,L,Pingnan,0.5465625,4372.5,Baseline,Coverage-first
+1,马山镇,food,kg,Pingnan,0.01821875,145.75,Baseline,Coverage-first
+1,马山镇,tent,set,Pingnan,0.1821875,72.875,Baseline,Coverage-first
+1,马山镇,medkit,kit,Pingnan,0.002915,5.83,Baseline,Coverage-first
+2,丰塘镇,water,L,Pingnan,0.5075625,4060.5,Baseline,Coverage-first
+2,丰塘镇,food,kg,Pingnan,0.01691875,135.35,Baseline,Coverage-first
+2,佛子镇,water,L,Pingnan,0.18825,1506,Baseline,Coverage-first
+2,佛子镇,food,kg,Pingnan,0.006275,50.2,Baseline,Coverage-first
+2,南乡镇,water,L,Pingnan,0.460875,3687,Baseline,Coverage-first
+2,南乡镇,food,kg,Pingnan,0.0153625,122.9,Baseline,Coverage-first
+2,平南镇,water,L,Pingnan,0.2964375,2371.5,Baseline,Coverage-first
+2,平南镇,food,kg,Pingnan,0.00988125,79.05,Baseline,Coverage-first
+2,平山镇,water,L,Pingnan,1.58475,12678,Baseline,Coverage-first
+2,平山镇,food,kg,Pingnan,0.052825,422.6,Baseline,Coverage-first
+2,新福镇,water,L,Pingnan,0.0230625,184.5,Baseline,Coverage-first
+2,新福镇,food,kg,Pingnan,0.00076875,6.15,Baseline,Coverage-first
+2,沙坪镇,water,L,Pingnan,0.0718125,574.5,Baseline,Coverage-first
+2,沙坪镇,food,kg,Pingnan,0.00239375,19.15,Baseline,Coverage-first
+2,灵城街道,water,L,Pingnan,0.3673125,2938.5,Baseline,Coverage-first
+2,灵城街道,food,kg,Pingnan,0.01224375,97.95,Baseline,Coverage-first
+2,灵山县,water,L,Pingnan,0.009,72,Baseline,Coverage-first
+2,灵山县,food,kg,Pingnan,0.0003,2.4,Baseline,Coverage-first
+2,烟墩镇,water,L,Pingnan,0.5923125,4738.5,Baseline,Coverage-first
+2,烟墩镇,food,kg,Pingnan,0.01974375,157.95,Baseline,Coverage-first
+3,丰塘镇,water,L,Pingnan,0.5075625,4060.5,Baseline,Coverage-first
+3,丰塘镇,food,kg,Pingnan,0.01691875,135.35,Baseline,Coverage-first
+3,佛子镇,water,L,Pingnan,0.18825,1506,Baseline,Coverage-first
+3,佛子镇,food,kg,Pingnan,0.006275,50.2,Baseline,Coverage-first
+3,南乡镇,water,L,Pingnan,0.460875,3687,Baseline,Coverage-first
+3,南乡镇,food,kg,Pingnan,0.0153625,122.9,Baseline,Coverage-first
+3,平南镇,water,L,Pingnan,0.2964375,2371.5,Baseline,Coverage-first
+3,平南镇,food,kg,Pingnan,0.00988125,79.05,Baseline,Coverage-first
+3,平山镇,water,L,Pingnan,1.58475,12678,Baseline,Coverage-first
+3,平山镇,food,kg,Pingnan,0.052825,422.6,Baseline,Coverage-first
+3,新福镇,water,L,Pingnan,0.0230625,184.5,Baseline,Coverage-first
+3,新福镇,food,kg,Pingnan,0.00076875,6.15,Baseline,Coverage-first
+3,沙坪镇,water,L,Pingnan,0.0718125,574.5,Baseline,Coverage-first
+3,沙坪镇,food,kg,Pingnan,0.00239375,19.15,Baseline,Coverage-first
+3,灵城街道,water,L,Pingnan,0.3673125,2938.5,Baseline,Coverage-first
+3,灵城街道,food,kg,Pingnan,0.01224375,97.95,Baseline,Coverage-first
+3,灵山县,water,L,Pingnan,0.009,72,Baseline,Coverage-first
+3,灵山县,food,kg,Pingnan,0.0003,2.4,Baseline,Coverage-first
+3,烟墩镇,water,L,Pingnan,0.5923125,4738.5,Baseline,Coverage-first
+3,烟墩镇,food,kg,Pingnan,0.01974375,157.95,Baseline,Coverage-first
+1,校椅镇,water,L,Hengzhou,2.839134375,22713.075,Higher demand,Coverage-first
+1,校椅镇,food,kg,Hengzhou,0.0946378125,757.1025,Higher demand,Coverage-first
+1,校椅镇,tent,set,Hengzhou,0.946378125,378.55125,Higher demand,Coverage-first
+1,校椅镇,medkit,kit,Hengzhou,0.01514205,30.2841,Higher demand,Coverage-first
+1,横州市,water,L,Hengzhou,0.80686875,6454.95,Higher demand,Coverage-first
+1,横州市,food,kg,Hengzhou,0.026895625,215.165,Higher demand,Coverage-first
+1,横州市,tent,set,Hengzhou,0.26895625,107.5825,Higher demand,Coverage-first
+1,横州市,medkit,kit,Hengzhou,0.0043033,8.6066,Higher demand,Coverage-first
+1,横州镇,water,L,Hengzhou,1.288359375,10306.875,Higher demand,Coverage-first
+1,横州镇,food,kg,Hengzhou,0.0429453125,343.5625,Higher demand,Coverage-first
+1,横州镇,tent,set,Hengzhou,0.429453125,171.78125,Higher demand,Coverage-first
+1,横州镇,medkit,kit,Hengzhou,0.00687125,13.7425,Higher demand,Coverage-first
+1,陶圩镇,water,L,Hengzhou,3.227178263,25817.4261,Higher demand,Coverage-first
+1,马岭镇,water,L,Hengzhou,1.963559038,15708.4723,Higher demand,Coverage-first
+1,马岭镇,medkit,kit,Hengzhou,0.03931735,78.6347,Higher demand,Coverage-first
+2,平马镇,water,L,Hengzhou,0.260679375,2085.435,Higher demand,Coverage-first
+2,平马镇,food,kg,Hengzhou,0.022266875,178.135,Higher demand,Coverage-first
+2,校椅镇,water,L,Hengzhou,2.839134375,22713.075,Higher demand,Coverage-first
+2,校椅镇,food,kg,Hengzhou,0.0946378125,757.1025,Higher demand,Coverage-first
+2,横州市,water,L,Hengzhou,0.80686875,6454.95,Higher demand,Coverage-first
+2,横州市,food,kg,Hengzhou,0.026895625,215.165,Higher demand,Coverage-first
+2,横州镇,water,L,Hengzhou,1.288359375,10306.875,Higher demand,Coverage-first
+2,横州镇,food,kg,Hengzhou,0.0429453125,343.5625,Higher demand,Coverage-first
+2,莲塘镇,water,L,Hengzhou,1.497084375,11976.675,Higher demand,Coverage-first
+2,莲塘镇,food,kg,Hengzhou,0.0499028125,399.2225,Higher demand,Coverage-first
+2,陶圩镇,water,L,Hengzhou,4.2995625,34396.5,Higher demand,Coverage-first
+2,陶圩镇,food,kg,Hengzhou,0.14331875,1146.55,Higher demand,Coverage-first
+2,马岭镇,water,L,Hengzhou,0.6283440625,5026.7525,Higher demand,Coverage-first
+3,平马镇,water,L,Hengzhou,0.260679375,2085.435,Higher demand,Coverage-first
+3,平马镇,food,kg,Hengzhou,0.022266875,178.135,Higher demand,Coverage-first
+3,校椅镇,water,L,Hengzhou,2.839134375,22713.075,Higher demand,Coverage-first
+3,校椅镇,food,kg,Hengzhou,0.0946378125,757.1025,Higher demand,Coverage-first
+3,横州市,water,L,Hengzhou,0.80686875,6454.95,Higher demand,Coverage-first
+3,横州市,food,kg,Hengzhou,0.026895625,215.165,Higher demand,Coverage-first
+3,横州镇,water,L,Hengzhou,1.288359375,10306.875,Higher demand,Coverage-first
+3,横州镇,food,kg,Hengzhou,0.0429453125,343.5625,Higher demand,Coverage-first
+3,莲塘镇,water,L,Hengzhou,1.497084375,11976.675,Higher demand,Coverage-first
+3,莲塘镇,food,kg,Hengzhou,0.0499028125,399.2225,Higher demand,Coverage-first
+3,陶圩镇,water,L,Hengzhou,4.2995625,34396.5,Higher demand,Coverage-first
+3,陶圩镇,food,kg,Hengzhou,0.14331875,1146.55,Higher demand,Coverage-first
+3,马岭镇,water,L,Hengzhou,0.382610625,3060.885,Higher demand,Coverage-first
+3,马岭镇,food,kg,Hengzhou,0.2457334375,1965.8675,Higher demand,Coverage-first
+1,大岭乡,water,L,Nayang,1.378490625,11027.925,Higher demand,Coverage-first
+1,大岭乡,food,kg,Nayang,0.0459496875,367.5975,Higher demand,Coverage-first
+1,大岭乡,tent,set,Nayang,0.459496875,183.79875,Higher demand,Coverage-first
+1,大岭乡,medkit,kit,Nayang,0.00735195,14.7039,Higher demand,Coverage-first
+1,那阳镇,water,L,Nayang,1.455684375,11645.475,Higher demand,Coverage-first
+1,那阳镇,food,kg,Nayang,0.0485228125,388.1825,Higher demand,Coverage-first
+1,那阳镇,tent,set,Nayang,0.485228125,194.09125,Higher demand,Coverage-first
+1,那阳镇,medkit,kit,Nayang,0.00776365,15.5273,Higher demand,Coverage-first
+1,马岭镇,water,L,Nayang,5.408444087,43267.5527,Higher demand,Coverage-first
+1,马岭镇,food,kg,Nayang,0.2457334375,1965.8675,Higher demand,Coverage-first
+1,马岭镇,tent,set,Nayang,2.457334375,982.93375,Higher demand,Coverage-first
+2,大岭乡,water,L,Nayang,1.378490625,11027.925,Higher demand,Coverage-first
+2,大岭乡,food,kg,Nayang,0.0459496875,367.5975,Higher demand,Coverage-first
+2,百合镇,water,L,Nayang,1.386253125,11090.025,Higher demand,Coverage-first
+2,百合镇,food,kg,Nayang,0.0462084375,369.6675,Higher demand,Coverage-first
+2,那阳镇,water,L,Nayang,1.455684375,11645.475,Higher demand,Coverage-first
+2,那阳镇,food,kg,Nayang,0.0485228125,388.1825,Higher demand,Coverage-first
+2,马山镇,water,L,Nayang,0.628546875,5028.375,Higher demand,Coverage-first
+2,马山镇,food,kg,Nayang,0.0209515625,167.6125,Higher demand,Coverage-first
+2,马岭镇,water,L,Nayang,6.743659062,53949.2725,Higher demand,Coverage-first
+2,马岭镇,food,kg,Nayang,0.2457334375,1965.8675,Higher demand,Coverage-first
+3,大岭乡,water,L,Nayang,1.378490625,11027.925,Higher demand,Coverage-first
+3,大岭乡,food,kg,Nayang,0.0459496875,367.5975,Higher demand,Coverage-first
+3,百合镇,water,L,Nayang,1.386253125,11090.025,Higher demand,Coverage-first
+3,百合镇,food,kg,Nayang,0.0462084375,369.6675,Higher demand,Coverage-first
+3,那阳镇,water,L,Nayang,1.455684375,11645.475,Higher demand,Coverage-first
+3,那阳镇,food,kg,Nayang,0.0485228125,388.1825,Higher demand,Coverage-first
+3,马山镇,water,L,Nayang,0.628546875,5028.375,Higher demand,Coverage-first
+3,马山镇,food,kg,Nayang,0.0209515625,167.6125,Higher demand,Coverage-first
+3,马岭镇,water,L,Nayang,6.9893925,55915.14,Higher demand,Coverage-first
+1,乐民镇,water,L,Pingnan,0.572053125,4576.425,Higher demand,Coverage-first
+1,乐民镇,food,kg,Pingnan,0.0190684375,152.5475,Higher demand,Coverage-first
+1,乐民镇,tent,set,Pingnan,0.190684375,76.27375,Higher demand,Coverage-first
+1,乐民镇,medkit,kit,Pingnan,0.00305095,6.1019,Higher demand,Coverage-first
+1,佛子镇,water,L,Pingnan,0.2164875,1731.9,Higher demand,Coverage-first
+1,佛子镇,food,kg,Pingnan,0.00721625,57.73,Higher demand,Coverage-first
+1,佛子镇,tent,set,Pingnan,0.0721625,28.865,Higher demand,Coverage-first
+1,佛子镇,medkit,kit,Pingnan,0.0011546,2.3092,Higher demand,Coverage-first
+1,南乡镇,medkit,kit,Pingnan,3.830074931e-07,0.0007660149862,Higher demand,Coverage-first
+1,平山镇,water,L,Pingnan,1.8224625,14579.7,Higher demand,Coverage-first
+1,平山镇,food,kg,Pingnan,0.06074875,485.99,Higher demand,Coverage-first
+1,平山镇,tent,set,Pingnan,0.6074875,242.995,Higher demand,Coverage-first
+1,平山镇,medkit,kit,Pingnan,0.0097198,19.4396,Higher demand,Coverage-first
+1,平马镇,water,L,Pingnan,0.66800625,5344.05,Higher demand,Coverage-first
+1,平马镇,food,kg,Pingnan,0.022266875,178.135,Higher demand,Coverage-first
+1,平马镇,tent,set,Pingnan,0.22266875,89.0675,Higher demand,Coverage-first
+1,平马镇,medkit,kit,Pingnan,0.0035627,7.1254,Higher demand,Coverage-first
+1,新福镇,water,L,Pingnan,0.026521875,212.175,Higher demand,Coverage-first
+1,新福镇,food,kg,Pingnan,0.0008840625,7.0725,Higher demand,Coverage-first
+1,新福镇,tent,set,Pingnan,0.008840625,3.53625,Higher demand,Coverage-first
+1,新福镇,medkit,kit,Pingnan,0.00014145,0.2829,Higher demand,Coverage-first
+1,灵城街道,water,L,Pingnan,0.422409375,3379.275,Higher demand,Coverage-first
+1,灵城街道,food,kg,Pingnan,0.0140803125,112.6425,Higher demand,Coverage-first
+1,灵城街道,tent,set,Pingnan,0.140803125,56.32125,Higher demand,Coverage-first
+1,灵城街道,medkit,kit,Pingnan,0.00225285,4.5057,Higher demand,Coverage-first
+1,百合镇,tent,set,Pingnan,0.405423292,162.1693168,Higher demand,Coverage-first
+1,石塘镇,water,L,Pingnan,0.64989375,5199.15,Higher demand,Coverage-first
+1,石塘镇,food,kg,Pingnan,0.021663125,173.305,Higher demand,Coverage-first
+1,石塘镇,tent,set,Pingnan,0.21663125,86.6525,Higher demand,Coverage-first
+1,石塘镇,medkit,kit,Pingnan,0.0034661,6.9322,Higher demand,Coverage-first
+1,莲塘镇,water,L,Pingnan,1.497084375,11976.675,Higher demand,Coverage-first
+1,莲塘镇,food,kg,Pingnan,0.0499028125,399.2225,Higher demand,Coverage-first
+1,莲塘镇,tent,set,Pingnan,0.499028125,199.61125,Higher demand,Coverage-first
+1,莲塘镇,medkit,kit,Pingnan,0.00798445,15.9689,Higher demand,Coverage-first
+1,陶圩镇,water,L,Pingnan,1.072384237,8579.0739,Higher demand,Coverage-first
+1,陶圩镇,food,kg,Pingnan,0.14331875,1146.55,Higher demand,Coverage-first
+1,陶圩镇,tent,set,Pingnan,1.4331875,573.275,Higher demand,Coverage-first
+1,陶圩镇,medkit,kit,Pingnan,0.022931,45.862,Higher demand,Coverage-first
+1,马山镇,water,L,Pingnan,0.628546875,5028.375,Higher demand,Coverage-first
+1,马山镇,food,kg,Pingnan,0.0209515625,167.6125,Higher demand,Coverage-first
+1,马山镇,tent,set,Pingnan,0.209515625,83.80625,Higher demand,Coverage-first
+1,马山镇,medkit,kit,Pingnan,0.00335225,6.7045,Higher demand,Coverage-first
+2,丰塘镇,water,L,Pingnan,0.583696875,4669.575,Higher demand,Coverage-first
+2,丰塘镇,food,kg,Pingnan,0.0194565625,155.6525,Higher demand,Coverage-first
+2,乐民镇,water,L,Pingnan,0.572053125,4576.425,Higher demand,Coverage-first
+2,乐民镇,food,kg,Pingnan,0.0190684375,152.5475,Higher demand,Coverage-first
+2,佛子镇,water,L,Pingnan,0.2164875,1731.9,Higher demand,Coverage-first
+2,佛子镇,food,kg,Pingnan,0.00721625,57.73,Higher demand,Coverage-first
+2,南乡镇,water,L,Pingnan,0.53000625,4240.05,Higher demand,Coverage-first
+2,南乡镇,food,kg,Pingnan,0.017666875,141.335,Higher demand,Coverage-first
+2,平南镇,water,L,Pingnan,0.340903125,2727.225,Higher demand,Coverage-first
+2,平南镇,food,kg,Pingnan,0.0113634375,90.9075,Higher demand,Coverage-first
+2,平山镇,water,L,Pingnan,1.8224625,14579.7,Higher demand,Coverage-first
+2,平山镇,food,kg,Pingnan,0.06074875,485.99,Higher demand,Coverage-first
+2,平马镇,water,L,Pingnan,0.407326875,3258.615,Higher demand,Coverage-first
+2,新福镇,water,L,Pingnan,0.026521875,212.175,Higher demand,Coverage-first
+2,新福镇,food,kg,Pingnan,0.0008840625,7.0725,Higher demand,Coverage-first
+2,沙坪镇,water,L,Pingnan,0.082584375,660.675,Higher demand,Coverage-first
+2,沙坪镇,food,kg,Pingnan,0.0027528125,22.0225,Higher demand,Coverage-first
+2,灵城街道,water,L,Pingnan,0.422409375,3379.275,Higher demand,Coverage-first
+2,灵城街道,food,kg,Pingnan,0.0140803125,112.6425,Higher demand,Coverage-first
+2,灵山县,water,L,Pingnan,0.01035,82.8,Higher demand,Coverage-first
+2,灵山县,food,kg,Pingnan,0.000345,2.76,Higher demand,Coverage-first
+2,烟墩镇,water,L,Pingnan,0.681159375,5449.275,Higher demand,Coverage-first
+2,烟墩镇,food,kg,Pingnan,0.0227053125,181.6425,Higher demand,Coverage-first
+2,石塘镇,water,L,Pingnan,0.64989375,5199.15,Higher demand,Coverage-first
+2,石塘镇,food,kg,Pingnan,0.021663125,173.305,Higher demand,Coverage-first
+3,丰塘镇,water,L,Pingnan,0.583696875,4669.575,Higher demand,Coverage-first
+3,丰塘镇,food,kg,Pingnan,0.0194565625,155.6525,Higher demand,Coverage-first
+3,乐民镇,water,L,Pingnan,0.572053125,4576.425,Higher demand,Coverage-first
+3,乐民镇,food,kg,Pingnan,0.0190684375,152.5475,Higher demand,Coverage-first
+3,佛子镇,water,L,Pingnan,0.2164875,1731.9,Higher demand,Coverage-first
+3,佛子镇,food,kg,Pingnan,0.00721625,57.73,Higher demand,Coverage-first
+3,南乡镇,water,L,Pingnan,0.53000625,4240.05,Higher demand,Coverage-first
+3,南乡镇,food,kg,Pingnan,0.017666875,141.335,Higher demand,Coverage-first
+3,平南镇,water,L,Pingnan,0.340903125,2727.225,Higher demand,Coverage-first
+3,平南镇,food,kg,Pingnan,0.0113634375,90.9075,Higher demand,Coverage-first
+3,平山镇,water,L,Pingnan,1.8224625,14579.7,Higher demand,Coverage-first
+3,平山镇,food,kg,Pingnan,0.06074875,485.99,Higher demand,Coverage-first
+3,平马镇,water,L,Pingnan,0.407326875,3258.615,Higher demand,Coverage-first
+3,新福镇,water,L,Pingnan,0.026521875,212.175,Higher demand,Coverage-first
+3,新福镇,food,kg,Pingnan,0.0008840625,7.0725,Higher demand,Coverage-first
+3,沙坪镇,water,L,Pingnan,0.082584375,660.675,Higher demand,Coverage-first
+3,沙坪镇,food,kg,Pingnan,0.0027528125,22.0225,Higher demand,Coverage-first
+3,灵城街道,water,L,Pingnan,0.422409375,3379.275,Higher demand,Coverage-first
+3,灵城街道,food,kg,Pingnan,0.0140803125,112.6425,Higher demand,Coverage-first
+3,灵山县,water,L,Pingnan,0.01035,82.8,Higher demand,Coverage-first
+3,灵山县,food,kg,Pingnan,0.000345,2.76,Higher demand,Coverage-first
+3,烟墩镇,water,L,Pingnan,0.681159375,5449.275,Higher demand,Coverage-first
+3,烟墩镇,food,kg,Pingnan,0.0227053125,181.6425,Higher demand,Coverage-first
+3,石塘镇,water,L,Pingnan,0.64989375,5199.15,Higher demand,Coverage-first
+3,石塘镇,food,kg,Pingnan,0.021663125,173.305,Higher demand,Coverage-first
+1,校椅镇,water,L,Hengzhou,2.22038925,17763.114,Two depots,Coverage-first
+1,校椅镇,tent,set,Hengzhou,0.8229375,329.175,Two depots,Coverage-first
+1,横州镇,water,L,Hengzhou,1.1203125,8962.5,Two depots,Coverage-first
+1,横州镇,food,kg,Hengzhou,0.03734375,298.75,Two depots,Coverage-first
+1,横州镇,tent,set,Hengzhou,0.3734375,149.375,Two depots,Coverage-first
+1,横州镇,medkit,kit,Hengzhou,0.005975,11.95,Two depots,Coverage-first
+1,灵城街道,water,L,Hengzhou,0.3673125,2938.5,Two depots,Coverage-first
+1,灵城街道,food,kg,Hengzhou,0.01224375,97.95,Two depots,Coverage-first
+1,灵城街道,tent,set,Hengzhou,0.1224375,48.975,Two depots,Coverage-first
+1,灵城街道,medkit,kit,Hengzhou,0.001959,3.918,Two depots,Coverage-first
+1,莲塘镇,water,L,Hengzhou,1.3018125,10414.5,Two depots,Coverage-first
+1,莲塘镇,food,kg,Hengzhou,0.04339375,347.15,Two depots,Coverage-first
+1,莲塘镇,tent,set,Hengzhou,0.4339375,173.575,Two depots,Coverage-first
+1,莲塘镇,medkit,kit,Hengzhou,0.006943,13.886,Two depots,Coverage-first
+1,陶圩镇,water,L,Hengzhou,3.73875,29910,Two depots,Coverage-first
+1,陶圩镇,food,kg,Hengzhou,0.124625,997,Two depots,Coverage-first
+1,陶圩镇,tent,set,Hengzhou,1.24625,498.5,Two depots,Coverage-first
+1,陶圩镇,medkit,kit,Hengzhou,0.01994,39.88,Two depots,Coverage-first
+2,佛子镇,water,L,Hengzhou,0.18825,1506,Two depots,Coverage-first
+2,佛子镇,food,kg,Hengzhou,0.006275,50.2,Two depots,Coverage-first
+2,平山镇,water,L,Hengzhou,1.10666875,8853.35,Two depots,Coverage-first
+2,平山镇,food,kg,Hengzhou,0.052825,422.6,Two depots,Coverage-first
+2,平马镇,water,L,Hengzhou,0.580875,4647,Two depots,Coverage-first
+2,平马镇,food,kg,Hengzhou,0.0193625,154.9,Two depots,Coverage-first
+2,新福镇,water,L,Hengzhou,0.0230625,184.5,Two depots,Coverage-first
+2,新福镇,food,kg,Hengzhou,0.00076875,6.15,Two depots,Coverage-first
+2,校椅镇,water,L,Hengzhou,2.4688125,19750.5,Two depots,Coverage-first
+2,校椅镇,food,kg,Hengzhou,0.08229375,658.35,Two depots,Coverage-first
+2,横州市,water,L,Hengzhou,0.701625,5613,Two depots,Coverage-first
+2,横州市,food,kg,Hengzhou,0.0233875,187.1,Two depots,Coverage-first
+2,横州镇,water,L,Hengzhou,1.1203125,8962.5,Two depots,Coverage-first
+2,横州镇,food,kg,Hengzhou,0.03734375,298.75,Two depots,Coverage-first
+2,灵城街道,water,L,Hengzhou,0.3673125,2938.5,Two depots,Coverage-first
+2,灵城街道,food,kg,Hengzhou,0.01224375,97.95,Two depots,Coverage-first
+2,莲塘镇,water,L,Hengzhou,1.3018125,10414.5,Two depots,Coverage-first
+2,莲塘镇,food,kg,Hengzhou,0.04339375,347.15,Two depots,Coverage-first
+2,陶圩镇,water,L,Hengzhou,3.73875,29910,Two depots,Coverage-first
+2,陶圩镇,food,kg,Hengzhou,0.124625,997,Two depots,Coverage-first
+3,佛子镇,water,L,Hengzhou,0.18825,1506,Two depots,Coverage-first
+3,佛子镇,food,kg,Hengzhou,0.006275,50.2,Two depots,Coverage-first
+3,平山镇,water,L,Hengzhou,1.15949375,9275.95,Two depots,Coverage-first
+3,平马镇,water,L,Hengzhou,0.580875,4647,Two depots,Coverage-first
+3,平马镇,food,kg,Hengzhou,0.0193625,154.9,Two depots,Coverage-first
+3,新福镇,water,L,Hengzhou,0.0230625,184.5,Two depots,Coverage-first
+3,新福镇,food,kg,Hengzhou,0.00076875,6.15,Two depots,Coverage-first
+3,校椅镇,water,L,Hengzhou,2.4688125,19750.5,Two depots,Coverage-first
+3,校椅镇,food,kg,Hengzhou,0.08229375,658.35,Two depots,Coverage-first
+3,横州市,water,L,Hengzhou,0.701625,5613,Two depots,Coverage-first
+3,横州市,food,kg,Hengzhou,0.0233875,187.1,Two depots,Coverage-first
+3,横州镇,water,L,Hengzhou,1.1203125,8962.5,Two depots,Coverage-first
+3,横州镇,food,kg,Hengzhou,0.03734375,298.75,Two depots,Coverage-first
+3,灵城街道,water,L,Hengzhou,0.3673125,2938.5,Two depots,Coverage-first
+3,灵城街道,food,kg,Hengzhou,0.01224375,97.95,Two depots,Coverage-first
+3,莲塘镇,water,L,Hengzhou,1.3018125,10414.5,Two depots,Coverage-first
+3,莲塘镇,food,kg,Hengzhou,0.04339375,347.15,Two depots,Coverage-first
+3,陶圩镇,water,L,Hengzhou,3.73875,29910,Two depots,Coverage-first
+3,陶圩镇,food,kg,Hengzhou,0.124625,997,Two depots,Coverage-first
+1,大岭乡,water,L,Nayang,0.28715625,2297.25,Two depots,Coverage-first
+1,大岭乡,tent,set,Nayang,0.3995625,159.825,Two depots,Coverage-first
+1,平山镇,water,L,Nayang,1.58475,12678,Two depots,Coverage-first
+1,平山镇,food,kg,Nayang,0.052825,422.6,Two depots,Coverage-first
+1,平山镇,tent,set,Nayang,0.52825,211.3,Two depots,Coverage-first
+1,平山镇,medkit,kit,Nayang,0.008452,16.904,Two depots,Coverage-first
+1,校椅镇,water,L,Nayang,0.24842325,1987.386,Two depots,Coverage-first
+1,校椅镇,food,kg,Nayang,0.08229375,658.35,Two depots,Coverage-first
+1,校椅镇,medkit,kit,Nayang,0.013167,26.334,Two depots,Coverage-first
+1,马岭镇,water,L,Nayang,6.4104375,51283.5,Two depots,Coverage-first
+1,马岭镇,food,kg,Nayang,0.21368125,1709.45,Two depots,Coverage-first
+1,马岭镇,tent,set,Nayang,2.1368125,854.725,Two depots,Coverage-first
+1,马岭镇,medkit,kit,Nayang,0.034189,68.378,Two depots,Coverage-first
+2,乐民镇,water,L,Nayang,0.4974375,3979.5,Two depots,Coverage-first
+2,乐民镇,food,kg,Nayang,0.01658125,132.65,Two depots,Coverage-first
+2,大岭乡,water,L,Nayang,1.1986875,9589.5,Two depots,Coverage-first
+2,大岭乡,food,kg,Nayang,0.03995625,319.65,Two depots,Coverage-first
+2,平山镇,water,L,Nayang,0.47808125,3824.65,Two depots,Coverage-first
+2,百合镇,water,L,Nayang,0.6883886851,5507.109481,Two depots,Coverage-first
+2,石塘镇,water,L,Nayang,0.565125,4521,Two depots,Coverage-first
+2,石塘镇,food,kg,Nayang,0.0188375,150.7,Two depots,Coverage-first
+2,那阳镇,water,L,Nayang,1.2658125,10126.5,Two depots,Coverage-first
+2,那阳镇,food,kg,Nayang,0.04219375,337.55,Two depots,Coverage-first
+2,马山镇,water,L,Nayang,0.5465613149,4372.490519,Two depots,Coverage-first
+2,马山镇,food,kg,Nayang,0.01821875,145.75,Two depots,Coverage-first
+2,马岭镇,water,L,Nayang,6.4104375,51283.5,Two depots,Coverage-first
+2,马岭镇,food,kg,Nayang,0.21368125,1709.45,Two depots,Coverage-first
+3,乐民镇,water,L,Nayang,0.4974375,3979.5,Two depots,Coverage-first
+3,乐民镇,food,kg,Nayang,0.01658125,132.65,Two depots,Coverage-first
+3,大岭乡,water,L,Nayang,1.1986875,9589.5,Two depots,Coverage-first
+3,大岭乡,food,kg,Nayang,0.03995625,319.65,Two depots,Coverage-first
+3,平山镇,water,L,Nayang,0.42525625,3402.05,Two depots,Coverage-first
+3,平山镇,food,kg,Nayang,0.052825,422.6,Two depots,Coverage-first
+3,百合镇,water,L,Nayang,0.64820625,5185.65,Two depots,Coverage-first
+3,百合镇,food,kg,Nayang,0.04018125,321.45,Two depots,Coverage-first
+3,石塘镇,water,L,Nayang,0.565125,4521,Two depots,Coverage-first
+3,石塘镇,food,kg,Nayang,0.0188375,150.7,Two depots,Coverage-first
+3,那阳镇,water,L,Nayang,1.2658125,10126.5,Two depots,Coverage-first
+3,那阳镇,food,kg,Nayang,0.04219375,337.55,Two depots,Coverage-first
+3,马山镇,water,L,Nayang,0.5465625,4372.5,Two depots,Coverage-first
+3,马山镇,food,kg,Nayang,0.01821875,145.75,Two depots,Coverage-first
+3,马岭镇,water,L,Nayang,6.4104375,51283.5,Two depots,Coverage-first
+3,马岭镇,food,kg,Nayang,0.21368125,1709.45,Two depots,Coverage-first
+1,平山镇,tent,set,Hengzhou,0.09475625,37.9025,"Two depots, low stock",Coverage-first
+1,平山镇,medkit,kit,Hengzhou,0.0015161,3.0322,"Two depots, low stock",Coverage-first
+1,校椅镇,water,L,Hengzhou,2.4688125,19750.5,"Two depots, low stock",Coverage-first
+1,校椅镇,food,kg,Hengzhou,0.08229375,658.35,"Two depots, low stock",Coverage-first
+1,校椅镇,tent,set,Hengzhou,0.8229375,329.175,"Two depots, low stock",Coverage-first
+1,校椅镇,medkit,kit,Hengzhou,0.013167,26.334,"Two depots, low stock",Coverage-first
+1,横州镇,water,L,Hengzhou,1.1203125,8962.5,"Two depots, low stock",Coverage-first
+1,横州镇,food,kg,Hengzhou,0.01049,83.92,"Two depots, low stock",Coverage-first
+1,横州镇,tent,set,Hengzhou,0.2839287426,113.571497,"Two depots, low stock",Coverage-first
+1,横州镇,medkit,kit,Hengzhou,0.0045428,9.0856,"Two depots, low stock",Coverage-first
+1,灵城街道,water,L,Hengzhou,0.3673125,2938.5,"Two depots, low stock",Coverage-first
+1,灵城街道,food,kg,Hengzhou,0.01224375,97.95,"Two depots, low stock",Coverage-first
+1,灵城街道,tent,set,Hengzhou,0.1224375,48.975,"Two depots, low stock",Coverage-first
+1,灵城街道,medkit,kit,Hengzhou,0.001959,3.918,"Two depots, low stock",Coverage-first
+1,陶圩镇,water,L,Hengzhou,3.73875,29910,"Two depots, low stock",Coverage-first
+1,陶圩镇,food,kg,Hengzhou,0.124625,997,"Two depots, low stock",Coverage-first
+1,陶圩镇,tent,set,Hengzhou,1.246246257,498.498503,"Two depots, low stock",Coverage-first
+1,陶圩镇,medkit,kit,Hengzhou,0.01994,39.88,"Two depots, low stock",Coverage-first
+2,平山镇,food,kg,Hengzhou,0.028426875,227.415,"Two depots, low stock",Coverage-first
+2,校椅镇,water,L,Hengzhou,2.4688125,19750.5,"Two depots, low stock",Coverage-first
+2,校椅镇,food,kg,Hengzhou,0.08229375,658.35,"Two depots, low stock",Coverage-first
+2,横州镇,water,L,Hengzhou,0.3147,2517.6,"Two depots, low stock",Coverage-first
+2,横州镇,food,kg,Hengzhou,0.03734375,298.75,"Two depots, low stock",Coverage-first
+2,灵城街道,water,L,Hengzhou,0.3673125,2938.5,"Two depots, low stock",Coverage-first
+2,灵城街道,food,kg,Hengzhou,0.01224375,97.95,"Two depots, low stock",Coverage-first
+2,陶圩镇,water,L,Hengzhou,3.73875,29910,"Two depots, low stock",Coverage-first
+2,陶圩镇,food,kg,Hengzhou,0.124625,997,"Two depots, low stock",Coverage-first
+3,平山镇,water,L,Hengzhou,0.85280625,6822.45,"Two depots, low stock",Coverage-first
+3,校椅镇,water,L,Hengzhou,2.4688125,19750.5,"Two depots, low stock",Coverage-first
+3,校椅镇,food,kg,Hengzhou,0.08229375,658.35,"Two depots, low stock",Coverage-first
+3,横州镇,water,L,Hengzhou,1.1203125,8962.5,"Two depots, low stock",Coverage-first
+3,横州镇,food,kg,Hengzhou,0.03734375,298.75,"Two depots, low stock",Coverage-first
+3,灵城街道,water,L,Hengzhou,0.3673125,2938.5,"Two depots, low stock",Coverage-first
+3,灵城街道,food,kg,Hengzhou,0.01224375,97.95,"Two depots, low stock",Coverage-first
+3,陶圩镇,water,L,Hengzhou,3.73875,29910,"Two depots, low stock",Coverage-first
+3,陶圩镇,food,kg,Hengzhou,0.124625,997,"Two depots, low stock",Coverage-first
+1,平山镇,water,L,Nayang,1.58475,12678,"Two depots, low stock",Coverage-first
+1,平山镇,food,kg,Nayang,0.052825,422.6,"Two depots, low stock",Coverage-first
+1,平山镇,tent,set,Nayang,0.43349375,173.3975,"Two depots, low stock",Coverage-first
+1,平山镇,medkit,kit,Nayang,0.0069359,13.8718,"Two depots, low stock",Coverage-first
+1,马岭镇,water,L,Nayang,6.4104375,51283.5,"Two depots, low stock",Coverage-first
+1,马岭镇,food,kg,Nayang,0.21368125,1709.45,"Two depots, low stock",Coverage-first
+1,马岭镇,tent,set,Nayang,2.1368125,854.725,"Two depots, low stock",Coverage-first
+1,马岭镇,medkit,kit,Nayang,0.034189,68.378,"Two depots, low stock",Coverage-first
+2,平山镇,water,L,Nayang,1.58475,12678,"Two depots, low stock",Coverage-first
+2,平山镇,food,kg,Nayang,0.024398125,195.185,"Two depots, low stock",Coverage-first
+2,马岭镇,water,L,Nayang,6.4104375,51283.5,"Two depots, low stock",Coverage-first
+2,马岭镇,food,kg,Nayang,0.21368125,1709.45,"Two depots, low stock",Coverage-first
+3,平山镇,water,L,Nayang,0.73194375,5855.55,"Two depots, low stock",Coverage-first
+3,平山镇,food,kg,Nayang,0.052825,422.6,"Two depots, low stock",Coverage-first
+3,马岭镇,water,L,Nayang,6.4104375,51283.5,"Two depots, low stock",Coverage-first
+3,马岭镇,food,kg,Nayang,0.21368125,1709.45,"Two depots, low stock",Coverage-first
+1,平马镇,water,L,Luancheng,0.580875,4647,Baseline,Luancheng replaces Hengzhou
+1,平马镇,food,kg,Luancheng,0.0193625,154.9,Baseline,Luancheng replaces Hengzhou
+1,平马镇,tent,set,Luancheng,0.193625,77.45,Baseline,Luancheng replaces Hengzhou
+1,平马镇,medkit,kit,Luancheng,0.003098,6.196,Baseline,Luancheng replaces Hengzhou
+1,新福镇,water,L,Luancheng,0.0230625,184.5,Baseline,Luancheng replaces Hengzhou
+1,新福镇,food,kg,Luancheng,0.00076875,6.15,Baseline,Luancheng replaces Hengzhou
+1,新福镇,tent,set,Luancheng,0.0076875,3.075,Baseline,Luancheng replaces Hengzhou
+1,新福镇,medkit,kit,Luancheng,0.000123,0.246,Baseline,Luancheng replaces Hengzhou
+1,校椅镇,water,L,Luancheng,2.4688125,19750.5,Baseline,Luancheng replaces Hengzhou
+1,校椅镇,food,kg,Luancheng,0.08229375,658.35,Baseline,Luancheng replaces Hengzhou
+1,校椅镇,tent,set,Luancheng,0.8229375,329.175,Baseline,Luancheng replaces Hengzhou
+1,校椅镇,medkit,kit,Luancheng,0.013167,26.334,Baseline,Luancheng replaces Hengzhou
+1,沙坪镇,water,L,Luancheng,0.0718125,574.5,Baseline,Luancheng replaces Hengzhou
+1,沙坪镇,food,kg,Luancheng,0.00239375,19.15,Baseline,Luancheng replaces Hengzhou
+1,沙坪镇,tent,set,Luancheng,0.0239375,9.575,Baseline,Luancheng replaces Hengzhou
+1,沙坪镇,medkit,kit,Luancheng,0.000383,0.766,Baseline,Luancheng replaces Hengzhou
+1,莲塘镇,water,L,Luancheng,1.3018125,10414.5,Baseline,Luancheng replaces Hengzhou
+1,莲塘镇,food,kg,Luancheng,0.04339375,347.15,Baseline,Luancheng replaces Hengzhou
+1,莲塘镇,tent,set,Luancheng,0.4339375,173.575,Baseline,Luancheng replaces Hengzhou
+1,莲塘镇,medkit,kit,Luancheng,0.006943,13.886,Baseline,Luancheng replaces Hengzhou
+1,陶圩镇,water,L,Luancheng,3.73875,29910,Baseline,Luancheng replaces Hengzhou
+1,陶圩镇,food,kg,Luancheng,0.124625,997,Baseline,Luancheng replaces Hengzhou
+1,陶圩镇,tent,set,Luancheng,1.24625,498.5,Baseline,Luancheng replaces Hengzhou
+1,陶圩镇,medkit,kit,Luancheng,0.01994,39.88,Baseline,Luancheng replaces Hengzhou
+1,马岭镇,water,L,Luancheng,0.00286859179,22.94873432,Baseline,Luancheng replaces Hengzhou
+1,马岭镇,medkit,kit,Luancheng,0.03174165,63.4833,Baseline,Luancheng replaces Hengzhou
+2,平马镇,water,L,Luancheng,0.580875,4647,Baseline,Luancheng replaces Hengzhou
+2,平马镇,food,kg,Luancheng,0.0193625,154.9,Baseline,Luancheng replaces Hengzhou
+2,校椅镇,water,L,Luancheng,2.04285625,16342.85,Baseline,Luancheng replaces Hengzhou
+2,校椅镇,food,kg,Luancheng,0.08229375,658.35,Baseline,Luancheng replaces Hengzhou
+2,陶圩镇,water,L,Luancheng,3.73875,29910,Baseline,Luancheng replaces Hengzhou
+2,陶圩镇,food,kg,Luancheng,0.124625,997,Baseline,Luancheng replaces Hengzhou
+3,平马镇,water,L,Luancheng,0.580875,4647,Baseline,Luancheng replaces Hengzhou
+3,平马镇,food,kg,Luancheng,0.0193625,154.9,Baseline,Luancheng replaces Hengzhou
+3,校椅镇,water,L,Luancheng,2.04285625,16342.85,Baseline,Luancheng replaces Hengzhou
+3,校椅镇,food,kg,Luancheng,0.08229375,658.35,Baseline,Luancheng replaces Hengzhou
+3,陶圩镇,water,L,Luancheng,3.73875,29910,Baseline,Luancheng replaces Hengzhou
+3,陶圩镇,food,kg,Luancheng,0.124625,997,Baseline,Luancheng replaces Hengzhou
+1,大岭乡,water,L,Nayang,1.0568835,8455.068,Baseline,Luancheng replaces Hengzhou
+1,大岭乡,food,kg,Nayang,0.03995625,319.65,Baseline,Luancheng replaces Hengzhou
+1,大岭乡,tent,set,Nayang,0.3995625,159.825,Baseline,Luancheng replaces Hengzhou
+1,大岭乡,medkit,kit,Nayang,0.006393,12.786,Baseline,Luancheng replaces Hengzhou
+1,那阳镇,water,L,Nayang,1.265812492,10126.49993,Baseline,Luancheng replaces Hengzhou
+1,那阳镇,food,kg,Nayang,0.04219375,337.55,Baseline,Luancheng replaces Hengzhou
+1,那阳镇,tent,set,Nayang,0.4219375,168.775,Baseline,Luancheng replaces Hengzhou
+1,那阳镇,medkit,kit,Nayang,0.006751,13.502,Baseline,Luancheng replaces Hengzhou
+1,马岭镇,water,L,Nayang,6.407568908,51260.55127,Baseline,Luancheng replaces Hengzhou
+1,马岭镇,food,kg,Nayang,0.21368125,1709.45,Baseline,Luancheng replaces Hengzhou
+1,马岭镇,tent,set,Nayang,2.1368125,854.725,Baseline,Luancheng replaces Hengzhou
+1,马岭镇,medkit,kit,Nayang,0.00244735,4.8947,Baseline,Luancheng replaces Hengzhou
+2,大岭乡,water,L,Nayang,1.1986875,9589.5,Baseline,Luancheng replaces Hengzhou
+2,大岭乡,food,kg,Nayang,0.03995625,319.65,Baseline,Luancheng replaces Hengzhou
+2,校椅镇,water,L,Nayang,0.42595625,3407.65,Baseline,Luancheng replaces Hengzhou
+2,横州镇,water,L,Nayang,1.1203125,8962.5,Baseline,Luancheng replaces Hengzhou
+2,横州镇,food,kg,Nayang,0.03734375,298.75,Baseline,Luancheng replaces Hengzhou
+2,百合镇,water,L,Nayang,1.2054375,9643.5,Baseline,Luancheng replaces Hengzhou
+2,百合镇,food,kg,Nayang,0.04018125,321.45,Baseline,Luancheng replaces Hengzhou
+2,那阳镇,water,L,Nayang,1.2658125,10126.5,Baseline,Luancheng replaces Hengzhou
+2,那阳镇,food,kg,Nayang,0.04219375,337.55,Baseline,Luancheng replaces Hengzhou
+2,马岭镇,water,L,Nayang,6.4104375,51283.5,Baseline,Luancheng replaces Hengzhou
+2,马岭镇,food,kg,Nayang,0.21368125,1709.45,Baseline,Luancheng replaces Hengzhou
+3,大岭乡,water,L,Nayang,1.1986875,9589.5,Baseline,Luancheng replaces Hengzhou
+3,大岭乡,food,kg,Nayang,0.03995625,319.65,Baseline,Luancheng replaces Hengzhou
+3,校椅镇,water,L,Nayang,0.42595625,3407.65,Baseline,Luancheng replaces Hengzhou
+3,横州镇,water,L,Nayang,1.1203125,8962.5,Baseline,Luancheng replaces Hengzhou
+3,横州镇,food,kg,Nayang,0.03734375,298.75,Baseline,Luancheng replaces Hengzhou
+3,百合镇,water,L,Nayang,1.2054375,9643.5,Baseline,Luancheng replaces Hengzhou
+3,百合镇,food,kg,Nayang,0.04018125,321.45,Baseline,Luancheng replaces Hengzhou
+3,那阳镇,water,L,Nayang,1.2658125,10126.5,Baseline,Luancheng replaces Hengzhou
+3,那阳镇,food,kg,Nayang,0.04219375,337.55,Baseline,Luancheng replaces Hengzhou
+3,马岭镇,water,L,Nayang,6.4104375,51283.5,Baseline,Luancheng replaces Hengzhou
+3,马岭镇,food,kg,Nayang,0.21368125,1709.45,Baseline,Luancheng replaces Hengzhou
+1,丰塘镇,water,L,Pingnan,0.5075625,4060.5,Baseline,Luancheng replaces Hengzhou
+1,丰塘镇,food,kg,Pingnan,0.01691875,135.35,Baseline,Luancheng replaces Hengzhou
+1,丰塘镇,tent,set,Pingnan,0.1691875,67.675,Baseline,Luancheng replaces Hengzhou
+1,丰塘镇,medkit,kit,Pingnan,0.002707,5.414,Baseline,Luancheng replaces Hengzhou
+1,乐民镇,water,L,Pingnan,0.4974375,3979.5,Baseline,Luancheng replaces Hengzhou
+1,乐民镇,food,kg,Pingnan,0.01658125,132.65,Baseline,Luancheng replaces Hengzhou
+1,乐民镇,tent,set,Pingnan,0.1658125,66.325,Baseline,Luancheng replaces Hengzhou
+1,乐民镇,medkit,kit,Pingnan,0.002653,5.306,Baseline,Luancheng replaces Hengzhou
+1,佛子镇,water,L,Pingnan,0.18825,1506,Baseline,Luancheng replaces Hengzhou
+1,佛子镇,food,kg,Pingnan,0.006275,50.2,Baseline,Luancheng replaces Hengzhou
+1,佛子镇,tent,set,Pingnan,0.06275,25.1,Baseline,Luancheng replaces Hengzhou
+1,佛子镇,medkit,kit,Pingnan,0.001004,2.008,Baseline,Luancheng replaces Hengzhou
+1,南乡镇,water,L,Pingnan,0.460875,3687,Baseline,Luancheng replaces Hengzhou
+1,南乡镇,food,kg,Pingnan,0.0153625,122.9,Baseline,Luancheng replaces Hengzhou
+1,南乡镇,tent,set,Pingnan,0.153625,61.45,Baseline,Luancheng replaces Hengzhou
+1,南乡镇,medkit,kit,Pingnan,0.002458,4.916,Baseline,Luancheng replaces Hengzhou
+1,大岭乡,water,L,Pingnan,0.141804,1134.432,Baseline,Luancheng replaces Hengzhou
+1,平南镇,water,L,Pingnan,0.2964375,2371.5,Baseline,Luancheng replaces Hengzhou
+1,平南镇,food,kg,Pingnan,0.00988125,79.05,Baseline,Luancheng replaces Hengzhou
+1,平南镇,tent,set,Pingnan,0.0988125,39.525,Baseline,Luancheng replaces Hengzhou
+1,平南镇,medkit,kit,Pingnan,0.001581,3.162,Baseline,Luancheng replaces Hengzhou
+1,平山镇,water,L,Pingnan,1.58475,12678,Baseline,Luancheng replaces Hengzhou
+1,平山镇,food,kg,Pingnan,0.052825,422.6,Baseline,Luancheng replaces Hengzhou
+1,平山镇,tent,set,Pingnan,0.52825,211.3,Baseline,Luancheng replaces Hengzhou
+1,平山镇,medkit,kit,Pingnan,0.008452,16.904,Baseline,Luancheng replaces Hengzhou
+1,横州市,water,L,Pingnan,0.701625,5613,Baseline,Luancheng replaces Hengzhou
+1,横州市,food,kg,Pingnan,0.0233875,187.1,Baseline,Luancheng replaces Hengzhou
+1,横州市,tent,set,Pingnan,0.233875,93.55,Baseline,Luancheng replaces Hengzhou
+1,横州市,medkit,kit,Pingnan,0.003742,7.484,Baseline,Luancheng replaces Hengzhou
+1,横州镇,water,L,Pingnan,1.1203125,8962.5,Baseline,Luancheng replaces Hengzhou
+1,横州镇,food,kg,Pingnan,0.03734375,298.75,Baseline,Luancheng replaces Hengzhou
+1,横州镇,tent,set,Pingnan,0.3734375,149.375,Baseline,Luancheng replaces Hengzhou
+1,横州镇,medkit,kit,Pingnan,0.005975,11.95,Baseline,Luancheng replaces Hengzhou
+1,灵城街道,water,L,Pingnan,0.3673125,2938.5,Baseline,Luancheng replaces Hengzhou
+1,灵城街道,food,kg,Pingnan,0.01224375,97.95,Baseline,Luancheng replaces Hengzhou
+1,灵城街道,tent,set,Pingnan,0.1224375,48.975,Baseline,Luancheng replaces Hengzhou
+1,灵城街道,medkit,kit,Pingnan,0.001959,3.918,Baseline,Luancheng replaces Hengzhou
+1,灵山县,water,L,Pingnan,0.009,72,Baseline,Luancheng replaces Hengzhou
+1,灵山县,food,kg,Pingnan,0.0003,2.4,Baseline,Luancheng replaces Hengzhou
+1,灵山县,tent,set,Pingnan,0.003,1.2,Baseline,Luancheng replaces Hengzhou
+1,灵山县,medkit,kit,Pingnan,4.8e-05,0.096,Baseline,Luancheng replaces Hengzhou
+1,烟墩镇,water,L,Pingnan,0.5923125,4738.5,Baseline,Luancheng replaces Hengzhou
+1,烟墩镇,food,kg,Pingnan,0.01974375,157.95,Baseline,Luancheng replaces Hengzhou
+1,烟墩镇,tent,set,Pingnan,0.1974375,78.975,Baseline,Luancheng replaces Hengzhou
+1,烟墩镇,medkit,kit,Pingnan,0.003159,6.318,Baseline,Luancheng replaces Hengzhou
+1,百合镇,water,L,Pingnan,1.2054375,9643.5,Baseline,Luancheng replaces Hengzhou
+1,百合镇,food,kg,Pingnan,0.04018125,321.45,Baseline,Luancheng replaces Hengzhou
+1,百合镇,tent,set,Pingnan,0.4018125,160.725,Baseline,Luancheng replaces Hengzhou
+1,百合镇,medkit,kit,Pingnan,0.006429,12.858,Baseline,Luancheng replaces Hengzhou
+1,石塘镇,water,L,Pingnan,0.565125,4521,Baseline,Luancheng replaces Hengzhou
+1,石塘镇,food,kg,Pingnan,0.0188375,150.7,Baseline,Luancheng replaces Hengzhou
+1,石塘镇,tent,set,Pingnan,0.188375,75.35,Baseline,Luancheng replaces Hengzhou
+1,石塘镇,medkit,kit,Pingnan,0.003014,6.028,Baseline,Luancheng replaces Hengzhou
+1,马山镇,water,L,Pingnan,0.5465625,4372.5,Baseline,Luancheng replaces Hengzhou
+1,马山镇,food,kg,Pingnan,0.01821875,145.75,Baseline,Luancheng replaces Hengzhou
+1,马山镇,tent,set,Pingnan,0.1821875,72.875,Baseline,Luancheng replaces Hengzhou
+1,马山镇,medkit,kit,Pingnan,0.002915,5.83,Baseline,Luancheng replaces Hengzhou
+2,丰塘镇,water,L,Pingnan,0.5075625,4060.5,Baseline,Luancheng replaces Hengzhou
+2,丰塘镇,food,kg,Pingnan,0.01691875,135.35,Baseline,Luancheng replaces Hengzhou
+2,乐民镇,water,L,Pingnan,0.4974375,3979.5,Baseline,Luancheng replaces Hengzhou
+2,乐民镇,food,kg,Pingnan,0.01658125,132.65,Baseline,Luancheng replaces Hengzhou
+2,佛子镇,water,L,Pingnan,0.18825,1506,Baseline,Luancheng replaces Hengzhou
+2,佛子镇,food,kg,Pingnan,0.006275,50.2,Baseline,Luancheng replaces Hengzhou
+2,南乡镇,water,L,Pingnan,0.460875,3687,Baseline,Luancheng replaces Hengzhou
+2,南乡镇,food,kg,Pingnan,0.0153625,122.9,Baseline,Luancheng replaces Hengzhou
+2,平南镇,water,L,Pingnan,0.2964375,2371.5,Baseline,Luancheng replaces Hengzhou
+2,平南镇,food,kg,Pingnan,0.00988125,79.05,Baseline,Luancheng replaces Hengzhou
+2,平山镇,water,L,Pingnan,1.58475,12678,Baseline,Luancheng replaces Hengzhou
+2,平山镇,food,kg,Pingnan,0.052825,422.6,Baseline,Luancheng replaces Hengzhou
+2,新福镇,water,L,Pingnan,0.0230625,184.5,Baseline,Luancheng replaces Hengzhou
+2,新福镇,food,kg,Pingnan,0.00076875,6.15,Baseline,Luancheng replaces Hengzhou
+2,横州市,water,L,Pingnan,0.701625,5613,Baseline,Luancheng replaces Hengzhou
+2,横州市,food,kg,Pingnan,0.0233875,187.1,Baseline,Luancheng replaces Hengzhou
+2,沙坪镇,water,L,Pingnan,0.0718125,574.5,Baseline,Luancheng replaces Hengzhou
+2,沙坪镇,food,kg,Pingnan,0.00239375,19.15,Baseline,Luancheng replaces Hengzhou
+2,灵城街道,water,L,Pingnan,0.3673125,2938.5,Baseline,Luancheng replaces Hengzhou
+2,灵城街道,food,kg,Pingnan,0.01224375,97.95,Baseline,Luancheng replaces Hengzhou
+2,灵山县,water,L,Pingnan,0.009,72,Baseline,Luancheng replaces Hengzhou
+2,灵山县,food,kg,Pingnan,0.0003,2.4,Baseline,Luancheng replaces Hengzhou
+2,烟墩镇,water,L,Pingnan,0.5923125,4738.5,Baseline,Luancheng replaces Hengzhou
+2,烟墩镇,food,kg,Pingnan,0.01974375,157.95,Baseline,Luancheng replaces Hengzhou
+2,石塘镇,water,L,Pingnan,0.565125,4521,Baseline,Luancheng replaces Hengzhou
+2,石塘镇,food,kg,Pingnan,0.0188375,150.7,Baseline,Luancheng replaces Hengzhou
+2,莲塘镇,water,L,Pingnan,1.3018125,10414.5,Baseline,Luancheng replaces Hengzhou
+2,莲塘镇,food,kg,Pingnan,0.04339375,347.15,Baseline,Luancheng replaces Hengzhou
+2,马山镇,water,L,Pingnan,0.5465625,4372.5,Baseline,Luancheng replaces Hengzhou
+2,马山镇,food,kg,Pingnan,0.01821875,145.75,Baseline,Luancheng replaces Hengzhou
+3,丰塘镇,water,L,Pingnan,0.5075625,4060.5,Baseline,Luancheng replaces Hengzhou
+3,丰塘镇,food,kg,Pingnan,0.01691875,135.35,Baseline,Luancheng replaces Hengzhou
+3,乐民镇,water,L,Pingnan,0.4974375,3979.5,Baseline,Luancheng replaces Hengzhou
+3,乐民镇,food,kg,Pingnan,0.01658125,132.65,Baseline,Luancheng replaces Hengzhou
+3,佛子镇,water,L,Pingnan,0.18825,1506,Baseline,Luancheng replaces Hengzhou
+3,佛子镇,food,kg,Pingnan,0.006275,50.2,Baseline,Luancheng replaces Hengzhou
+3,南乡镇,water,L,Pingnan,0.460875,3687,Baseline,Luancheng replaces Hengzhou
+3,南乡镇,food,kg,Pingnan,0.0153625,122.9,Baseline,Luancheng replaces Hengzhou
+3,平南镇,water,L,Pingnan,0.2964375,2371.5,Baseline,Luancheng replaces Hengzhou
+3,平南镇,food,kg,Pingnan,0.00988125,79.05,Baseline,Luancheng replaces Hengzhou
+3,平山镇,water,L,Pingnan,1.58475,12678,Baseline,Luancheng replaces Hengzhou
+3,平山镇,food,kg,Pingnan,0.052825,422.6,Baseline,Luancheng replaces Hengzhou
+3,新福镇,water,L,Pingnan,0.0230625,184.5,Baseline,Luancheng replaces Hengzhou
+3,新福镇,food,kg,Pingnan,0.00076875,6.15,Baseline,Luancheng replaces Hengzhou
+3,横州市,water,L,Pingnan,0.701625,5613,Baseline,Luancheng replaces Hengzhou
+3,横州市,food,kg,Pingnan,0.0233875,187.1,Baseline,Luancheng replaces Hengzhou
+3,沙坪镇,water,L,Pingnan,0.0718125,574.5,Baseline,Luancheng replaces Hengzhou
+3,沙坪镇,food,kg,Pingnan,0.00239375,19.15,Baseline,Luancheng replaces Hengzhou
+3,灵城街道,water,L,Pingnan,0.3673125,2938.5,Baseline,Luancheng replaces Hengzhou
+3,灵城街道,food,kg,Pingnan,0.01224375,97.95,Baseline,Luancheng replaces Hengzhou
+3,灵山县,water,L,Pingnan,0.009,72,Baseline,Luancheng replaces Hengzhou
+3,灵山县,food,kg,Pingnan,0.0003,2.4,Baseline,Luancheng replaces Hengzhou
+3,烟墩镇,water,L,Pingnan,0.5923125,4738.5,Baseline,Luancheng replaces Hengzhou
+3,烟墩镇,food,kg,Pingnan,0.01974375,157.95,Baseline,Luancheng replaces Hengzhou
+3,石塘镇,water,L,Pingnan,0.565125,4521,Baseline,Luancheng replaces Hengzhou
+3,石塘镇,food,kg,Pingnan,0.0188375,150.7,Baseline,Luancheng replaces Hengzhou
+3,莲塘镇,water,L,Pingnan,1.3018125,10414.5,Baseline,Luancheng replaces Hengzhou
+3,莲塘镇,food,kg,Pingnan,0.04339375,347.15,Baseline,Luancheng replaces Hengzhou
+3,马山镇,water,L,Pingnan,0.5465625,4372.5,Baseline,Luancheng replaces Hengzhou
+3,马山镇,food,kg,Pingnan,0.01821875,145.75,Baseline,Luancheng replaces Hengzhou
+1,平马镇,water,L,Luancheng,0.5929884066,4743.907253,Higher demand,Luancheng replaces Hengzhou
+1,平马镇,food,kg,Luancheng,0.01976635553,158.1308442,Higher demand,Luancheng replaces Hengzhou
+1,平马镇,tent,set,Luancheng,0.1976628022,79.06512088,Higher demand,Luancheng replaces Hengzhou
+1,平马镇,medkit,kit,Luancheng,0.003162604835,6.32520967,Higher demand,Luancheng replaces Hengzhou
+1,新福镇,water,L,Luancheng,0.023543439,188.347512,Higher demand,Luancheng replaces Hengzhou
+1,新福镇,food,kg,Luancheng,0.0007847812998,6.278250399,Higher demand,Luancheng replaces Hengzhou
+1,新福镇,tent,set,Luancheng,0.007847812998,3.139125199,Higher demand,Luancheng replaces Hengzhou
+1,新福镇,medkit,kit,Luancheng,0.000125565008,0.251130016,Higher demand,Luancheng replaces Hengzhou
+1,校椅镇,water,L,Luancheng,2.520296433,20162.37146,Higher demand,Luancheng replaces Hengzhou
+1,校椅镇,food,kg,Luancheng,0.0840098811,672.0790488,Higher demand,Luancheng replaces Hengzhou
+1,校椅镇,tent,set,Luancheng,0.840098811,336.0395244,Higher demand,Luancheng replaces Hengzhou
+1,校椅镇,medkit,kit,Luancheng,0.01344158098,26.88316195,Higher demand,Luancheng replaces Hengzhou
+1,沙坪镇,water,L,Luancheng,0.07331005801,586.4804641,Higher demand,Luancheng replaces Hengzhou
+1,沙坪镇,food,kg,Luancheng,0.0024436686,19.5493488,Higher demand,Luancheng replaces Hengzhou
+1,沙坪镇,tent,set,Luancheng,0.024436686,9.774674401,Higher demand,Luancheng replaces Hengzhou
+1,沙坪镇,medkit,kit,Luancheng,0.0003909869761,0.7819739521,Higher demand,Luancheng replaces Hengzhou
+1,莲塘镇,water,L,Luancheng,1.328960138,10631.6811,Higher demand,Luancheng replaces Hengzhou
+1,莲塘镇,food,kg,Luancheng,0.04429867126,354.3893701,Higher demand,Luancheng replaces Hengzhou
+1,莲塘镇,tent,set,Luancheng,0.4429867126,177.194685,Higher demand,Luancheng replaces Hengzhou
+1,莲塘镇,medkit,kit,Luancheng,0.007087787401,14.1755748,Higher demand,Luancheng replaces Hengzhou
+1,陶圩镇,water,L,Luancheng,3.816716858,30533.73487,Higher demand,Luancheng replaces Hengzhou
+1,陶圩镇,food,kg,Luancheng,0.1272238953,1017.791162,Higher demand,Luancheng replaces Hengzhou
+1,陶圩镇,tent,set,Luancheng,1.272238877,508.895551,Higher demand,Luancheng replaces Hengzhou
+1,陶圩镇,medkit,kit,Luancheng,0.02035582324,40.71164649,Higher demand,Luancheng replaces Hengzhou
+1,马岭镇,water,L,Luancheng,0.5049900621,4039.920497,Higher demand,Luancheng replaces Hengzhou
+1,马岭镇,medkit,kit,Luancheng,0.03083130156,61.66260312,Higher demand,Luancheng replaces Hengzhou
+2,平马镇,water,L,Luancheng,0.66800625,5344.05,Higher demand,Luancheng replaces Hengzhou
+2,平马镇,food,kg,Luancheng,0.022266875,178.135,Higher demand,Luancheng replaces Hengzhou
+2,校椅镇,water,L,Luancheng,2.839134375,22713.075,Higher demand,Luancheng replaces Hengzhou
+2,校椅镇,food,kg,Luancheng,0.0946378125,757.1025,Higher demand,Luancheng replaces Hengzhou
+2,陶圩镇,water,L,Luancheng,4.2995625,34396.5,Higher demand,Luancheng replaces Hengzhou
+2,陶圩镇,food,kg,Luancheng,0.14331875,1146.55,Higher demand,Luancheng replaces Hengzhou
+3,平马镇,water,L,Luancheng,0.66800625,5344.05,Higher demand,Luancheng replaces Hengzhou
+3,平马镇,food,kg,Luancheng,0.022266875,178.135,Higher demand,Luancheng replaces Hengzhou
+3,校椅镇,water,L,Luancheng,2.839134375,22713.075,Higher demand,Luancheng replaces Hengzhou
+3,校椅镇,food,kg,Luancheng,0.0946378125,757.1025,Higher demand,Luancheng replaces Hengzhou
+3,陶圩镇,water,L,Luancheng,4.2995625,34396.5,Higher demand,Luancheng replaces Hengzhou
+3,陶圩镇,food,kg,Luancheng,0.14331875,1146.55,Higher demand,Luancheng replaces Hengzhou
+1,大岭乡,water,L,Nayang,1.223684598,9789.47678,Higher demand,Luancheng replaces Hengzhou
+1,大岭乡,food,kg,Nayang,0.04078948658,326.3158927,Higher demand,Luancheng replaces Hengzhou
+1,大岭乡,tent,set,Nayang,0.4078948658,163.1579463,Higher demand,Luancheng replaces Hengzhou
+1,大岭乡,medkit,kit,Nayang,0.006526317854,13.05263571,Higher demand,Luancheng replaces Hengzhou
+1,百合镇,water,L,Nayang,0.1054835392,843.8683134,Higher demand,Luancheng replaces Hengzhou
+1,那阳镇,water,L,Nayang,1.292209404,10337.67523,Higher demand,Luancheng replaces Hengzhou
+1,那阳镇,food,kg,Nayang,0.04307364679,344.5891743,Higher demand,Luancheng replaces Hengzhou
+1,那阳镇,tent,set,Nayang,0.4307364679,172.2945872,Higher demand,Luancheng replaces Hengzhou
+1,那阳镇,medkit,kit,Nayang,0.006891783487,13.78356697,Higher demand,Luancheng replaces Hengzhou
+1,马岭镇,water,L,Nayang,6.039128928,48313.03143,Higher demand,Luancheng replaces Hengzhou
+1,马岭镇,food,kg,Nayang,0.2181372997,1745.098397,Higher demand,Luancheng replaces Hengzhou
+1,马岭镇,tent,set,Nayang,2.181372997,872.5491987,Higher demand,Luancheng replaces Hengzhou
+1,马岭镇,medkit,kit,Nayang,0.004070666389,8.141332778,Higher demand,Luancheng replaces Hengzhou
+2,大岭乡,water,L,Nayang,1.378490625,11027.925,Higher demand,Luancheng replaces Hengzhou
+2,大岭乡,food,kg,Nayang,0.0459496875,367.5975,Higher demand,Luancheng replaces Hengzhou
+2,横州镇,water,L,Nayang,0.021154375,169.235,Higher demand,Luancheng replaces Hengzhou
+2,百合镇,water,L,Nayang,1.386253125,11090.025,Higher demand,Luancheng replaces Hengzhou
+2,百合镇,food,kg,Nayang,0.0462084375,369.6675,Higher demand,Luancheng replaces Hengzhou
+2,那阳镇,water,L,Nayang,1.455684375,11645.475,Higher demand,Luancheng replaces Hengzhou
+2,那阳镇,food,kg,Nayang,0.0485228125,388.1825,Higher demand,Luancheng replaces Hengzhou
+2,马岭镇,water,L,Nayang,7.372003125,58976.025,Higher demand,Luancheng replaces Hengzhou
+2,马岭镇,food,kg,Nayang,0.2457334375,1965.8675,Higher demand,Luancheng replaces Hengzhou
+3,大岭乡,water,L,Nayang,1.378490625,11027.925,Higher demand,Luancheng replaces Hengzhou
+3,大岭乡,food,kg,Nayang,0.0459496875,367.5975,Higher demand,Luancheng replaces Hengzhou
+3,横州镇,water,L,Nayang,0.021154375,169.235,Higher demand,Luancheng replaces Hengzhou
+3,百合镇,water,L,Nayang,1.386253125,11090.025,Higher demand,Luancheng replaces Hengzhou
+3,百合镇,food,kg,Nayang,0.0462084375,369.6675,Higher demand,Luancheng replaces Hengzhou
+3,那阳镇,water,L,Nayang,1.455684375,11645.475,Higher demand,Luancheng replaces Hengzhou
+3,那阳镇,food,kg,Nayang,0.0485228125,388.1825,Higher demand,Luancheng replaces Hengzhou
+3,马岭镇,water,L,Nayang,7.372003125,58976.025,Higher demand,Luancheng replaces Hengzhou
+3,马岭镇,food,kg,Nayang,0.2457334375,1965.8675,Higher demand,Luancheng replaces Hengzhou
+1,丰塘镇,water,L,Pingnan,0.518147068,4145.176544,Higher demand,Luancheng replaces Hengzhou
+1,丰塘镇,food,kg,Pingnan,0.01727156893,138.1725515,Higher demand,Luancheng replaces Hengzhou
+1,丰塘镇,tent,set,Pingnan,0.1727156893,69.08627573,Higher demand,Luancheng replaces Hengzhou
+1,丰塘镇,medkit,kit,Pingnan,0.002763451029,5.526902058,Higher demand,Luancheng replaces Hengzhou
+1,乐民镇,water,L,Pingnan,0.507810924,4062.487392,Higher demand,Luancheng replaces Hengzhou
+1,乐民镇,food,kg,Pingnan,0.0169270308,135.4162464,Higher demand,Luancheng replaces Hengzhou
+1,乐民镇,tent,set,Pingnan,0.169270308,67.7081232,Higher demand,Luancheng replaces Hengzhou
+1,乐民镇,medkit,kit,Pingnan,0.002708324928,5.416649856,Higher demand,Luancheng replaces Hengzhou
+1,佛子镇,water,L,Pingnan,0.1921757134,1537.405707,Higher demand,Luancheng replaces Hengzhou
+1,佛子镇,food,kg,Pingnan,0.006405857114,51.24685691,Higher demand,Luancheng replaces Hengzhou
+1,佛子镇,tent,set,Pingnan,0.06405857114,25.62342846,Higher demand,Luancheng replaces Hengzhou
+1,佛子镇,medkit,kit,Pingnan,0.001024937138,2.049874277,Higher demand,Luancheng replaces Hengzhou
+1,南乡镇,water,L,Pingnan,0.4704859598,3763.887678,Higher demand,Luancheng replaces Hengzhou
+1,南乡镇,food,kg,Pingnan,0.01568286533,125.4629226,Higher demand,Luancheng replaces Hengzhou
+1,南乡镇,tent,set,Pingnan,0.1568286533,62.7314613,Higher demand,Luancheng replaces Hengzhou
+1,南乡镇,medkit,kit,Pingnan,0.002509258452,5.018516904,Higher demand,Luancheng replaces Hengzhou
+1,平南镇,water,L,Pingnan,0.3026193256,2420.954605,Higher demand,Luancheng replaces Hengzhou
+1,平南镇,food,kg,Pingnan,0.01008731085,80.69848683,Higher demand,Luancheng replaces Hengzhou
+1,平南镇,tent,set,Pingnan,0.1008731085,40.34924342,Higher demand,Luancheng replaces Hengzhou
+1,平南镇,medkit,kit,Pingnan,0.001613969737,3.227939473,Higher demand,Luancheng replaces Hengzhou
+1,平山镇,water,L,Pingnan,1.617797938,12942.38351,Higher demand,Luancheng replaces Hengzhou
+1,平山镇,food,kg,Pingnan,0.05392659794,431.4127835,Higher demand,Luancheng replaces Hengzhou
+1,平山镇,tent,set,Pingnan,0.5392659794,215.7063918,Higher demand,Luancheng replaces Hengzhou
+1,平山镇,medkit,kit,Pingnan,0.00862825567,17.25651134,Higher demand,Luancheng replaces Hengzhou
+1,横州市,water,L,Pingnan,0.7162564937,5730.051949,Higher demand,Luancheng replaces Hengzhou
+1,横州市,food,kg,Pingnan,0.02387521646,191.0017316,Higher demand,Luancheng replaces Hengzhou
+1,横州市,tent,set,Pingnan,0.2387521646,95.50086582,Higher demand,Luancheng replaces Hengzhou
+1,横州市,medkit,kit,Pingnan,0.003820034633,7.640069266,Higher demand,Luancheng replaces Hengzhou
+1,横州镇,water,L,Pingnan,1.143675187,9149.401496,Higher demand,Luancheng replaces Hengzhou
+1,横州镇,food,kg,Pingnan,0.03812250623,304.9800499,Higher demand,Luancheng replaces Hengzhou
+1,横州镇,tent,set,Pingnan,0.3812250623,152.4900249,Higher demand,Luancheng replaces Hengzhou
+1,横州镇,medkit,kit,Pingnan,0.006099600997,12.19920199,Higher demand,Luancheng replaces Hengzhou
+1,灵城街道,water,L,Pingnan,0.3749723333,2999.778666,Higher demand,Luancheng replaces Hengzhou
+1,灵城街道,food,kg,Pingnan,0.01249907778,99.99262221,Higher demand,Luancheng replaces Hengzhou
+1,灵城街道,tent,set,Pingnan,0.1249907778,49.9963111,Higher demand,Luancheng replaces Hengzhou
+1,灵城街道,medkit,kit,Pingnan,0.001999852444,3.999704888,Higher demand,Luancheng replaces Hengzhou
+1,灵山县,water,L,Pingnan,0.00918768351,73.50146808,Higher demand,Luancheng replaces Hengzhou
+1,灵山县,food,kg,Pingnan,0.000306256117,2.450048936,Higher demand,Luancheng replaces Hengzhou
+1,灵山县,tent,set,Pingnan,0.00306256117,1.225024468,Higher demand,Luancheng replaces Hengzhou
+1,灵山县,medkit,kit,Pingnan,4.900097872e-05,0.09800195744,Higher demand,Luancheng replaces Hengzhou
+1,烟墩镇,water,L,Pingnan,0.604664421,4837.315368,Higher demand,Luancheng replaces Hengzhou
+1,烟墩镇,food,kg,Pingnan,0.0201554807,161.2438456,Higher demand,Luancheng replaces Hengzhou
+1,烟墩镇,tent,set,Pingnan,0.201554807,80.6219228,Higher demand,Luancheng replaces Hengzhou
+1,烟墩镇,medkit,kit,Pingnan,0.003224876912,6.449753824,Higher demand,Luancheng replaces Hengzhou
+1,百合镇,water,L,Pingnan,1.125091821,9000.734568,Higher demand,Luancheng replaces Hengzhou
+1,百合镇,food,kg,Pingnan,0.04101917867,328.1534294,Higher demand,Luancheng replaces Hengzhou
+1,百合镇,tent,set,Pingnan,0.4101917867,164.0767147,Higher demand,Luancheng replaces Hengzhou
+1,百合镇,medkit,kit,Pingnan,0.006563068588,13.12613718,Higher demand,Luancheng replaces Hengzhou
+1,石塘镇,water,L,Pingnan,0.5769099604,4615.279683,Higher demand,Luancheng replaces Hengzhou
+1,石塘镇,food,kg,Pingnan,0.01923033201,153.8426561,Higher demand,Luancheng replaces Hengzhou
+1,石塘镇,tent,set,Pingnan,0.1923033201,76.92132806,Higher demand,Luancheng replaces Hengzhou
+1,石塘镇,medkit,kit,Pingnan,0.003076853122,6.153706245,Higher demand,Luancheng replaces Hengzhou
+1,马山镇,water,L,Pingnan,0.5579603632,4463.682905,Higher demand,Luancheng replaces Hengzhou
+1,马山镇,food,kg,Pingnan,0.01859867877,148.7894302,Higher demand,Luancheng replaces Hengzhou
+1,马山镇,tent,set,Pingnan,0.1859867877,74.39471509,Higher demand,Luancheng replaces Hengzhou
+1,马山镇,medkit,kit,Pingnan,0.002975788604,5.951577207,Higher demand,Luancheng replaces Hengzhou
+2,丰塘镇,water,L,Pingnan,0.583696875,4669.575,Higher demand,Luancheng replaces Hengzhou
+2,丰塘镇,food,kg,Pingnan,0.0194565625,155.6525,Higher demand,Luancheng replaces Hengzhou
+2,乐民镇,water,L,Pingnan,0.572053125,4576.425,Higher demand,Luancheng replaces Hengzhou
+2,乐民镇,food,kg,Pingnan,0.0190684375,152.5475,Higher demand,Luancheng replaces Hengzhou
+2,佛子镇,water,L,Pingnan,0.2164875,1731.9,Higher demand,Luancheng replaces Hengzhou
+2,佛子镇,food,kg,Pingnan,0.00721625,57.73,Higher demand,Luancheng replaces Hengzhou
+2,南乡镇,water,L,Pingnan,0.53000625,4240.05,Higher demand,Luancheng replaces Hengzhou
+2,南乡镇,food,kg,Pingnan,0.017666875,141.335,Higher demand,Luancheng replaces Hengzhou
+2,平南镇,water,L,Pingnan,0.340903125,2727.225,Higher demand,Luancheng replaces Hengzhou
+2,平南镇,food,kg,Pingnan,0.0113634375,90.9075,Higher demand,Luancheng replaces Hengzhou
+2,平山镇,water,L,Pingnan,1.8224625,14579.7,Higher demand,Luancheng replaces Hengzhou
+2,平山镇,food,kg,Pingnan,0.06074875,485.99,Higher demand,Luancheng replaces Hengzhou
+2,新福镇,water,L,Pingnan,0.026521875,212.175,Higher demand,Luancheng replaces Hengzhou
+2,新福镇,food,kg,Pingnan,0.0008840625,7.0725,Higher demand,Luancheng replaces Hengzhou
+2,横州市,water,L,Pingnan,0.80686875,6454.95,Higher demand,Luancheng replaces Hengzhou
+2,横州市,food,kg,Pingnan,0.026895625,215.165,Higher demand,Luancheng replaces Hengzhou
+2,横州镇,water,L,Pingnan,1.267205,10137.64,Higher demand,Luancheng replaces Hengzhou
+2,横州镇,food,kg,Pingnan,0.0429453125,343.5625,Higher demand,Luancheng replaces Hengzhou
+2,沙坪镇,water,L,Pingnan,0.082584375,660.675,Higher demand,Luancheng replaces Hengzhou
+2,沙坪镇,food,kg,Pingnan,0.0027528125,22.0225,Higher demand,Luancheng replaces Hengzhou
+2,灵城街道,water,L,Pingnan,0.422409375,3379.275,Higher demand,Luancheng replaces Hengzhou
+2,灵城街道,food,kg,Pingnan,0.0140803125,112.6425,Higher demand,Luancheng replaces Hengzhou
+2,灵山县,water,L,Pingnan,0.01035,82.8,Higher demand,Luancheng replaces Hengzhou
+2,灵山县,food,kg,Pingnan,0.000345,2.76,Higher demand,Luancheng replaces Hengzhou
+2,烟墩镇,water,L,Pingnan,0.681159375,5449.275,Higher demand,Luancheng replaces Hengzhou
+2,烟墩镇,food,kg,Pingnan,0.0227053125,181.6425,Higher demand,Luancheng replaces Hengzhou
+2,石塘镇,water,L,Pingnan,0.64989375,5199.15,Higher demand,Luancheng replaces Hengzhou
+2,石塘镇,food,kg,Pingnan,0.021663125,173.305,Higher demand,Luancheng replaces Hengzhou
+2,莲塘镇,water,L,Pingnan,1.497084375,11976.675,Higher demand,Luancheng replaces Hengzhou
+2,莲塘镇,food,kg,Pingnan,0.0499028125,399.2225,Higher demand,Luancheng replaces Hengzhou
+2,马山镇,water,L,Pingnan,0.628546875,5028.375,Higher demand,Luancheng replaces Hengzhou
+2,马山镇,food,kg,Pingnan,0.0209515625,167.6125,Higher demand,Luancheng replaces Hengzhou
+3,丰塘镇,water,L,Pingnan,0.583696875,4669.575,Higher demand,Luancheng replaces Hengzhou
+3,丰塘镇,food,kg,Pingnan,0.0194565625,155.6525,Higher demand,Luancheng replaces Hengzhou
+3,乐民镇,water,L,Pingnan,0.572053125,4576.425,Higher demand,Luancheng replaces Hengzhou
+3,乐民镇,food,kg,Pingnan,0.0190684375,152.5475,Higher demand,Luancheng replaces Hengzhou
+3,佛子镇,water,L,Pingnan,0.2164875,1731.9,Higher demand,Luancheng replaces Hengzhou
+3,佛子镇,food,kg,Pingnan,0.00721625,57.73,Higher demand,Luancheng replaces Hengzhou
+3,南乡镇,water,L,Pingnan,0.53000625,4240.05,Higher demand,Luancheng replaces Hengzhou
+3,南乡镇,food,kg,Pingnan,0.017666875,141.335,Higher demand,Luancheng replaces Hengzhou
+3,平南镇,water,L,Pingnan,0.340903125,2727.225,Higher demand,Luancheng replaces Hengzhou
+3,平南镇,food,kg,Pingnan,0.0113634375,90.9075,Higher demand,Luancheng replaces Hengzhou
+3,平山镇,water,L,Pingnan,1.8224625,14579.7,Higher demand,Luancheng replaces Hengzhou
+3,平山镇,food,kg,Pingnan,0.06074875,485.99,Higher demand,Luancheng replaces Hengzhou
+3,新福镇,water,L,Pingnan,0.026521875,212.175,Higher demand,Luancheng replaces Hengzhou
+3,新福镇,food,kg,Pingnan,0.0008840625,7.0725,Higher demand,Luancheng replaces Hengzhou
+3,横州市,water,L,Pingnan,0.80686875,6454.95,Higher demand,Luancheng replaces Hengzhou
+3,横州市,food,kg,Pingnan,0.026895625,215.165,Higher demand,Luancheng replaces Hengzhou
+3,横州镇,water,L,Pingnan,1.267205,10137.64,Higher demand,Luancheng replaces Hengzhou
+3,横州镇,food,kg,Pingnan,0.0429453125,343.5625,Higher demand,Luancheng replaces Hengzhou
+3,沙坪镇,water,L,Pingnan,0.082584375,660.675,Higher demand,Luancheng replaces Hengzhou
+3,沙坪镇,food,kg,Pingnan,0.0027528125,22.0225,Higher demand,Luancheng replaces Hengzhou
+3,灵城街道,water,L,Pingnan,0.422409375,3379.275,Higher demand,Luancheng replaces Hengzhou
+3,灵城街道,food,kg,Pingnan,0.0140803125,112.6425,Higher demand,Luancheng replaces Hengzhou
+3,灵山县,water,L,Pingnan,0.01035,82.8,Higher demand,Luancheng replaces Hengzhou
+3,灵山县,food,kg,Pingnan,0.000345,2.76,Higher demand,Luancheng replaces Hengzhou
+3,烟墩镇,water,L,Pingnan,0.681159375,5449.275,Higher demand,Luancheng replaces Hengzhou
+3,烟墩镇,food,kg,Pingnan,0.0227053125,181.6425,Higher demand,Luancheng replaces Hengzhou
+3,石塘镇,water,L,Pingnan,0.64989375,5199.15,Higher demand,Luancheng replaces Hengzhou
+3,石塘镇,food,kg,Pingnan,0.021663125,173.305,Higher demand,Luancheng replaces Hengzhou
+3,莲塘镇,water,L,Pingnan,1.497084375,11976.675,Higher demand,Luancheng replaces Hengzhou
+3,莲塘镇,food,kg,Pingnan,0.0499028125,399.2225,Higher demand,Luancheng replaces Hengzhou
+3,马山镇,water,L,Pingnan,0.628546875,5028.375,Higher demand,Luancheng replaces Hengzhou
+3,马山镇,food,kg,Pingnan,0.0209515625,167.6125,Higher demand,Luancheng replaces Hengzhou
+1,丰塘镇,water,L,Nayang,0.1727156893,1381.725515,Two depots,Luancheng replaces Hengzhou
+1,丰塘镇,food,kg,Nayang,0.005757189644,46.05751715,Two depots,Luancheng replaces Hengzhou
+1,丰塘镇,tent,set,Nayang,0.05757189644,23.02875858,Two depots,Luancheng replaces Hengzhou
+1,丰塘镇,medkit,kit,Nayang,0.0009211503431,1.842300686,Two depots,Luancheng replaces Hengzhou
+1,乐民镇,water,L,Nayang,0.169270308,1354.162464,Two depots,Luancheng replaces Hengzhou
+1,乐民镇,food,kg,Nayang,0.0056423436,45.1387488,Two depots,Luancheng replaces Hengzhou
+1,乐民镇,tent,set,Nayang,0.056423436,22.5693744,Two depots,Luancheng replaces Hengzhou
+1,乐民镇,medkit,kit,Nayang,0.000902774976,1.805549952,Two depots,Luancheng replaces Hengzhou
+1,佛子镇,water,L,Nayang,0.06405857114,512.4685691,Two depots,Luancheng replaces Hengzhou
+1,佛子镇,food,kg,Nayang,0.002135285705,17.08228564,Two depots,Luancheng replaces Hengzhou
+1,佛子镇,tent,set,Nayang,0.02135285705,8.541142819,Two depots,Luancheng replaces Hengzhou
+1,佛子镇,medkit,kit,Nayang,0.0003416457128,0.6832914255,Two depots,Luancheng replaces Hengzhou
+1,南乡镇,water,L,Nayang,0.1568286533,1254.629226,Two depots,Luancheng replaces Hengzhou
+1,南乡镇,food,kg,Nayang,0.005227621775,41.8209742,Two depots,Luancheng replaces Hengzhou
+1,南乡镇,tent,set,Nayang,0.05227621775,20.9104871,Two depots,Luancheng replaces Hengzhou
+1,南乡镇,medkit,kit,Nayang,0.000836419484,1.672838968,Two depots,Luancheng replaces Hengzhou
+1,大岭乡,water,L,Nayang,0.4078948658,3263.158927,Two depots,Luancheng replaces Hengzhou
+1,大岭乡,food,kg,Nayang,0.01359649553,108.7719642,Two depots,Luancheng replaces Hengzhou
+1,大岭乡,tent,set,Nayang,0.1359649553,54.38598211,Two depots,Luancheng replaces Hengzhou
+1,大岭乡,medkit,kit,Nayang,0.002175439285,4.350878569,Two depots,Luancheng replaces Hengzhou
+1,平南镇,water,L,Nayang,0.1008731085,806.9848683,Two depots,Luancheng replaces Hengzhou
+1,平南镇,food,kg,Nayang,0.003362436951,26.89949561,Two depots,Luancheng replaces Hengzhou
+1,平南镇,tent,set,Nayang,0.03362436951,13.44974781,Two depots,Luancheng replaces Hengzhou
+1,平南镇,medkit,kit,Nayang,0.0005379899122,1.075979824,Two depots,Luancheng replaces Hengzhou
+1,平山镇,water,L,Nayang,0.5392659794,4314.127835,Two depots,Luancheng replaces Hengzhou
+1,平山镇,food,kg,Nayang,0.01797553265,143.8042612,Two depots,Luancheng replaces Hengzhou
+1,平山镇,tent,set,Nayang,0.1797553265,71.90213058,Two depots,Luancheng replaces Hengzhou
+1,平山镇,medkit,kit,Nayang,0.002876085223,5.752170447,Two depots,Luancheng replaces Hengzhou
+1,平马镇,water,L,Nayang,0.1976628022,1581.302418,Two depots,Luancheng replaces Hengzhou
+1,平马镇,food,kg,Nayang,0.006588760073,52.71008058,Two depots,Luancheng replaces Hengzhou
+1,平马镇,tent,set,Nayang,0.06588760073,26.35504029,Two depots,Luancheng replaces Hengzhou
+1,平马镇,medkit,kit,Nayang,0.001054201612,2.108403223,Two depots,Luancheng replaces Hengzhou
+1,新福镇,water,L,Nayang,0.007847812998,62.78250399,Two depots,Luancheng replaces Hengzhou
+1,新福镇,food,kg,Nayang,0.0002615937666,2.092750133,Two depots,Luancheng replaces Hengzhou
+1,新福镇,tent,set,Nayang,0.002615937666,1.046375066,Two depots,Luancheng replaces Hengzhou
+1,新福镇,medkit,kit,Nayang,4.185500266e-05,0.08371000532,Two depots,Luancheng replaces Hengzhou
+1,校椅镇,water,L,Nayang,0.840098811,6720.790488,Two depots,Luancheng replaces Hengzhou
+1,校椅镇,food,kg,Nayang,0.0280032937,224.0263496,Two depots,Luancheng replaces Hengzhou
+1,校椅镇,tent,set,Nayang,0.280032937,112.0131748,Two depots,Luancheng replaces Hengzhou
+1,校椅镇,medkit,kit,Nayang,0.004480526992,8.961053984,Two depots,Luancheng replaces Hengzhou
+1,横州市,water,L,Nayang,0.2387521646,1910.017316,Two depots,Luancheng replaces Hengzhou
+1,横州市,food,kg,Nayang,0.007958405485,63.66724388,Two depots,Luancheng replaces Hengzhou
+1,横州市,tent,set,Nayang,0.07958405485,31.83362194,Two depots,Luancheng replaces Hengzhou
+1,横州市,medkit,kit,Nayang,0.001273344878,2.546689755,Two depots,Luancheng replaces Hengzhou
+1,横州镇,water,L,Nayang,0.3812250623,3049.800499,Two depots,Luancheng replaces Hengzhou
+1,横州镇,food,kg,Nayang,0.01270750208,101.6600166,Two depots,Luancheng replaces Hengzhou
+1,横州镇,tent,set,Nayang,0.1270750208,50.83000831,Two depots,Luancheng replaces Hengzhou
+1,横州镇,medkit,kit,Nayang,0.002033200332,4.066400665,Two depots,Luancheng replaces Hengzhou
+1,沙坪镇,water,L,Nayang,0.024436686,195.493488,Two depots,Luancheng replaces Hengzhou
+1,沙坪镇,food,kg,Nayang,0.0008145562001,6.516449601,Two depots,Luancheng replaces Hengzhou
+1,沙坪镇,tent,set,Nayang,0.008145562001,3.2582248,Two depots,Luancheng replaces Hengzhou
+1,沙坪镇,medkit,kit,Nayang,0.000130328992,0.260657984,Two depots,Luancheng replaces Hengzhou
+1,灵城街道,water,L,Nayang,0.1249907778,999.9262221,Two depots,Luancheng replaces Hengzhou
+1,灵城街道,food,kg,Nayang,0.004166359259,33.33087407,Two depots,Luancheng replaces Hengzhou
+1,灵城街道,tent,set,Nayang,0.04166359259,16.66543703,Two depots,Luancheng replaces Hengzhou
+1,灵城街道,medkit,kit,Nayang,0.0006666174814,1.333234963,Two depots,Luancheng replaces Hengzhou
+1,灵山县,water,L,Nayang,0.00306256117,24.50048936,Two depots,Luancheng replaces Hengzhou
+1,灵山县,food,kg,Nayang,0.0001020853723,0.8166829787,Two depots,Luancheng replaces Hengzhou
+1,灵山县,tent,set,Nayang,0.001020853723,0.4083414894,Two depots,Luancheng replaces Hengzhou
+1,灵山县,medkit,kit,Nayang,1.633365957e-05,0.03266731915,Two depots,Luancheng replaces Hengzhou
+1,烟墩镇,water,L,Nayang,0.201554807,1612.438456,Two depots,Luancheng replaces Hengzhou
+1,烟墩镇,food,kg,Nayang,0.006718493567,53.74794854,Two depots,Luancheng replaces Hengzhou
+1,烟墩镇,tent,set,Nayang,0.06718493567,26.87397427,Two depots,Luancheng replaces Hengzhou
+1,烟墩镇,medkit,kit,Nayang,0.001074958971,2.149917941,Two depots,Luancheng replaces Hengzhou
+1,百合镇,water,L,Nayang,0.4101917867,3281.534294,Two depots,Luancheng replaces Hengzhou
+1,百合镇,food,kg,Nayang,0.01367305956,109.3844765,Two depots,Luancheng replaces Hengzhou
+1,百合镇,tent,set,Nayang,0.1367305956,54.69223823,Two depots,Luancheng replaces Hengzhou
+1,百合镇,medkit,kit,Nayang,0.002187689529,4.375379058,Two depots,Luancheng replaces Hengzhou
+1,石塘镇,water,L,Nayang,0.1923033201,1538.426561,Two depots,Luancheng replaces Hengzhou
+1,石塘镇,food,kg,Nayang,0.006410110671,51.28088537,Two depots,Luancheng replaces Hengzhou
+1,石塘镇,tent,set,Nayang,0.06410110671,25.64044269,Two depots,Luancheng replaces Hengzhou
+1,石塘镇,medkit,kit,Nayang,0.001025617707,2.051235415,Two depots,Luancheng replaces Hengzhou
+1,莲塘镇,water,L,Nayang,0.4429867126,3543.893701,Two depots,Luancheng replaces Hengzhou
+1,莲塘镇,food,kg,Nayang,0.01476622375,118.12979,Two depots,Luancheng replaces Hengzhou
+1,莲塘镇,tent,set,Nayang,0.1476622375,59.06489501,Two depots,Luancheng replaces Hengzhou
+1,莲塘镇,medkit,kit,Nayang,0.0023625958,4.725191601,Two depots,Luancheng replaces Hengzhou
+1,那阳镇,water,L,Nayang,0.4307364679,3445.891743,Two depots,Luancheng replaces Hengzhou
+1,那阳镇,food,kg,Nayang,0.01435788226,114.8630581,Two depots,Luancheng replaces Hengzhou
+1,那阳镇,tent,set,Nayang,0.1435788226,57.43152905,Two depots,Luancheng replaces Hengzhou
+1,那阳镇,medkit,kit,Nayang,0.002297261162,4.594522324,Two depots,Luancheng replaces Hengzhou
+1,陶圩镇,water,L,Nayang,1.272238953,10177.91162,Two depots,Luancheng replaces Hengzhou
+1,陶圩镇,food,kg,Nayang,0.04240796509,339.2637207,Two depots,Luancheng replaces Hengzhou
+1,陶圩镇,tent,set,Nayang,0.4240796509,169.6318604,Two depots,Luancheng replaces Hengzhou
+1,陶圩镇,medkit,kit,Nayang,0.006785274415,13.57054883,Two depots,Luancheng replaces Hengzhou
+1,马山镇,water,L,Nayang,0.1859867877,1487.894302,Two depots,Luancheng replaces Hengzhou
+1,马山镇,food,kg,Nayang,0.006199559591,49.59647673,Two depots,Luancheng replaces Hengzhou
+1,马山镇,tent,set,Nayang,0.06199559591,24.79823836,Two depots,Luancheng replaces Hengzhou
+1,马山镇,medkit,kit,Nayang,0.0009919295346,1.983859069,Two depots,Luancheng replaces Hengzhou
+1,马岭镇,water,L,Nayang,2.181372997,17450.98397,Two depots,Luancheng replaces Hengzhou
+1,马岭镇,food,kg,Nayang,0.07271243323,581.6994658,Two depots,Luancheng replaces Hengzhou
+1,马岭镇,tent,set,Nayang,0.7271243323,290.8497329,Two depots,Luancheng replaces Hengzhou
+1,马岭镇,medkit,kit,Nayang,0.01163398932,23.26797863,Two depots,Luancheng replaces Hengzhou
+2,丰塘镇,water,L,Nayang,0.1727156893,1381.725515,Two depots,Luancheng replaces Hengzhou
+2,丰塘镇,food,kg,Nayang,0.005757189644,46.05751715,Two depots,Luancheng replaces Hengzhou
+2,乐民镇,water,L,Nayang,0.169270308,1354.162464,Two depots,Luancheng replaces Hengzhou
+2,乐民镇,food,kg,Nayang,0.0056423436,45.1387488,Two depots,Luancheng replaces Hengzhou
+2,佛子镇,water,L,Nayang,0.06405857114,512.4685691,Two depots,Luancheng replaces Hengzhou
+2,佛子镇,food,kg,Nayang,0.002135285705,17.08228564,Two depots,Luancheng replaces Hengzhou
+2,南乡镇,water,L,Nayang,0.1568286533,1254.629226,Two depots,Luancheng replaces Hengzhou
+2,南乡镇,food,kg,Nayang,0.005227621775,41.8209742,Two depots,Luancheng replaces Hengzhou
+2,大岭乡,water,L,Nayang,0.4078948658,3263.158927,Two depots,Luancheng replaces Hengzhou
+2,大岭乡,food,kg,Nayang,0.01359649553,108.7719642,Two depots,Luancheng replaces Hengzhou
+2,平南镇,water,L,Nayang,0.1008731085,806.9848683,Two depots,Luancheng replaces Hengzhou
+2,平南镇,food,kg,Nayang,0.003362436951,26.89949561,Two depots,Luancheng replaces Hengzhou
+2,平山镇,water,L,Nayang,0.5392659794,4314.127835,Two depots,Luancheng replaces Hengzhou
+2,平山镇,food,kg,Nayang,0.01797553265,143.8042612,Two depots,Luancheng replaces Hengzhou
+2,平马镇,water,L,Nayang,0.1976628022,1581.302418,Two depots,Luancheng replaces Hengzhou
+2,平马镇,food,kg,Nayang,0.006588760073,52.71008058,Two depots,Luancheng replaces Hengzhou
+2,新福镇,water,L,Nayang,0.007847812998,62.78250399,Two depots,Luancheng replaces Hengzhou
+2,新福镇,food,kg,Nayang,0.0002615937666,2.092750133,Two depots,Luancheng replaces Hengzhou
+2,校椅镇,water,L,Nayang,0.840098811,6720.790488,Two depots,Luancheng replaces Hengzhou
+2,校椅镇,food,kg,Nayang,0.0280032937,224.0263496,Two depots,Luancheng replaces Hengzhou
+2,横州市,water,L,Nayang,0.2387521646,1910.017316,Two depots,Luancheng replaces Hengzhou
+2,横州市,food,kg,Nayang,0.007958405485,63.66724388,Two depots,Luancheng replaces Hengzhou
+2,横州镇,water,L,Nayang,0.3812250623,3049.800499,Two depots,Luancheng replaces Hengzhou
+2,横州镇,food,kg,Nayang,0.01270750208,101.6600166,Two depots,Luancheng replaces Hengzhou
+2,沙坪镇,water,L,Nayang,0.024436686,195.493488,Two depots,Luancheng replaces Hengzhou
+2,沙坪镇,food,kg,Nayang,0.0008145562001,6.516449601,Two depots,Luancheng replaces Hengzhou
+2,灵城街道,water,L,Nayang,0.1249907778,999.9262221,Two depots,Luancheng replaces Hengzhou
+2,灵城街道,food,kg,Nayang,0.004166359259,33.33087407,Two depots,Luancheng replaces Hengzhou
+2,灵山县,water,L,Nayang,0.00306256117,24.50048936,Two depots,Luancheng replaces Hengzhou
+2,灵山县,food,kg,Nayang,0.0001020853723,0.8166829787,Two depots,Luancheng replaces Hengzhou
+2,烟墩镇,water,L,Nayang,0.201554807,1612.438456,Two depots,Luancheng replaces Hengzhou
+2,烟墩镇,food,kg,Nayang,0.006718493567,53.74794854,Two depots,Luancheng replaces Hengzhou
+2,百合镇,water,L,Nayang,0.4101917867,3281.534294,Two depots,Luancheng replaces Hengzhou
+2,百合镇,food,kg,Nayang,0.01367305956,109.3844765,Two depots,Luancheng replaces Hengzhou
+2,石塘镇,water,L,Nayang,0.1923033201,1538.426561,Two depots,Luancheng replaces Hengzhou
+2,石塘镇,food,kg,Nayang,0.006410110671,51.28088537,Two depots,Luancheng replaces Hengzhou
+2,莲塘镇,water,L,Nayang,0.4429867126,3543.893701,Two depots,Luancheng replaces Hengzhou
+2,莲塘镇,food,kg,Nayang,0.01476622375,118.12979,Two depots,Luancheng replaces Hengzhou
+2,那阳镇,water,L,Nayang,0.4307364679,3445.891743,Two depots,Luancheng replaces Hengzhou
+2,那阳镇,food,kg,Nayang,0.01435788226,114.8630581,Two depots,Luancheng replaces Hengzhou
+2,陶圩镇,water,L,Nayang,1.272238953,10177.91162,Two depots,Luancheng replaces Hengzhou
+2,陶圩镇,food,kg,Nayang,0.04240796509,339.2637207,Two depots,Luancheng replaces Hengzhou
+2,马山镇,water,L,Nayang,0.1859867877,1487.894302,Two depots,Luancheng replaces Hengzhou
+2,马山镇,food,kg,Nayang,0.006199559591,49.59647673,Two depots,Luancheng replaces Hengzhou
+2,马岭镇,water,L,Nayang,5.143472122,41147.77698,Two depots,Luancheng replaces Hengzhou
+2,马岭镇,food,kg,Nayang,0.07271243323,581.6994658,Two depots,Luancheng replaces Hengzhou
+3,丰塘镇,water,L,Nayang,0.1727156893,1381.725515,Two depots,Luancheng replaces Hengzhou
+3,丰塘镇,food,kg,Nayang,0.005757189644,46.05751715,Two depots,Luancheng replaces Hengzhou
+3,乐民镇,water,L,Nayang,0.169270308,1354.162464,Two depots,Luancheng replaces Hengzhou
+3,乐民镇,food,kg,Nayang,0.0056423436,45.1387488,Two depots,Luancheng replaces Hengzhou
+3,佛子镇,water,L,Nayang,0.06405857114,512.4685691,Two depots,Luancheng replaces Hengzhou
+3,佛子镇,food,kg,Nayang,0.002135285705,17.08228564,Two depots,Luancheng replaces Hengzhou
+3,南乡镇,water,L,Nayang,0.1568286533,1254.629226,Two depots,Luancheng replaces Hengzhou
+3,南乡镇,food,kg,Nayang,0.005227621775,41.8209742,Two depots,Luancheng replaces Hengzhou
+3,大岭乡,water,L,Nayang,0.4078948658,3263.158927,Two depots,Luancheng replaces Hengzhou
+3,大岭乡,food,kg,Nayang,0.01359649553,108.7719642,Two depots,Luancheng replaces Hengzhou
+3,平南镇,water,L,Nayang,0.1008731085,806.9848683,Two depots,Luancheng replaces Hengzhou
+3,平南镇,food,kg,Nayang,0.003362436951,26.89949561,Two depots,Luancheng replaces Hengzhou
+3,平山镇,water,L,Nayang,0.5392659794,4314.127835,Two depots,Luancheng replaces Hengzhou
+3,平山镇,food,kg,Nayang,0.01797553265,143.8042612,Two depots,Luancheng replaces Hengzhou
+3,平马镇,water,L,Nayang,0.1976628022,1581.302418,Two depots,Luancheng replaces Hengzhou
+3,平马镇,food,kg,Nayang,0.006588760073,52.71008058,Two depots,Luancheng replaces Hengzhou
+3,新福镇,water,L,Nayang,0.007847812998,62.78250399,Two depots,Luancheng replaces Hengzhou
+3,新福镇,food,kg,Nayang,0.0002615937666,2.092750133,Two depots,Luancheng replaces Hengzhou
+3,校椅镇,water,L,Nayang,0.840098811,6720.790488,Two depots,Luancheng replaces Hengzhou
+3,校椅镇,food,kg,Nayang,0.0280032937,224.0263496,Two depots,Luancheng replaces Hengzhou
+3,横州市,water,L,Nayang,0.2387521646,1910.017316,Two depots,Luancheng replaces Hengzhou
+3,横州市,food,kg,Nayang,0.007958405485,63.66724388,Two depots,Luancheng replaces Hengzhou
+3,横州镇,water,L,Nayang,0.3812250623,3049.800499,Two depots,Luancheng replaces Hengzhou
+3,横州镇,food,kg,Nayang,0.01270750208,101.6600166,Two depots,Luancheng replaces Hengzhou
+3,沙坪镇,water,L,Nayang,0.024436686,195.493488,Two depots,Luancheng replaces Hengzhou
+3,沙坪镇,food,kg,Nayang,0.0008145562001,6.516449601,Two depots,Luancheng replaces Hengzhou
+3,灵城街道,water,L,Nayang,0.1249907778,999.9262221,Two depots,Luancheng replaces Hengzhou
+3,灵城街道,food,kg,Nayang,0.004166359259,33.33087407,Two depots,Luancheng replaces Hengzhou
+3,灵山县,water,L,Nayang,0.00306256117,24.50048936,Two depots,Luancheng replaces Hengzhou
+3,灵山县,food,kg,Nayang,0.0001020853723,0.8166829787,Two depots,Luancheng replaces Hengzhou
+3,烟墩镇,water,L,Nayang,0.201554807,1612.438456,Two depots,Luancheng replaces Hengzhou
+3,烟墩镇,food,kg,Nayang,0.006718493567,53.74794854,Two depots,Luancheng replaces Hengzhou
+3,百合镇,water,L,Nayang,0.4101917867,3281.534294,Two depots,Luancheng replaces Hengzhou
+3,百合镇,food,kg,Nayang,0.01367305956,109.3844765,Two depots,Luancheng replaces Hengzhou
+3,石塘镇,water,L,Nayang,0.1923033201,1538.426561,Two depots,Luancheng replaces Hengzhou
+3,石塘镇,food,kg,Nayang,0.006410110671,51.28088537,Two depots,Luancheng replaces Hengzhou
+3,莲塘镇,water,L,Nayang,0.4429867126,3543.893701,Two depots,Luancheng replaces Hengzhou
+3,莲塘镇,food,kg,Nayang,0.01476622375,118.12979,Two depots,Luancheng replaces Hengzhou
+3,那阳镇,water,L,Nayang,0.4307364679,3445.891743,Two depots,Luancheng replaces Hengzhou
+3,那阳镇,food,kg,Nayang,0.01435795576,114.8636461,Two depots,Luancheng replaces Hengzhou
+3,陶圩镇,water,L,Nayang,1.272238953,10177.91162,Two depots,Luancheng replaces Hengzhou
+3,陶圩镇,food,kg,Nayang,0.04240796509,339.2637207,Two depots,Luancheng replaces Hengzhou
+3,马山镇,water,L,Nayang,0.1859867877,1487.894302,Two depots,Luancheng replaces Hengzhou
+3,马山镇,food,kg,Nayang,0.006199559591,49.59647673,Two depots,Luancheng replaces Hengzhou
+3,马岭镇,water,L,Nayang,5.143472049,41147.77639,Two depots,Luancheng replaces Hengzhou
+3,马岭镇,food,kg,Nayang,0.07271243323,581.6994658,Two depots,Luancheng replaces Hengzhou
+1,丰塘镇,water,L,Nayang,0.15226875,1218.15,"Two depots, low stock",Luancheng replaces Hengzhou
+1,丰塘镇,food,kg,Nayang,0.005075625,40.605,"Two depots, low stock",Luancheng replaces Hengzhou
+1,丰塘镇,tent,set,Nayang,0.05075625,20.3025,"Two depots, low stock",Luancheng replaces Hengzhou
+1,丰塘镇,medkit,kit,Nayang,0.0008121,1.6242,"Two depots, low stock",Luancheng replaces Hengzhou
+1,乐民镇,water,L,Nayang,0.14923125,1193.85,"Two depots, low stock",Luancheng replaces Hengzhou
+1,乐民镇,food,kg,Nayang,0.004974375,39.795,"Two depots, low stock",Luancheng replaces Hengzhou
+1,乐民镇,tent,set,Nayang,0.04974375,19.8975,"Two depots, low stock",Luancheng replaces Hengzhou
+1,乐民镇,medkit,kit,Nayang,0.0007959,1.5918,"Two depots, low stock",Luancheng replaces Hengzhou
+1,佛子镇,water,L,Nayang,0.056475,451.8,"Two depots, low stock",Luancheng replaces Hengzhou
+1,佛子镇,food,kg,Nayang,0.0018825,15.06,"Two depots, low stock",Luancheng replaces Hengzhou
+1,佛子镇,tent,set,Nayang,0.018825,7.53,"Two depots, low stock",Luancheng replaces Hengzhou
+1,佛子镇,medkit,kit,Nayang,0.0003012,0.6024,"Two depots, low stock",Luancheng replaces Hengzhou
+1,南乡镇,water,L,Nayang,0.1382625,1106.1,"Two depots, low stock",Luancheng replaces Hengzhou
+1,南乡镇,food,kg,Nayang,0.00460875,36.87,"Two depots, low stock",Luancheng replaces Hengzhou
+1,南乡镇,tent,set,Nayang,0.0460875,18.435,"Two depots, low stock",Luancheng replaces Hengzhou
+1,南乡镇,medkit,kit,Nayang,0.0007374,1.4748,"Two depots, low stock",Luancheng replaces Hengzhou
+1,大岭乡,water,L,Nayang,0.35960625,2876.85,"Two depots, low stock",Luancheng replaces Hengzhou
+1,大岭乡,food,kg,Nayang,0.011986875,95.895,"Two depots, low stock",Luancheng replaces Hengzhou
+1,大岭乡,tent,set,Nayang,0.11986875,47.9475,"Two depots, low stock",Luancheng replaces Hengzhou
+1,大岭乡,medkit,kit,Nayang,0.0019179,3.8358,"Two depots, low stock",Luancheng replaces Hengzhou
+1,平南镇,water,L,Nayang,0.08893125,711.45,"Two depots, low stock",Luancheng replaces Hengzhou
+1,平南镇,food,kg,Nayang,0.002964375,23.715,"Two depots, low stock",Luancheng replaces Hengzhou
+1,平南镇,tent,set,Nayang,0.02964375,11.8575,"Two depots, low stock",Luancheng replaces Hengzhou
+1,平南镇,medkit,kit,Nayang,0.0004743,0.9486,"Two depots, low stock",Luancheng replaces Hengzhou
+1,平山镇,water,L,Nayang,0.475425,3803.4,"Two depots, low stock",Luancheng replaces Hengzhou
+1,平山镇,food,kg,Nayang,0.0158475,126.78,"Two depots, low stock",Luancheng replaces Hengzhou
+1,平山镇,tent,set,Nayang,0.158475,63.39,"Two depots, low stock",Luancheng replaces Hengzhou
+1,平山镇,medkit,kit,Nayang,0.0025356,5.0712,"Two depots, low stock",Luancheng replaces Hengzhou
+1,平马镇,water,L,Nayang,0.1742625,1394.1,"Two depots, low stock",Luancheng replaces Hengzhou
+1,平马镇,food,kg,Nayang,0.00580875,46.47,"Two depots, low stock",Luancheng replaces Hengzhou
+1,平马镇,tent,set,Nayang,0.0580875,23.235,"Two depots, low stock",Luancheng replaces Hengzhou
+1,平马镇,medkit,kit,Nayang,0.0009294,1.8588,"Two depots, low stock",Luancheng replaces Hengzhou
+1,新福镇,water,L,Nayang,0.00691875,55.35,"Two depots, low stock",Luancheng replaces Hengzhou
+1,新福镇,food,kg,Nayang,0.000230625,1.845,"Two depots, low stock",Luancheng replaces Hengzhou
+1,新福镇,tent,set,Nayang,0.00230625,0.9225,"Two depots, low stock",Luancheng replaces Hengzhou
+1,新福镇,medkit,kit,Nayang,3.69e-05,0.0738,"Two depots, low stock",Luancheng replaces Hengzhou
+1,校椅镇,water,L,Nayang,0.74064375,5925.15,"Two depots, low stock",Luancheng replaces Hengzhou
+1,校椅镇,food,kg,Nayang,0.024688125,197.505,"Two depots, low stock",Luancheng replaces Hengzhou
+1,校椅镇,tent,set,Nayang,0.24688125,98.7525,"Two depots, low stock",Luancheng replaces Hengzhou
+1,校椅镇,medkit,kit,Nayang,0.0039501,7.9002,"Two depots, low stock",Luancheng replaces Hengzhou
+1,横州市,water,L,Nayang,0.2104875,1683.9,"Two depots, low stock",Luancheng replaces Hengzhou
+1,横州市,food,kg,Nayang,0.00701625,56.13,"Two depots, low stock",Luancheng replaces Hengzhou
+1,横州市,tent,set,Nayang,0.0701625,28.065,"Two depots, low stock",Luancheng replaces Hengzhou
+1,横州市,medkit,kit,Nayang,0.0011226,2.2452,"Two depots, low stock",Luancheng replaces Hengzhou
+1,横州镇,water,L,Nayang,0.33609375,2688.75,"Two depots, low stock",Luancheng replaces Hengzhou
+1,横州镇,food,kg,Nayang,0.011203125,89.625,"Two depots, low stock",Luancheng replaces Hengzhou
+1,横州镇,tent,set,Nayang,0.11203125,44.8125,"Two depots, low stock",Luancheng replaces Hengzhou
+1,横州镇,medkit,kit,Nayang,0.0017925,3.585,"Two depots, low stock",Luancheng replaces Hengzhou
+1,沙坪镇,water,L,Nayang,0.02154375,172.35,"Two depots, low stock",Luancheng replaces Hengzhou
+1,沙坪镇,food,kg,Nayang,0.000718125,5.745,"Two depots, low stock",Luancheng replaces Hengzhou
+1,沙坪镇,tent,set,Nayang,0.00718125,2.8725,"Two depots, low stock",Luancheng replaces Hengzhou
+1,沙坪镇,medkit,kit,Nayang,0.0001149,0.2298,"Two depots, low stock",Luancheng replaces Hengzhou
+1,灵城街道,water,L,Nayang,0.11019375,881.55,"Two depots, low stock",Luancheng replaces Hengzhou
+1,灵城街道,food,kg,Nayang,0.003673125,29.385,"Two depots, low stock",Luancheng replaces Hengzhou
+1,灵城街道,tent,set,Nayang,0.03673125,14.6925,"Two depots, low stock",Luancheng replaces Hengzhou
+1,灵城街道,medkit,kit,Nayang,0.0005877,1.1754,"Two depots, low stock",Luancheng replaces Hengzhou
+1,灵山县,water,L,Nayang,0.0027,21.6,"Two depots, low stock",Luancheng replaces Hengzhou
+1,灵山县,food,kg,Nayang,9e-05,0.72,"Two depots, low stock",Luancheng replaces Hengzhou
+1,灵山县,tent,set,Nayang,0.0009,0.36,"Two depots, low stock",Luancheng replaces Hengzhou
+1,灵山县,medkit,kit,Nayang,1.44e-05,0.0288,"Two depots, low stock",Luancheng replaces Hengzhou
+1,烟墩镇,water,L,Nayang,0.17769375,1421.55,"Two depots, low stock",Luancheng replaces Hengzhou
+1,烟墩镇,food,kg,Nayang,0.005923125,47.385,"Two depots, low stock",Luancheng replaces Hengzhou
+1,烟墩镇,tent,set,Nayang,0.05923125,23.6925,"Two depots, low stock",Luancheng replaces Hengzhou
+1,烟墩镇,medkit,kit,Nayang,0.0009477,1.8954,"Two depots, low stock",Luancheng replaces Hengzhou
+1,百合镇,water,L,Nayang,0.36163125,2893.05,"Two depots, low stock",Luancheng replaces Hengzhou
+1,百合镇,food,kg,Nayang,0.012054375,96.435,"Two depots, low stock",Luancheng replaces Hengzhou
+1,百合镇,tent,set,Nayang,0.12054375,48.2175,"Two depots, low stock",Luancheng replaces Hengzhou
+1,百合镇,medkit,kit,Nayang,0.0019287,3.8574,"Two depots, low stock",Luancheng replaces Hengzhou
+1,石塘镇,water,L,Nayang,0.1695375,1356.3,"Two depots, low stock",Luancheng replaces Hengzhou
+1,石塘镇,food,kg,Nayang,0.00565125,45.21,"Two depots, low stock",Luancheng replaces Hengzhou
+1,石塘镇,tent,set,Nayang,0.0565125,22.605,"Two depots, low stock",Luancheng replaces Hengzhou
+1,石塘镇,medkit,kit,Nayang,0.0009042,1.8084,"Two depots, low stock",Luancheng replaces Hengzhou
+1,莲塘镇,water,L,Nayang,0.39054375,3124.35,"Two depots, low stock",Luancheng replaces Hengzhou
+1,莲塘镇,food,kg,Nayang,0.013018125,104.145,"Two depots, low stock",Luancheng replaces Hengzhou
+1,莲塘镇,tent,set,Nayang,0.13018125,52.0725,"Two depots, low stock",Luancheng replaces Hengzhou
+1,莲塘镇,medkit,kit,Nayang,0.0020829,4.1658,"Two depots, low stock",Luancheng replaces Hengzhou
+1,那阳镇,water,L,Nayang,0.37974375,3037.95,"Two depots, low stock",Luancheng replaces Hengzhou
+1,那阳镇,food,kg,Nayang,0.012658125,101.265,"Two depots, low stock",Luancheng replaces Hengzhou
+1,那阳镇,tent,set,Nayang,0.12658125,50.6325,"Two depots, low stock",Luancheng replaces Hengzhou
+1,那阳镇,medkit,kit,Nayang,0.0020253,4.0506,"Two depots, low stock",Luancheng replaces Hengzhou
+1,陶圩镇,water,L,Nayang,1.121625,8973,"Two depots, low stock",Luancheng replaces Hengzhou
+1,陶圩镇,food,kg,Nayang,0.0373875,299.1,"Two depots, low stock",Luancheng replaces Hengzhou
+1,陶圩镇,tent,set,Nayang,0.373875,149.55,"Two depots, low stock",Luancheng replaces Hengzhou
+1,陶圩镇,medkit,kit,Nayang,0.005982,11.964,"Two depots, low stock",Luancheng replaces Hengzhou
+1,马山镇,water,L,Nayang,0.16396875,1311.75,"Two depots, low stock",Luancheng replaces Hengzhou
+1,马山镇,food,kg,Nayang,0.005465625,43.725,"Two depots, low stock",Luancheng replaces Hengzhou
+1,马山镇,tent,set,Nayang,0.05465625,21.8625,"Two depots, low stock",Luancheng replaces Hengzhou
+1,马山镇,medkit,kit,Nayang,0.0008745,1.749,"Two depots, low stock",Luancheng replaces Hengzhou
+1,马岭镇,water,L,Nayang,1.92313125,15385.05,"Two depots, low stock",Luancheng replaces Hengzhou
+1,马岭镇,food,kg,Nayang,0.064104375,512.835,"Two depots, low stock",Luancheng replaces Hengzhou
+1,马岭镇,tent,set,Nayang,0.64104375,256.4175,"Two depots, low stock",Luancheng replaces Hengzhou
+1,马岭镇,medkit,kit,Nayang,0.0102567,20.5134,"Two depots, low stock",Luancheng replaces Hengzhou
+2,丰塘镇,water,L,Nayang,0.15226875,1218.15,"Two depots, low stock",Luancheng replaces Hengzhou
+2,丰塘镇,food,kg,Nayang,0.005075625,40.605,"Two depots, low stock",Luancheng replaces Hengzhou
+2,乐民镇,water,L,Nayang,0.14923125,1193.85,"Two depots, low stock",Luancheng replaces Hengzhou
+2,乐民镇,food,kg,Nayang,0.004974375,39.795,"Two depots, low stock",Luancheng replaces Hengzhou
+2,佛子镇,water,L,Nayang,0.056475,451.8,"Two depots, low stock",Luancheng replaces Hengzhou
+2,佛子镇,food,kg,Nayang,0.0018825,15.06,"Two depots, low stock",Luancheng replaces Hengzhou
+2,南乡镇,water,L,Nayang,0.1382625,1106.1,"Two depots, low stock",Luancheng replaces Hengzhou
+2,南乡镇,food,kg,Nayang,0.00460875,36.87,"Two depots, low stock",Luancheng replaces Hengzhou
+2,大岭乡,water,L,Nayang,0.35960625,2876.85,"Two depots, low stock",Luancheng replaces Hengzhou
+2,大岭乡,food,kg,Nayang,0.011986875,95.895,"Two depots, low stock",Luancheng replaces Hengzhou
+2,平南镇,water,L,Nayang,0.08893125,711.45,"Two depots, low stock",Luancheng replaces Hengzhou
+2,平南镇,food,kg,Nayang,0.002964375,23.715,"Two depots, low stock",Luancheng replaces Hengzhou
+2,平山镇,water,L,Nayang,0.475425,3803.4,"Two depots, low stock",Luancheng replaces Hengzhou
+2,平山镇,food,kg,Nayang,0.0158475,126.78,"Two depots, low stock",Luancheng replaces Hengzhou
+2,平马镇,water,L,Nayang,0.1742625,1394.1,"Two depots, low stock",Luancheng replaces Hengzhou
+2,平马镇,food,kg,Nayang,0.00580875,46.47,"Two depots, low stock",Luancheng replaces Hengzhou
+2,新福镇,water,L,Nayang,0.00691875,55.35,"Two depots, low stock",Luancheng replaces Hengzhou
+2,新福镇,food,kg,Nayang,0.000230625,1.845,"Two depots, low stock",Luancheng replaces Hengzhou
+2,校椅镇,water,L,Nayang,0.74064375,5925.15,"Two depots, low stock",Luancheng replaces Hengzhou
+2,校椅镇,food,kg,Nayang,0.024688125,197.505,"Two depots, low stock",Luancheng replaces Hengzhou
+2,横州市,water,L,Nayang,0.2104875,1683.9,"Two depots, low stock",Luancheng replaces Hengzhou
+2,横州市,food,kg,Nayang,0.00701625,56.13,"Two depots, low stock",Luancheng replaces Hengzhou
+2,横州镇,water,L,Nayang,0.33609375,2688.75,"Two depots, low stock",Luancheng replaces Hengzhou
+2,横州镇,food,kg,Nayang,0.011203125,89.625,"Two depots, low stock",Luancheng replaces Hengzhou
+2,沙坪镇,water,L,Nayang,0.02154375,172.35,"Two depots, low stock",Luancheng replaces Hengzhou
+2,沙坪镇,food,kg,Nayang,0.000718125,5.745,"Two depots, low stock",Luancheng replaces Hengzhou
+2,灵城街道,water,L,Nayang,0.11019375,881.55,"Two depots, low stock",Luancheng replaces Hengzhou
+2,灵城街道,food,kg,Nayang,0.003673125,29.385,"Two depots, low stock",Luancheng replaces Hengzhou
+2,灵山县,water,L,Nayang,0.0027,21.6,"Two depots, low stock",Luancheng replaces Hengzhou
+2,灵山县,food,kg,Nayang,9e-05,0.72,"Two depots, low stock",Luancheng replaces Hengzhou
+2,烟墩镇,water,L,Nayang,0.17769375,1421.55,"Two depots, low stock",Luancheng replaces Hengzhou
+2,烟墩镇,food,kg,Nayang,0.005923125,47.385,"Two depots, low stock",Luancheng replaces Hengzhou
+2,百合镇,water,L,Nayang,0.36163125,2893.05,"Two depots, low stock",Luancheng replaces Hengzhou
+2,百合镇,food,kg,Nayang,0.012054375,96.435,"Two depots, low stock",Luancheng replaces Hengzhou
+2,石塘镇,water,L,Nayang,0.1695375,1356.3,"Two depots, low stock",Luancheng replaces Hengzhou
+2,石塘镇,food,kg,Nayang,0.00565125,45.21,"Two depots, low stock",Luancheng replaces Hengzhou
+2,莲塘镇,water,L,Nayang,0.39054375,3124.35,"Two depots, low stock",Luancheng replaces Hengzhou
+2,莲塘镇,food,kg,Nayang,0.013018125,104.145,"Two depots, low stock",Luancheng replaces Hengzhou
+2,那阳镇,water,L,Nayang,0.37974375,3037.95,"Two depots, low stock",Luancheng replaces Hengzhou
+2,那阳镇,food,kg,Nayang,0.012658125,101.265,"Two depots, low stock",Luancheng replaces Hengzhou
+2,陶圩镇,water,L,Nayang,1.121625,8973,"Two depots, low stock",Luancheng replaces Hengzhou
+2,陶圩镇,food,kg,Nayang,0.0373875,299.1,"Two depots, low stock",Luancheng replaces Hengzhou
+2,马山镇,water,L,Nayang,0.16396875,1311.75,"Two depots, low stock",Luancheng replaces Hengzhou
+2,马山镇,food,kg,Nayang,0.005465625,43.725,"Two depots, low stock",Luancheng replaces Hengzhou
+2,马岭镇,water,L,Nayang,1.92313125,15385.05,"Two depots, low stock",Luancheng replaces Hengzhou
+2,马岭镇,food,kg,Nayang,0.064104375,512.835,"Two depots, low stock",Luancheng replaces Hengzhou
+3,丰塘镇,water,L,Nayang,0.15226875,1218.15,"Two depots, low stock",Luancheng replaces Hengzhou
+3,丰塘镇,food,kg,Nayang,0.005075625,40.605,"Two depots, low stock",Luancheng replaces Hengzhou
+3,乐民镇,water,L,Nayang,0.14923125,1193.85,"Two depots, low stock",Luancheng replaces Hengzhou
+3,乐民镇,food,kg,Nayang,0.004974375,39.795,"Two depots, low stock",Luancheng replaces Hengzhou
+3,佛子镇,water,L,Nayang,0.056475,451.8,"Two depots, low stock",Luancheng replaces Hengzhou
+3,佛子镇,food,kg,Nayang,0.0018825,15.06,"Two depots, low stock",Luancheng replaces Hengzhou
+3,南乡镇,water,L,Nayang,0.1382625,1106.1,"Two depots, low stock",Luancheng replaces Hengzhou
+3,南乡镇,food,kg,Nayang,0.00460875,36.87,"Two depots, low stock",Luancheng replaces Hengzhou
+3,大岭乡,water,L,Nayang,0.35960625,2876.85,"Two depots, low stock",Luancheng replaces Hengzhou
+3,大岭乡,food,kg,Nayang,0.011986875,95.895,"Two depots, low stock",Luancheng replaces Hengzhou
+3,平南镇,water,L,Nayang,0.08893125,711.45,"Two depots, low stock",Luancheng replaces Hengzhou
+3,平南镇,food,kg,Nayang,0.002964375,23.715,"Two depots, low stock",Luancheng replaces Hengzhou
+3,平山镇,water,L,Nayang,0.475425,3803.4,"Two depots, low stock",Luancheng replaces Hengzhou
+3,平山镇,food,kg,Nayang,0.0158475,126.78,"Two depots, low stock",Luancheng replaces Hengzhou
+3,平马镇,water,L,Nayang,0.1742625,1394.1,"Two depots, low stock",Luancheng replaces Hengzhou
+3,平马镇,food,kg,Nayang,0.00580875,46.47,"Two depots, low stock",Luancheng replaces Hengzhou
+3,新福镇,water,L,Nayang,0.00691875,55.35,"Two depots, low stock",Luancheng replaces Hengzhou
+3,新福镇,food,kg,Nayang,0.000230625,1.845,"Two depots, low stock",Luancheng replaces Hengzhou
+3,校椅镇,water,L,Nayang,0.74064375,5925.15,"Two depots, low stock",Luancheng replaces Hengzhou
+3,校椅镇,food,kg,Nayang,0.024688125,197.505,"Two depots, low stock",Luancheng replaces Hengzhou
+3,横州市,water,L,Nayang,0.2104875,1683.9,"Two depots, low stock",Luancheng replaces Hengzhou
+3,横州市,food,kg,Nayang,0.00701625,56.13,"Two depots, low stock",Luancheng replaces Hengzhou
+3,横州镇,water,L,Nayang,0.33609375,2688.75,"Two depots, low stock",Luancheng replaces Hengzhou
+3,横州镇,food,kg,Nayang,0.011203125,89.625,"Two depots, low stock",Luancheng replaces Hengzhou
+3,沙坪镇,water,L,Nayang,0.02154375,172.35,"Two depots, low stock",Luancheng replaces Hengzhou
+3,沙坪镇,food,kg,Nayang,0.000718125,5.745,"Two depots, low stock",Luancheng replaces Hengzhou
+3,灵城街道,water,L,Nayang,0.11019375,881.55,"Two depots, low stock",Luancheng replaces Hengzhou
+3,灵城街道,food,kg,Nayang,0.003673125,29.385,"Two depots, low stock",Luancheng replaces Hengzhou
+3,灵山县,water,L,Nayang,0.0027,21.6,"Two depots, low stock",Luancheng replaces Hengzhou
+3,灵山县,food,kg,Nayang,9e-05,0.72,"Two depots, low stock",Luancheng replaces Hengzhou
+3,烟墩镇,water,L,Nayang,0.17769375,1421.55,"Two depots, low stock",Luancheng replaces Hengzhou
+3,烟墩镇,food,kg,Nayang,0.005923125,47.385,"Two depots, low stock",Luancheng replaces Hengzhou
+3,百合镇,water,L,Nayang,0.36163125,2893.05,"Two depots, low stock",Luancheng replaces Hengzhou
+3,百合镇,food,kg,Nayang,0.012054375,96.435,"Two depots, low stock",Luancheng replaces Hengzhou
+3,石塘镇,water,L,Nayang,0.1695375,1356.3,"Two depots, low stock",Luancheng replaces Hengzhou
+3,石塘镇,food,kg,Nayang,0.00565125,45.21,"Two depots, low stock",Luancheng replaces Hengzhou
+3,莲塘镇,water,L,Nayang,0.39054375,3124.35,"Two depots, low stock",Luancheng replaces Hengzhou
+3,莲塘镇,food,kg,Nayang,0.013018125,104.145,"Two depots, low stock",Luancheng replaces Hengzhou
+3,那阳镇,water,L,Nayang,0.37974375,3037.95,"Two depots, low stock",Luancheng replaces Hengzhou
+3,那阳镇,food,kg,Nayang,0.012658125,101.265,"Two depots, low stock",Luancheng replaces Hengzhou
+3,陶圩镇,water,L,Nayang,1.121625,8973,"Two depots, low stock",Luancheng replaces Hengzhou
+3,陶圩镇,food,kg,Nayang,0.0373875,299.1,"Two depots, low stock",Luancheng replaces Hengzhou
+3,马山镇,water,L,Nayang,0.16396875,1311.75,"Two depots, low stock",Luancheng replaces Hengzhou
+3,马山镇,food,kg,Nayang,0.005465625,43.725,"Two depots, low stock",Luancheng replaces Hengzhou
+3,马岭镇,water,L,Nayang,1.92313125,15385.05,"Two depots, low stock",Luancheng replaces Hengzhou
+3,马岭镇,food,kg,Nayang,0.064104375,512.835,"Two depots, low stock",Luancheng replaces Hengzhou

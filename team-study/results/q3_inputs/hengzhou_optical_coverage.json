@@ -1,0 +1,166 @@
+{
+  "checked_at_utc": "2026-11-27T16:44:13.871175+00:00",
+  "catalog_query": "https://planetarycomputer.microsoft.com/api/stac/v1/search?collections=sentinel-2-l2a&datetime=2026-07-05T00%3A00%3A00Z%2F2026-07-13T23%3A59%3A59Z&bbox=108.993402%2C22.444138%2C109.55471%2C22.90603&limit=100",
+  "grid_crs": "EPSG:32649",
+  "grid_step_m": 20,
+  "width": 2855,
+  "height": 2524,
+  "target_cells": 7206020,
+  "clear_scl_classes": [
+    4,
+    5,
+    6
+  ],
+  "note": "The sampled grid uses full 20 m cells from the archived upper-left corner. A 10 m edge row and items in other projections are omitted. An overlap is clear when any retained tile marks it 4\u20136.",
+  "excluded_other_crs": [
+    "S2A_MSIL2A_20260705T032151_R118_T48QZL_20260705T075409",
+    "S2B_MSIL2A_20260708T031539_R118_T48QZL_20260708T070659",
+    "S2C_MSIL2A_20260713T031521_R118_T48QZL_20260713T082817"
+  ],
+  "acquisitions": [
+    {
+      "acquired_at_utc": "2026-07-05T03:05:19.024000Z",
+      "scene_count": 2,
+      "nonzero_scl_cells": 4276554,
+      "clear_class_cells": 0,
+      "clear_fraction_of_grid": 0.0,
+      "scenes": [
+        {
+          "id": "S2B_MSIL2A_20260705T030519_R075_T49QCF_20260705T065828",
+          "scl_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CF/2026/07/05/S2B_MSIL2A_20260705T030519_N0512_R075_T49QCF_20260705T065828.SAFE/GRANULE/L2A_T49QCF_A048721_20260705T031544/IMG_DATA/R20m/T49QCF_20260705T030519_SCL_20m.tif",
+          "sha256": "de276614107f65d7d7727ce8372f69a6882f3ab5c87ff12cb357776651b652cb"
+        },
+        {
+          "id": "S2B_MSIL2A_20260705T030519_R075_T49QCE_20260705T065828",
+          "scl_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CE/2026/07/05/S2B_MSIL2A_20260705T030519_N0512_R075_T49QCE_20260705T065828.SAFE/GRANULE/L2A_T49QCE_A048721_20260705T031544/IMG_DATA/R20m/T49QCE_20260705T030519_SCL_20m.tif",
+          "sha256": "4777adb5de44523ebaa0ef02418babbf2785f328a161e6aea31426ebbad6f7ac"
+        }
+      ]
+    },
+    {
+      "acquired_at_utc": "2026-07-05T03:21:51.024000Z",
+      "scene_count": 4,
+      "nonzero_scl_cells": 7206020,
+      "clear_class_cells": 0,
+      "clear_fraction_of_grid": 0.0,
+      "scenes": [
+        {
+          "id": "S2A_MSIL2A_20260705T032151_R118_T49QCF_20260705T075409",
+          "scl_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CF/2026/07/05/S2A_MSIL2A_20260705T032151_N0512_R118_T49QCF_20260705T075409.SAFE/GRANULE/L2A_T49QCF_A057630_20260705T032932/IMG_DATA/R20m/T49QCF_20260705T032151_SCL_20m.tif",
+          "sha256": "69e9760a8c6348005ead1b074be1722ccce4b8008472d6db4181c5836e8f58c9"
+        },
+        {
+          "id": "S2A_MSIL2A_20260705T032151_R118_T49QCE_20260705T075409",
+          "scl_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CE/2026/07/05/S2A_MSIL2A_20260705T032151_N0512_R118_T49QCE_20260705T075409.SAFE/GRANULE/L2A_T49QCE_A057630_20260705T032932/IMG_DATA/R20m/T49QCE_20260705T032151_SCL_20m.tif",
+          "sha256": "2d7cf40eaced0149b56c326e3a8f78f11578d63fd97b38b5855590790d066d59"
+        },
+        {
+          "id": "S2A_MSIL2A_20260705T032151_R118_T49QBF_20260705T075409",
+          "scl_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/BF/2026/07/05/S2A_MSIL2A_20260705T032151_N0512_R118_T49QBF_20260705T075409.SAFE/GRANULE/L2A_T49QBF_A057630_20260705T032932/IMG_DATA/R20m/T49QBF_20260705T032151_SCL_20m.tif",
+          "sha256": "7b71f64dd4eb4e1690cb7a7a6f6965db4e9db570664d175b03e22be33b33af1b"
+        },
+        {
+          "id": "S2A_MSIL2A_20260705T032151_R118_T49QBE_20260705T075409",
+          "scl_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/BE/2026/07/05/S2A_MSIL2A_20260705T032151_N0512_R118_T49QBE_20260705T075409.SAFE/GRANULE/L2A_T49QBE_A057630_20260705T032932/IMG_DATA/R20m/T49QBE_20260705T032151_SCL_20m.tif",
+          "sha256": "be4915d23a8bf21f35239ea51907fe16a436c227d84d0d6d2aefd5a41c19c29f"
+        }
+      ]
+    },
+    {
+      "acquired_at_utc": "2026-07-08T03:15:39.024000Z",
+      "scene_count": 4,
+      "nonzero_scl_cells": 7206020,
+      "clear_class_cells": 0,
+      "clear_fraction_of_grid": 0.0,
+      "scenes": [
+        {
+          "id": "S2B_MSIL2A_20260708T031539_R118_T49QCF_20260708T070659",
+          "scl_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CF/2026/07/08/S2B_MSIL2A_20260708T031539_N0512_R118_T49QCF_20260708T070659.SAFE/GRANULE/L2A_T49QCF_A048764_20260708T032424/IMG_DATA/R20m/T49QCF_20260708T031539_SCL_20m.tif",
+          "sha256": "e15e0150b33006f8ca22ba9e0163621bddca19f3dff4cf3dbbf7a2a1f7bc824e"
+        },
+        {
+          "id": "S2B_MSIL2A_20260708T031539_R118_T49QCE_20260708T070659",
+          "scl_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CE/2026/07/08/S2B_MSIL2A_20260708T031539_N0512_R118_T49QCE_20260708T070659.SAFE/GRANULE/L2A_T49QCE_A048764_20260708T032424/IMG_DATA/R20m/T49QCE_20260708T031539_SCL_20m.tif",
+          "sha256": "3531d1db06165ce058d9bb05af70d8ca1d1f3763a2f3508f78ca906979a05b2f"
+        },
+        {
+          "id": "S2B_MSIL2A_20260708T031539_R118_T49QBF_20260708T070659",
+          "scl_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/BF/2026/07/08/S2B_MSIL2A_20260708T031539_N0512_R118_T49QBF_20260708T070659.SAFE/GRANULE/L2A_T49QBF_A048764_20260708T032424/IMG_DATA/R20m/T49QBF_20260708T031539_SCL_20m.tif",
+          "sha256": "899e5cbdcbd433278d8ab47bea40597099545c879112101bc95fd80dee316768"
+        },
+        {
+          "id": "S2B_MSIL2A_20260708T031539_R118_T49QBE_20260708T070659",
+          "scl_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/BE/2026/07/08/S2B_MSIL2A_20260708T031539_N0512_R118_T49QBE_20260708T070659.SAFE/GRANULE/L2A_T49QBE_A048764_20260708T032424/IMG_DATA/R20m/T49QBE_20260708T031539_SCL_20m.tif",
+          "sha256": "84117446bcce2b9bd826be8a03562d3b5a9b358cd45258fe69930373d951edc6"
+        }
+      ]
+    },
+    {
+      "acquired_at_utc": "2026-07-10T03:05:21.025000Z",
+      "scene_count": 2,
+      "nonzero_scl_cells": 4402186,
+      "clear_class_cells": 1427871,
+      "clear_fraction_of_grid": 0.19814974146616302,
+      "scenes": [
+        {
+          "id": "S2C_MSIL2A_20260710T030521_R075_T49QCF_20260710T081800",
+          "scl_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CF/2026/07/10/S2C_MSIL2A_20260710T030521_N0512_R075_T49QCF_20260710T081800.SAFE/GRANULE/L2A_T49QCF_A009626_20260710T031459/IMG_DATA/R20m/T49QCF_20260710T030521_SCL_20m.tif",
+          "sha256": "7f926866aef93af5eb06984292743603a750b14c682dbb095d064de35f7931cf"
+        },
+        {
+          "id": "S2C_MSIL2A_20260710T030521_R075_T49QCE_20260710T081800",
+          "scl_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CE/2026/07/10/S2C_MSIL2A_20260710T030521_N0512_R075_T49QCE_20260710T081800.SAFE/GRANULE/L2A_T49QCE_A009626_20260710T031459/IMG_DATA/R20m/T49QCE_20260710T030521_SCL_20m.tif",
+          "sha256": "edbaaf7b0ed3912afc36d6be93f81ef226281d40e70448543974abad7950dc5d"
+        }
+      ]
+    },
+    {
+      "acquired_at_utc": "2026-07-12T03:11:51.024000Z",
+      "scene_count": 2,
+      "nonzero_scl_cells": 4319158,
+      "clear_class_cells": 2711557,
+      "clear_fraction_of_grid": 0.37629051820561144,
+      "scenes": [
+        {
+          "id": "S2A_MSIL2A_20260712T031151_R075_T49QCF_20260712T063916",
+          "scl_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CF/2026/07/12/S2A_MSIL2A_20260712T031151_N0512_R075_T49QCF_20260712T063916.SAFE/GRANULE/L2A_T49QCF_A057730_20260712T031151/IMG_DATA/R20m/T49QCF_20260712T031151_SCL_20m.tif",
+          "sha256": "dc9cad8cec3ef184b0ed8148443de4edcac8e239c29842f713adf0c6a9798e9c"
+        },
+        {
+          "id": "S2A_MSIL2A_20260712T031151_R075_T49QCE_20260712T063916",
+          "scl_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CE/2026/07/12/S2A_MSIL2A_20260712T031151_N0512_R075_T49QCE_20260712T063916.SAFE/GRANULE/L2A_T49QCE_A057730_20260712T031151/IMG_DATA/R20m/T49QCE_20260712T031151_SCL_20m.tif",
+          "sha256": "0844178b24190f7236198a20cdfb58252a24c3a2a3f3982799d579f6a9d244da"
+        }
+      ]
+    },
+    {
+      "acquired_at_utc": "2026-07-13T03:15:21.025000Z",
+      "scene_count": 4,
+      "nonzero_scl_cells": 7206020,
+      "clear_class_cells": 4534247,
+      "clear_fraction_of_grid": 0.6292304212311373,
+      "scenes": [
+        {
+          "id": "S2C_MSIL2A_20260713T031521_R118_T49QCF_20260713T082817",
+          "scl_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CF/2026/07/13/S2C_MSIL2A_20260713T031521_N0512_R118_T49QCF_20260713T082817.SAFE/GRANULE/L2A_T49QCF_A009669_20260713T032413/IMG_DATA/R20m/T49QCF_20260713T031521_SCL_20m.tif",
+          "sha256": "2dc1b5596bc1e6694995a2564b343cc7e9a118beebf0163260882b6a35fad1cb"
+        },
+        {
+          "id": "S2C_MSIL2A_20260713T031521_R118_T49QCE_20260713T082817",
+          "scl_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/CE/2026/07/13/S2C_MSIL2A_20260713T031521_N0512_R118_T49QCE_20260713T082817.SAFE/GRANULE/L2A_T49QCE_A009669_20260713T032413/IMG_DATA/R20m/T49QCE_20260713T031521_SCL_20m.tif",
+          "sha256": "064c0c9d00acec1fb2f500eab4df6627c40d790c9d1f9ebd3b8214cc7cd4bd17"
+        },
+        {
+          "id": "S2C_MSIL2A_20260713T031521_R118_T49QBF_20260713T082817",
+          "scl_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/BF/2026/07/13/S2C_MSIL2A_20260713T031521_N0512_R118_T49QBF_20260713T082817.SAFE/GRANULE/L2A_T49QBF_A009669_20260713T032413/IMG_DATA/R20m/T49QBF_20260713T031521_SCL_20m.tif",
+          "sha256": "d022dbcced9691ac110463813b771d78c810ad45d2e80d5bd097c4643983f1df"
+        },
+        {
+          "id": "S2C_MSIL2A_20260713T031521_R118_T49QBE_20260713T082817",
+          "scl_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/49/Q/BE/2026/07/13/S2C_MSIL2A_20260713T031521_N0512_R118_T49QBE_20260713T082817.SAFE/GRANULE/L2A_T49QBE_A009669_20260713T032413/IMG_DATA/R20m/T49QBE_20260713T031521_SCL_20m.tif",
+          "sha256": "44fdf9ad6838ccb8a0e68c7491c90c9bc5ed3acc1ddae90d133a64045946e6cb"
+        }
+      ]
+    }
+  ]
+}

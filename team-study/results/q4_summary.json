@@ -1,0 +1,145 @@
+{
+  "source": "Q3 16 July 2026 follow-up candidate and frozen Q4 derived overlays",
+  "grade_thresholds": [
+    0.00855,
+    0.0176,
+    0.03725999999999999
+  ],
+  "grade_counts": {
+    "0": 1839,
+    "1": 556,
+    "2": 339,
+    "3": 224
+  },
+  "normalization_q95": {
+    "new_km2": 0.0643,
+    "flood_share": 0.0643,
+    "pop_exposed": 22.8,
+    "road_flooded_km": 0.24299999999999955
+  },
+  "weights": {
+    "baseline": [
+      0.15,
+      0.15,
+      0.1,
+      0.35,
+      0.25
+    ],
+    "hazard_emphasis": [
+      0.24,
+      0.24,
+      0.12,
+      0.25,
+      0.15
+    ],
+    "population_emphasis": [
+      0.1,
+      0.1,
+      0.1,
+      0.55,
+      0.15
+    ],
+    "road_emphasis": [
+      0.1,
+      0.1,
+      0.1,
+      0.2,
+      0.5
+    ]
+  },
+  "totals": {
+    "area_km2": 2882.9608,
+    "new_km2": 38.8807,
+    "pop": 974242.3,
+    "pop_exposed": 13708.3,
+    "road_km": 2465.26,
+    "road_flooded_km": 22.65
+  },
+  "buildings": {
+    "layer": "buildings",
+    "n_features": 290,
+    "total": 75.68,
+    "unit": "ha",
+    "exposed": 0.43,
+    "exposed_pct": 0.568
+  },
+  "candidate_cropland_km2": 21.684,
+  "terrain_median_elevation_m": {
+    "new_inundation": 80.23065948486328,
+    "pre_event_water": 60.5,
+    "dry_land": 97.65567779541016
+  },
+  "terrain_median_slope_degrees": {
+    "new_inundation": 1.5931710004806519,
+    "pre_event_water": 0.0,
+    "dry_land": 11.12466812133789
+  },
+  "positive_cells": 2238,
+  "hotspots_in_all_four_weight_cases": 105,
+  "selection_comparison": {
+    "baseline": {
+      "cells": 148,
+      "new_km2": 14.294,
+      "new_km2_share": 0.36763741393544874,
+      "pop_exposed": 6870.1,
+      "pop_exposed_share": 0.5011635286651154,
+      "road_flooded_km": 9.73,
+      "road_flooded_share": 0.42958057395143495,
+      "common_with_baseline": 148,
+      "jaccard_baseline": 1.0
+    },
+    "hazard_emphasis": {
+      "cells": 148,
+      "new_km2": 15.4795,
+      "new_km2_share": 0.3981281201212941,
+      "pop_exposed": 6475.1,
+      "pop_exposed_share": 0.47234886893341993,
+      "road_flooded_km": 8.04,
+      "road_flooded_share": 0.35496688741721855,
+      "common_with_baseline": 128,
+      "jaccard_baseline": 0.7619047619047619
+    },
+    "population_emphasis": {
+      "cells": 148,
+      "new_km2": 13.612,
+      "new_km2_share": 0.35009657747931494,
+      "pop_exposed": 7196.599999999999,
+      "pop_exposed_share": 0.5249812157597952,
+      "road_flooded_km": 8.8,
+      "road_flooded_share": 0.3885209713024283,
+      "common_with_baseline": 132,
+      "jaccard_baseline": 0.8048780487804879
+    },
+    "road_emphasis": {
+      "cells": 148,
+      "new_km2": 13.576999999999998,
+      "new_km2_share": 0.3491963879251145,
+      "pop_exposed": 6647.200000000001,
+      "pop_exposed_share": 0.4849033067557612,
+      "road_flooded_km": 13.29,
+      "road_flooded_share": 0.5867549668874172,
+      "common_with_baseline": 124,
+      "jaccard_baseline": 0.7209302325581395
+    },
+    "hazard_only": {
+      "cells": 148,
+      "new_km2": 15.6859,
+      "new_km2_share": 0.40343666652092175,
+      "pop_exposed": 6236.1,
+      "pop_exposed_share": 0.454914176083103,
+      "road_flooded_km": 7.12,
+      "road_flooded_share": 0.3143487858719647,
+      "common_with_baseline": 115,
+      "jaccard_baseline": 0.6353591160220995
+    }
+  },
+  "shelter_neighbourhood_local_transform_max_residual_m": 0.8209193538019781,
+  "input_sha256": {
+    "hengzhou_facility_and_timing_sources.json": "6bbdbfd868952f7d6673fa9a27529a3ed0c4b6bac12be006d24a1c5248f6728a",
+    "osm_exposure.json": "4a3c2070fb46a39f05270aa13d555b2cf071b1eb8059fd28a5fb624f0a8cc831",
+    "p3_raster_extent.json": "4625c1ead091ffa247c28199e7befc9ab5ebd939841dd2114468d1345a76929b",
+    "p4_grid_1km_20260716.csv": "eddbd4d71a3980d943475821bc0ba567f750a2ef7587e7d80c381498d7bd20d5",
+    "p4_summary_20260716.json": "b6fc4fb2c41c8c655831a7d8fa5313041c80718e88135b125418e241ca005b00",
+    "p4_terrain.json": "20a28e3792fcad3d9b0e688c678f64e6070d4e2934fdce4080977b6c8904d0d8"
+  }
+}
